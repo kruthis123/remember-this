@@ -1,0 +1,321 @@
+@@ 571a1931_2
+0 | I'm thinking of starting my own business and I'm looking for some resources to help me get started. I just finished listening to the entire 'How I Built This' podcast series by Guy Raz last week, which was really inspiring and motivating.
+2 | I'm interested in learning more about the Coursera course on Entrepreneurship Specialization.
+4 | I'm interested in learning more about the Entrepreneurship Capstone course.
+6 | I'm leaning towards working on a business idea I already have, but I'm not sure if it's scalable.
+8 | I'm looking forward to getting feedback on my business idea and learning how to make it more scalable. Since I just finished listening to the entire 'How I Built This' podcast series by Guy Raz last week, I'm excited to apply some of the lessons I learned from the podcast to my own business idea.
+@@ 762d288d_1
+0 | I just organized my collection and I'm thinking of rearranging my display case.
+0 | my Star Wars action figures and comic books
+0 | I recently picked up a sweet vintage Beatles lunchbox from the 70s for $5 at a garage sale, and I'm planning to display it in my music room.
+2 | my vintage Barbie doll in its original packaging
+2 | I'm thinking of putting it next to the Beatles lunchbox in my music room.
+4 | I'm also thinking of displaying my Star Wars action figures in the same room.
+6 | I was thinking of using a retro-themed shelf to display my Star Wars action figures.
+8 | I'm thinking of adding some other vintage collectibles to the shelf, like my vintage Transformers action figure or that rare book about ancient civilizations I recently acquired.
+10 | I think I'll try to group similar items together and create a visual connection between them. I'll start by placing the vintage Transformers action figure next to the Star Wars action figures, and see how it looks. If it works, I might add the rare book about ancient civilizations to the shelf as well, but I'll make sure it's not overwhelming the display.
+@@ 20b5caab_2
+0 | I'm thinking of buying some new games for my PlayStation 5, which I got for $50 off the original price at GameStop, by the way.
+2 | I'm interested in the storyline and gameplay.
+6 | I'm really interested in the Spider-Verse Suit and the Into the Spider-Verse Suit.
+8 | I'm thinking of getting a few more games for my PlayStation 5, which I got for $50 off the original price at GameStop, by the way.
+@@ answer_cbd08e3c_2
+0 | I've been researching skincare routines and products online, and I'm not sure what to choose.
+2 | I'm 32, so I'm in my 30s. I'd say my skin type is normal, but it's been looking a bit dull lately. My main concerns are fine lines and wrinkles, especially around my eyes. I'm open to trying out different products, but I'd prefer something not too expensive.
+4 | I feel like I could learn more about how to properly take care of my skin.
+6 | I think I'll start with the YouTube channels and websites you recommended. I've heard of Dr. Dray and Caroline Hirons before, so I'll definitely check out their content.
+6 | I've been thinking about going back to school to pursue a master's degree, and I want to stay competitive in my industry.
+8 | I think I'll start with the Coursera digital marketing specialization and see how that goes. I'm also interested in learning more about productivity and time management, so I might check out some of the personal development courses on Coursera or Udemy.
+10 | I think I'll try to dedicate a few hours each week to learning, maybe 2-3 hours on the weekends and 1 hour during the week. I'll start with the Coursera specialization and see how that goes, and then I can adjust my schedule as needed. I also want to make sure I'm applying what I learn to my work and daily life, so I'll try to set aside some time to reflect on what I've learned and think about how I can use it in practical ways.
+10 | I might check those out and see if they can help me stay on track. And I've heard of the Pomodoro Technique before, so I might give that a try too.
+@@ 2a2ea005_1
+0 | I'm thinking of scheduling an oil change for my silver Honda Civic. I just washed it last Sunday and it's looking great, by the way. The last oil change was done at 0 miles, so I want to make sure I don't forget to get it done regularly.
+2 | I meant to say that the last oil change was done when I bought the car, so it was essentially brand new.
+2 | I think I'll stick with the conventional oil for now.
+4 | I'll try searching online for mechanics in my area and check their reviews.
+6 | I'll make sure to ask about promotions and discounts when I call them.
+6 | I've already got 4,500 miles on my car since the last oil change, so I'd like to get it done as soon as possible
+8 | I'll ask them about their experience with Honda vehicles and oil changes too, just to make sure they're familiar with my car's make and model.
+10 | I'll also ask them if they can give me a breakdown of the costs involved
+@@ sharegpt_WH87XhV_0
+@@ 4ea6f550
+0 | I'm trying to find more comedy clubs in the area where I can perform.
+2 | I'm in the city area, and I'm a stand-up comedian. I'm looking for open mics and showcases, mostly on weeknights. I'm open to performing at non-traditional venues too.
+2 | I've been trying to get more stage time since I started taking stand-up comedy class 6 weeks ago, and it's been a blast.
+4 | I'm in New York City.
+6 | I'm also thinking of trying to get more gigs at coffee shops or bars.
+8 | I've been trying to come up with new material
+10 | I've been thinking about writing jokes about my experience taking a stand-up comedy class. I've had some funny moments in class, and I think I could turn them into some good material.
+@@ answer_cbd08e3c_abs_1
+0 | I've been noticing some fine lines and wrinkles lately, and I want to start taking better care of my skin.
+0 | my friend Rachel's getting married next year, and it's got me thinking about my own life goals.
+2 | I've been thinking about going back to school to pursue a master's degree in marketing. I've been working in the industry for five years, and I feel like I need to upgrade my skills to stay competitive.
+4 | I'm also considering pursuing a part-time program, so I can continue working while studying.
+6 | I think I'll reach out to these programs directly to get more information about their part-time options and scheduling flexibility.
+8 | I think I'll also ask about their alumni network and how active they are in supporting current students and fellow alumni.
+10 | I think I'll also ask about their approach to lifelong learning and professional development. Since I'm planning to stay in the industry for a long time, I want to make sure the program prepares me for continuous learning and adaptation to new trends and technologies.
+@@ 0254514e_1
+0 | I'm particularly interested in learning more about the current progress and breakthroughs in the field.
+0 | I just participated in a charity walk for cancer research today, walking 5 kilometers with my colleagues from work, and we raised $1,500 for the cause.
+2 | our company team's matching t-shirts really made our charity walk event more fun and united.
+6 | I'm glad I participated in the charity walk for cancer research, and I'm looking forward to doing more charity events in the future.
+8 | I'm planning to participate in a charity 5K run in May, and I'm excited to raise more funds for cancer research.
+10 | I'll make sure to spread awareness about it.
+@@ ultrachat_303345
+@@ 30e58d0c_2
+0 | I'm looking for some tips on cleaning and maintaining my vintage camera collection. I've got a few that need some TLC, like my 1970s Olympus OM-1 that I got from an online marketplace - it's still waiting to get serviced due to some shutter mechanism issues.
+2 | my cameras, stamps, coins, and vinyl records
+4 | I'm also planning to start collecting vintage postcards and antique pocket watches
+6 | I'm thinking of displaying my Olympus OM-1 alongside some of my vintage postcards, as they both have a nostalgic feel to them.
+8 | I'm thinking of adding some of my vinyl records to the display as well, since they also have a nostalgic feel to them.
+10 | I'm going to add some of my vintage cameras, including my 1960s Rolleiflex TLR, to the display as well.
+@@ sharegpt_HRpe8C8_0
+6 | Now I am doing some Data Wrangling & Feature Engineering tasks
+@@ 5abba521
+0 | I've been trying to learn more about the cultural nuances of French spoken in the Caribbean, specifically in Martinique.
+4 | I'm interested in learning more about the cultural nuances of Creole in Martinique.
+@@ ultrachat_221977
+@@ 1162611c
+0 | I'm trying to organize my nerd cave
+0 | my cameras, vinyl records, and posters
+2 | I've been thinking of displaying my camera collection chronologically.
+2 | I've got cameras from the 1950s to the 1990s, so it could be an interesting way to show the evolution of camera design.
+4 | I think I'll go with a chronological display. That way, I can show off how my collection has grown over time.
+4 | I've been collecting vintage cameras for about three months now, and I've managed to snag some amazing deals. I've got a 1960s-era Yashica MG-1 rangefinder, a 1980s Olympus OM-10 SLR, and a few others.
+6 | I'll make sure to follow those tips to keep my cameras in good condition. I'm also thinking of creating a separate section in my nerd cave for my vinyl record collection.
+8 | I think I'll go with a combination of alphabetical and categorical organization for my records. I've got a pretty eclectic collection, so it'll be nice to have them organized in a way that makes sense. And I love the idea of creating a dedicated turntable station with built-in record storage. That'll make it super easy to access and play my favorite records.
+8 | I recently scored a rare pressing of The Beatles' "Sgt. Pepper's Lonely Hearts Club Band" album.
+@@ answer_cbd08e3c_abs_2
+0 | I've been researching skincare routines and products online, and I'm not sure what to choose.
+2 | I'm 32, so I'm in my 30s. I'd say my skin type is normal, but it's been looking a bit dull lately. My main concerns are fine lines and wrinkles, especially around my eyes. I'm open to trying out different products, but I'd prefer something not too expensive.
+4 | I feel like I could learn more about how to properly take care of my skin.
+6 | I think I'll start with the YouTube channels and websites you recommended. I've heard of Dr. Dray and Caroline Hirons before, so I'll definitely check out their content.
+6 | I've been thinking about going back to school to pursue a master's degree, and I want to stay competitive in my industry.
+8 | I think I'll start with the Coursera digital marketing specialization and see how that goes. I'm also interested in learning more about productivity and time management, so I might check out some of the personal development courses on Coursera or Udemy.
+10 | I think I'll try to dedicate a few hours each week to learning, maybe 2-3 hours on the weekends and 1 hour during the week. I'll start with the Coursera specialization and see how that goes, and then I can adjust my schedule as needed. I also want to make sure I'm applying what I learn to my work and daily life, so I'll try to set aside some time to reflect on what I've learned and think about how I can use it in practical ways.
+10 | I might check those out and see if they can help me stay on track. And I've heard of the Pomodoro Technique before, so I might give that a try too.
+@@ 0394b98f
+0 | my 20-gallon freshwater community tank
+6 | I'm considering adding some new fish to my tank.
+8 | I have a 20-gallon freshwater community tank with 10 neon tetras, 6 harlequin rasboras, and 3 dwarf gouramis. My water parameters are stable, with a pH of 7.2, 0 ammonia and nitrite, and 10 dGH hardness. The tank has a mix of plants, rocks, and driftwood for decoration.
+10 | I'm considering adding a canister filter to my tank to improve the mechanical and biological filtration.
+@@ sharegpt_v09vtSX_0
+@@ 2769b367_1
+0 | I'm planning a summer trip to Europe
+0 | I've been considering the Hotel Plaza Athenee
+0 | I recently stayed at the Hyatt Regency in Chicago for a business conference from March 10th to 14th and had a great experience
+2 | I'm actually interested in learning more about the Park Hyatt Paris-Vendôme.
+2 | I had a lovely view of the Chicago skyline from my room on the 14th floor at the Hyatt Regency Chicago during my stay from March 10th to 14th.
+6 | I ended up using the fitness center a few times during my stay at the Hilton Tokyo Shinjuku back in January, and it was really convenient to have that option.
+8 | I tried the signature omelette with mushrooms and spinach at the Hyatt Regency Chicago's breakfast buffet during my stay, and it was delicious!
+@@ 13b6b7ab_1
+0 | I'm trying to find a gift for my friend's new apartment.
+0 | I recently got a great customized picture frame from Things Remembered for my brother's graduation gift, which cost around $30.
+2 | I like the idea of a personalized doormat.
+4 | I'm thinking of spending around $50 for the gift.
+6 | I think I'll go with the Voluspa 2-Wick Candle. I've heard great things about their candles, and I think the 2-wick design will provide a nice ambiance.
+6 | I recently got my mom some scented candles from Bath & Body Works, and she loves them. I got her three different fragrances - vanilla, lavender, and eucalyptus - and they cost around $20 each.
+10 | I think a gift card to a home decor store would be a wonderful addition to the personalized doormat and candle.
+10 | I'll consider adding a $25 gift card to Bed Bath & Beyond or West Elm, as those are stores my friend likes to shop at.
+@@ sharegpt_l02agjs_0
+@@ sharegpt_v4PzAY8_0
+@@ ultrachat_270272
+6 | I'm not sure if I'm brave enough to try speed painting in front of a crowd.
+8 | I'm really excited to attend the festival now.
+10 | I'm a little nervous about attending a festival on my own.
+10 | I don't want to feel left out.
+12 | I get a little overwhelmed in big crowds.
+@@ answer_de64539a_1
+0 | I'm planning a night out with friends this weekend and I need some fashion advice. I was thinking of wearing my new Jimmy Choo heels that I got at the outlet mall for $200
+2 | I'm thinking of going with the little black dress option.
+4 | I really like the idea of a statement necklace.
+6 | I'm thinking of a bold, colorful necklace with a fun, playful vibe. I have a coral-colored necklace with a geometric design that I think would add a nice pop of color to the outfit.
+8 | I'm really excited to wear this outfit out with my friends.
+8 | I have long, dark hair and I'm not sure what would look best.
+10 | I think I'll wear my hair down for this outfit. I like the idea of adding a touch of relaxed, effortless glamour to the outfit. Plus, I think it will create a nice contrast with the more formal Jimmy Choo heels.
+@@ f3d43a12_3
+0 | my cat Whiskers
+0 | She's obsessed with shoelaces and I've already lost two pairs.
+2 | I've already tried storing my shoes in a high cabinet, but I need to get some shoe trees or something to prevent them from getting all creased.
+2 | I did manage to get her vaccinated last month, and the vet gave me some great advice on how to transition her to a new food.
+4 | I'm still experimenting with different brands and flavors to see what she likes best.
+6 | I'm still trying to figure out what type of food Whiskers likes best, so I'll keep experimenting with different flavors and brands.
+8 | I've been setting reminders on my phone to scoop the litter box daily, and I've also been trying to encourage Whiskers to use it by putting her favorite toys nearby.
+8 | I've been using cardboard boxes and tunnels, but I'm not sure if there's more I can do to keep her entertained.
+10 | I've been thinking about setting up a little "cat agility course" in my living room using cardboard boxes and tunnels. Whiskers loves to run through them and jump over obstacles, so I think it would be a great way to keep her active and engaged.
+@@ ultrachat_495725
+4 | I still think using magical realism is just a way for Isabel Allende to make her work seem more important than it really is.
+6 | I don't understand why authors have to complicate their stories with magical realism.
+@@ dc880372_1
+0 | I just attended a book reading event at the local library today, where author Emma Roberts read from her latest novel, "The Lost City". It was really engaging, and I'm now in the mood for more books like that.
+2 | "The Lost City" was a historical fiction novel, and I loved how the author brought the characters to life. I'm looking for more books with similar themes and engaging storytelling.
+4 | I think I'll start with "The Nightingale" by Kristin Hannah.
+4 | I've been meaning to join one for a while now.
+6 | I already joined a book club that focuses on reading and discussing books by authors of color. We just had our first meeting last month where we discussed "The Poppy War" by R.F. Kuang. I'm really looking forward to our next meeting on April 1st, where we'll be discussing "The Brief Wondrous Life of Oscar Wao" by Junot Díaz.
+8 | I'm interested in exploring more poetry, especially after attending a poetry reading event at a coffee shop last November, where local poet Maria Rodriguez read from her latest collection, "Wildflowers in the City". Her powerful words and performance left me in awe.
+10 | I'm interested in exploring more poetry, especially after attending a poetry reading event at a coffee shop last November, where I was blown away by the poet's performance.
+@@ answer_de64539a_2
+0 | I've been trying to cut back on fast fashion and opt for more sustainable options.
+0 | I've noticed that some designer brands can be really pricey, like Jimmy Choo heels, which I know originally retailed for $500.
+2 | I think I'll check out Everlane and Cuyana. I've been looking for some high-quality basics to add to my wardrobe.
+6 | I agree that investing in timeless pieces is a great approach. I've been trying to focus on buying high-quality items that won't go out of style quickly. Like that Chanel bag I bought recently, I know it will be a classic for years to come. And I've been thinking about getting a good watch, like an Omega, that will last a lifetime.
+8 | I've been thinking about buying a pair of high-quality sunglasses.
+10 | I think I'll consider investing in a high-end pair of sunglasses. I've been looking at a few different brands, and I'm curious about the quality and craftsmanship of luxury sunglasses.
+@@ 0c061750_1
+0 | I'm thinking of getting a bike carrier for my car, so I can transport my bike more easily. I've been researching online, and I think I'll buy a Saris Bones trunk rack, which costs around $150.
+0 | I just got a new bike helmet recently, which I bought on March 10th - it's a blue and white Bell helmet, and I got a good deal on it with a 10% student discount.
+2 | I had a minor issue with the gears during my last bike trip.
+4 | I'll take your advice and get my gears checked out before getting the bike carrier.
+4 | I've been tracking my bike's maintenance on a spreadsheet, and according to it, I'm due for a brake pad replacement soon.
+6 | I recently cleaned my bike on March 21st and found a few scratches on the frame, which I need to get painted soon.
+8 | I stopped by the same bike shop where I bought my new bike helmet, and the owner, Alex, installed a new chain for me on March 18th.
+10 | I'm thinking of getting a bike lock to secure my bike when I park it near my university's library.
+10 | the Kryptonite U-lock I recently bought
+@@ ultrachat_561773
+4 | I'm looking to incorporate more vegetables into my meals.
+6 | I'm curious about trying it out.
+@@ sharegpt_d1Rh99l_63
+@@ sharegpt_Wi7Op1u_50
+@@ sharegpt_GrLzv0V_432
+@@ ultrachat_577418
+@@ sharegpt_yMJJiyo_37
+@@ cc830ab4_2
+0 | I've got a bunch of tomatoes and basil in my garden, and I want to make sure I'm not inadvertently harming them.
+0 | I planted a patch of sunflowers and zinnias to attract more bees and butterflies to my garden today, and I'm excited to see them bloom.
+4 | I've been using a soaker hose to water my garden
+8 | I've been thinking about incorporating more permaculture principles into my garden
+10 | I'm interested in learning more about companion planting
+@@ answer_b3763b6b_1
+0 | my 2018 Ford Mustang GT. I recently modified my exhaust system and I'm looking to squeeze out some more power.
+0 | I just participated in the "Turbocharged Tuesdays" auto racking event at the local racing track on June 14th, where I managed to achieve a personal best time of 12.8 seconds in the quarter-mile drag race.
+2 | I received a free can of NitroFuel's premium fuel additive at the "Turbocharged Tuesdays" event, which I'm planning to use for my next event.
+4 | I'm planning to attend the "Racing Nationals" event in August, which is one of the biggest drag racing events in the country. I've already booked my hotel room and reserved my spot in the event, so I'm really looking forward to it.
+6 | I've been thinking of getting a rear spoiler or a front splitter to reduce drag and improve downforce.
+6 | I met a mechanic from a local shop at the "Turbocharged Tuesdays" event who gave me some valuable tips on how to improve my car's performance.
+8 | I'm thinking of getting a new set of wheels and tires for my 2018 Ford Mustang GT. I've been looking at some lightweight wheels with high-performance tires, but I'm not sure what would be the best fit for my car.
+8 | I drove my car at the "Turbocharged Tuesdays" event at the local racing track on June 14th, where I managed to achieve a personal best time of 12.8 seconds in the quarter-mile drag race.
+@@ ba85548f
+0 | I'm trying to find a good deal on car insurance.
+2 | I've been meaning to do it for weeks, but I keep putting it off.
+4 | I think I need to replace my air freshener again, it's been a month since I got the last one.
+6 | I actually got my last air freshener from an auto parts store, and it was a nice lavender scent. I think I'll stick with that again.
+8 | I'm thinking of getting some new windshield wipers for my car.
+10 | I have a 2018 Honda Civic.
+@@ ultrachat_320650
+@@ answer_b3763b6b_2
+0 | I've been using SpeedShine's detailing kit and it's been working great
+0 | just got back from the "Rack Fest" in nearby city on June 18th, and it was an amazing event!
+2 | I'm interested in trying out the Meguiar's Gold Class Carnauba Plus.
+2 | I was thinking of getting a new air filter for my 2018 Ford Mustang GT
+4 | I think I'll go with the Meguiar's Gold Class Carnauba Plus. I've heard good things about it.
+4 | I was thinking of taking my car to a local track day event soon.
+6 | I was thinking of getting some performance upgrades for my Mustang.
+8 | I'm in the nearby city where I attended the "Rack Fest" event last weekend, on June 18th. I'm looking to get some performance upgrades for my 2018 Ford Mustang GT, possibly some exhaust and suspension upgrades.
+@@ 29194fbe_1
+0 | I'm looking to improve my overall fitness and coordination. I've recently started taking tennis lessons on Saturdays, and I've noticed a significant improvement in my serves and volleys. I used to play badminton with friends at the park every Sunday afternoon for about 3 months, which helped with my hand-eye coordination and reaction time.
+2 | I've been cycling along the river, but I'd like to mix up my running routes.
+4 | I live in the city, and I prefer routes with paved roads. I'm looking for routes with some inclines and declines, but nothing too extreme. I'd like scenic routes with nice views, but convenience is also a factor since I'd like to run from my place.
+6 | I've been listening to a sports-related podcast that focuses on recreational athletes, and I found it really inspiring and informative.
+8 | I've been trying to maintain a regular running schedule, aiming to run at least 3 times a week, with a minimum of 30 minutes per session.
+10 | I've been focusing on cardio with running and cycling, but I know strength training is important for overall fitness and injury prevention.
+@@ 9189f28d_2
+0 | I'm trying to get my finances back in order after being out of commission for a while. I was bedridden and had to take time off work, which really set me back.
+2 | I think I'll start with tracking my income and expenses using a spreadsheet.
+4 | I'm going to start setting up my spreadsheet now.
+6 | I think I'll try the first option, dividing the annual expenses by 12 and adding them to my monthly expenses.
+8 | Another thing I want to do is to review my insurance policies, like health, auto, and home insurance, to make sure I have the right coverage and aren't overpaying.
+@@ ultrachat_551398
+@@ ultrachat_346756
+@@ 31f3f40d_4
+0 | I just learned how to make sushi in my cooking class last week, and it was way harder than I expected! But it was really fun.
+2 | I'd like to try the Tonkotsu Soup
+4 | I might try using a combination of chicken and beef bones to see how that turns out.
+6 | I think I'll try making dashi from scratch, it sounds like it's worth the extra effort.
+6 | I was surprised at how challenging it was to make sushi last week in my cooking class. I mean, I've eaten sushi many times before, but I never realized how much skill and patience went into making it.
+8 | I think the most challenging part for me was handling the fish and assembling the rolls. I had trouble getting the right amount of pressure to form the perfect shape, and my rolls kept falling apart. Also, making the spicy tuna roll was a bit tricky because the tuna was so delicate and easy to break apart. But it was a great learning experience, and I'm excited to keep practicing and improving my skills.
+10 | I'm thinking of trying to make a California roll next, with crab and avocado. I've had it at restaurants before, but I've never tried making it myself.
+@@ answer_e6143162_abs
+0 | I'm thinking of making some lemon-based desserts for an upcoming dinner party.
+2 | I've actually had a lot of success with lemon-based desserts in the past - I recently made a lemon blueberry cake for my niece's birthday party and it was a huge hit. I was a bit nervous about how it would turn out, but the combination of the tangy lemon and sweet blueberries was perfect.
+6 | I've been experimenting with different types of flour lately
+8 | I've been experimenting with different types of flour lately, and I've also been trying out different types of sugar. I recently made a batch of lemon curd using a combination of granulated sugar and honey, and it turned out really well.
+10 | I've had a lot of success with honey in lemon desserts, and I think it's because of the way the flavors complement each other. The rich, caramel-like flavor of the honey pairs really well with the brightness of the lemon. I've also found that using honey in combination with other sweeteners, like granulated sugar, helps to balance out the flavor and texture of the dessert.
+@@ 22356a93_4
+0 | I've been trying to get into a healthier lifestyle
+0 | I've noticed a significant change in my energy levels over the past month, and I'm hoping to keep that momentum going.
+2 | I think I'll start by tracking my food intake to see what I'm currently eating and where I can make adjustments.
+4 | I think I'll try MyFitnessPal since I've heard good things about it.
+6 | I think I'll definitely use the barcode scanner and log my food as I go. One thing I'm a bit concerned about is tracking my water intake.
+8 | I think I'll start by setting a daily goal in MyFitnessPal and using the diary feature to track my water intake. I'll also try to make it a habit by drinking water at the same time every day. One thing I'm still a bit concerned about is staying motivated to make these changes.
+10 | I think I'll start by celebrating small wins and finding a buddy to hold me accountable. I'll also try to focus on the benefits of a healthier lifestyle and remind myself why I started this journey in the first place. One thing I'm still a bit concerned about is how to handle setbacks.
+@@ ultrachat_559839
+@@ ba944cdc
+0 | I'm planning a trip to Universal Studios Hollywood soon
+0 | I still have nightmares from that Haunted House ride I went on during their Halloween event last year...
+2 | it was the Haunted House at the Halloween event on October 15th, I think. That chainsaw-wielding zombie in the "Slaughterhouse" zone still gives me chills.
+4 | I'm thinking of getting the Express Pass, but I want to make sure I can fit in all the attractions I want to see.
+4 | I'd love to ride the Revenge of the Mummy roller coaster and the Jurassic Park River Adventure, but I also want to explore the Wizarding World of Harry Potter.
+6 | I've always loved animals and think it would be really cool to see them perform.
+@@ sharegpt_rQoxMNq_0
+0 | Name: Geetesh Gupta
+0 | Education: B.Tech. in Computer Science and Engineering from IIT Jodhpur, India (completed in 2021) with a GPA of 9.04/10
+0 | Work Experience: Internship at MIT, USA as React Developer from April 2020 to Dec 2020 on their Scratch platform. Internship at SuperPro.ai for 3 months during April-June 2020. Senior Software Engineer at Envestnet Yodlee from July 2021 - Nov 2022. Envestnet did a strategic partnership with TCS due to US recession, thus transition all of the Yodlee employees to TCS. hence, I am currently working in TCS as IT Analyst with Envestnet as the client on the same project.
+0 | Research: I have two research papers on my name published on IEEE and AAAI.
+0 | Achievements: I have been among the top 0.2% out of 14 lakhs students all over India in JEE advanced in 2017
+0 | Skills: I have experience working in Java as backend and React/React Native as Frontend along with working on projects in C++, python, TypeScript and JavaScript
+@@ 12418807
+0 | I'm thinking of going for a run this weekend
+2 | I've been using the Adidas Ultraboost 22 for my daily runs and they're super comfortable.
+4 | I actually got the Ultraboost 22 on February 10th, and I've been using them for my daily runs since then. I also replaced my old Nike Air Zoom Pegasus 38s around that time because they were showing signs of wear and tear.
+6 | I've been thinking about getting a new pair of dress shoes, and my wife actually surprised me with a pair of Allen Edmonds on Valentine's Day. They're really comfortable and stylish.
+8 | I'm thinking of getting a new pair of hiking boots
+8 | I've had a good experience with Merrell in the past, so I'm considering them again.
+10 | I'm thinking of buying a new pair of casual shoes, and I've been looking at Vans Old Skool sneakers. I've had a pair before, and they're really comfortable.
+@@ ultrachat_78286
+@@ 43c487f2_1
+0 | I've been thinking about my reading habits lately
+0 | I've been enjoying psychological thrillers like "The Silent Patient" by Alex Michaelides, which I finished just in time for our book club meeting on February 10th.
+4 | I'm also interested in non-fiction books, especially ones that focus on self-improvement and personal development. I recently finished "The 7 Habits of Highly Effective People" by Stephen Covey, and I found it really helpful in reflecting on my goals and priorities.
+6 | I'm particularly interested in "Mindset" and "Essentialism".
+8 | I've been tracking my daily reading habits and I'm on a 24-day streak. I'm hoping to keep it going.
+10 | I use an app to track my progress. It's been really helpful in keeping me accountable and motivated.
+@@ ultrachat_554443
+@@ 44f94343_1
+0 | I'm particularly interested in exploring its applications in online learning platforms.
+0 | I recently completed a research project on a related topic and was even recognized with the Graduate Student Research Award in March 2022 for my work.
+2 | I'm interested in the "Artificial Intelligence in Education" course on Stanford Online.
+@@ d8a1af6c_5
+0 | I'm looking to book a new flight from Boston to Miami
+0 | I'm still recovering from my American Airlines flight from LAX to JFK, which was delayed by 2 hours due to bad weather conditions.
+2 | I'm looking to travel on a weekday, preferably in the morning, and I'm open to any airline. I've got a Delta SkyMiles card, but I'm not sure if it's the best option for this route. Also, I'm not opposed to considering Fort Lauderdale airport instead of Miami.
+4 | I'm leaning towards the JetBlue option from BOS to FLL, but I'm a bit worried about the lack of seat selection and limited amenities.
+4 | I had a bad experience with American Airlines' in-flight entertainment system on my previous flight from New York to Los Angeles
+6 | I think I'll take the JetBlue option from BOS to FLL.
+6 | my return flight from FLL to BOS, which I haven't booked yet
+8 | I think I'll book the return flight on Delta and hope to upgrade using my SkyMiles.
+@@ b5f561f5_1
+0 | I'm currently leading a team of engineers on a new product feature and I want to make sure I'm using the most efficient tools to track progress.
+0 | I just submitted my application for the senior engineer position today, so I'm hoping to get some good practices in place early on.
+2 | I'm actually already a senior engineer, I got promoted three months ago. I'm just looking to improve my project management skills and find the best tools for my team.
+6 | I think I'll try out the Trello Timer Power-Up for now.
+10 | I think I'll try out Method 1 using Trello's filtering and sorting feature.
+10 | I'm already using Trello for project management
+@@ sharegpt_9Nvr9IX_0
+@@ answer_43ba3965_1
+0 | I'm planning a trip to the nearby wildlife refuge this weekend
+0 | I just got back from a bird watching workshop at the local Audubon society today, which was really informative.
+2 | It's located in the southeast region, and it's currently spring. I'm planning to explore the wetlands and forests areas, as I've heard they're good spots for spotting waterfowl and songbirds.
+4 | I'm really hoping to spot some warblers, as I've been trying to add more of them to my life list.
+4 | the Yellow Warblers I saw on my guided bird walk a month and a half ago
+6 | I've been meaning to try out the Merlin Bird ID app that Sarah recommended at the workshop today
+8 | I've been trying to improve my skills in identifying birds by their songs.
+10 | I'm planning to focus on the wetlands area first, as I've heard that's where the warblers tend to congregate during migration.
+@@ sharegpt_an5DTCa_0
+@@ answer_7726e7e9_1
+0 | I've been listening to a lot of Billie Eilish lately, especially her new album "Happier Than Ever" which I downloaded on Spotify.
+2 | I'm particularly interested in Lorde and Halsey, as I've heard great things about them.
+4 | I've been listening to a lot of Billie Eilish's "Happier Than Ever" album on Spotify, and I'm really loving the song "NDA".
+6 | I've also been listening to a lot of music podcasts lately, like "All Songs Considered" and "Pitchfork", which have helped me stay up-to-date with the latest music trends and releases.
+8 | the music festival I attended last weekend
+8 | It was amazing, and I discovered some great new bands like "The Whiskey Wanderers".
+10 | The music festival was amazing! "The Whiskey Wanderers" are a folk-rock band, and their live performance was incredibly energetic and engaging. I ended up buying their EP "Midnight Sky" at the festival merchandise booth, and I've been listening to it non-stop. They have a great sound that's perfect for fans of Mumford & Sons or The Lumineers.

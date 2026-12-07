@@ -70,8 +70,9 @@ turns end in a question directed at the system ("do you have any advice on...") 
 standalone fact a person would type to this bot. Even several evidence turns had the real fact glued onto a
 trailing question in the same sentence. Sentence-level cleanup was judged not reliably automatable and not
 worth doing by hand at this volume, so the plan reverted to full generation across all seven categories
-(see the ADR-008 amendment recording this reversal). `evals/generate/adapt_longmemeval.py` and
-`evals/data/longmemeval_in_scope.json` are dead code/data — do not build on them.
+(see the ADR-008 amendment recording this reversal). The single-type adapter and its output were
+later replaced by the step-11 adapter, which keeps sessions intact — see
+`docs/build/step-11-public-eval-datasets.md`.
 
 ### 1a. Generate all seven categories — done
 

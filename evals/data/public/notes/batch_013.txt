@@ -1,0 +1,289 @@
+@@ e18a6f0b_4
+0 | I'm thinking of planning my day tomorrow
+0 | I'm still recovering from last week's train delay on Wednesday morning due to a mechanical issue - I was 20 minutes late to work because of it, and it was a real pain.
+2 | I've been trying to reduce my environmental impact
+4 | I've actually been trying to reduce my carbon footprint by carrying a reusable coffee cup and water bottle with me, and avoiding taking taxis or ride-hailing services unless absolutely necessary.
+6 | I've been trying to increase my daily step count by taking the stairs instead of the escalator at station B, and it's been working out well so far.
+8 | I think I'll try out some of these apps to track my physical activity and get more exercise into my daily routine.
+8 | I've been thinking of changing my commute routine to include more cycling.
+10 | I've been listening to audiobooks during my commute, and I just finished "The Hitchhiker's Guide to the Galaxy" and "Ready Player One".
+@@ 58dd3f35
+0 | I'm planning a trip to New York City
+2 | I'm actually thinking of attending the Governors Ball Music Festival this summer.
+4 | I'm actually thinking of checking out some jazz clubs while I'm in the city.
+6 | I've been listening to a lot of music lately, so I'm really excited to check out these jazz clubs.
+8 | I've been listening to a lot of music lately, especially jazz and classical. I recently attended a jazz concert at a local club and it was amazing. I ended up buying the saxophonist's album after the show and I've been listening to it non-stop since then.
+10 | I'm thinking of checking out some music-related videos on YouTube after the festival.
+@@ d2907bd6
+0 | I'm looking for some advice on how to keep my succulents healthy and thriving.
+4 | my snake plant, Slinky? It's been looking a bit limp lately.
+8 | I think I'll go with the Miracle-Gro Indoor Plant Food for Slinky.
+8 | my prayer plant, which I just received in the mail
+10 | I think I'll go with the Espoma Organic Indoor Plant Fertilizer for my prayer plant.
+10 | my African violet, which is currently on the top shelf of my plant stand
+@@ 13f590ee
+0 | I have a few delicate items that need to be cleaned, including a fancy cocktail dress with a wine stain.
+4 | I need to get the zipper on my favorite leather jacket fixed.
+10 | I'm thinking of getting a new pair of gym shoes.
+@@ sharegpt_FcDn27Q_0
+@@ sharegpt_PmlBrnm_0
+0 | I want something that I can put in my living room. It needs to have a pop of color. But I'm not too keen on religious imagery.
+10 | I live in India.
+@@ d99bab55_1
+0 | I recently inherited my grandmother's antique vase collection and I'm interested in learning more about the history behind each piece.
+4 | I'm especially interested in the Japanese-inspired designs.
+@@ ultrachat_349953
+2 | I don't care much for these succulents anyway.
+4 | I'll try to take care of those succulents.
+@@ answer_f1fbb330
+0 | I just got back from seeing The 1975 live and I'm itching to see more shows.
+2 | I'm really into indie and alternative rock right now, so Arctic Monkeys and The Neighbourhood sound great. I've been listening to their songs a lot on Spotify lately.
+4 | I love the energy of live shows, especially when the lead singer interacts with the crowd. That's what made The 1975's concert so amazing. I also appreciate when bands play a good mix of old and new material.
+6 | I usually stick to smaller, local venues since they offer a more intimate experience. I've had some great times at the local music venue downtown, where I saw The 1975 recently.
+8 | I'm open to exploring local acts and music festivals with smaller stages.
+8 | I've been getting back into playing guitar and I'm looking to upgrade my setup.
+@@ sharegpt_h1UXagU_9
+@@ sharegpt_GnEWnOA_51
+5 | i have not made a battle system
+@@ 0e349efa
+0 | I'm looking for some art supplies, specifically some good quality paints and brushes.
+2 | I'm also looking for some inspiration for my next art project.
+4 | I actually just got back from the Impressionist Exhibition at the Modern Art Museum, which was amazing. I spent hours there admiring Monet's "Water Lilies" and "Impression, Sunrise".
+6 | I also visited the Photography Gallery in the downtown area last week, which had an amazing exhibition titled "Urban Landscapes". The black and white photographs of cityscapes at night were stunning.
+8 | I actually ended up buying a print of one of the photographs from the "Urban Landscapes" exhibition, titled "City Lights", for $50. It's now proudly displayed in my living room.
+10 | The print looks amazing in my living room! It's actually sparked a lot of conversations with guests, and I love how it adds a touch of urban sophistication to the space.
+10 | I've been meaning to look up more of their work online.
+@@ 06d1a1a0
+0 | I'm trying to keep track of my expenses for the past month.
+2 | I've bought a bunch of stuff recently.
+4 | I did buy a bunch of stuff during the Black Friday sales, including a pair of boots and a sweater from Macy's. And before that, I shopped during the VIB sale at Sephora.
+6 | I got a moisturizer and an eyeshadow palette during the VIB sale.
+8 | I also got a handbag and sunglasses at a garage sale a month ago, and a top and leggings at Target two weeks ago.
+10 | I also bought some shoes from Nordstrom Rack online three weeks ago, and a dress and trousers from Banana Republic six weeks ago during their friends and family sale.
+@@ ultrachat_203880
+@@ 37beb8da
+0 | I'm looking for some new vegan recipes to try out
+6 | I'm thinking of adding some tofu to my quinoa bowl.
+8 | I was thinking of something with an Asian-inspired flavor profile, like soy sauce and ginger.
+10 | I think I'll add some sesame seeds and green onions to the marinade for extra flavor and texture.
+@@ 56555c52_2
+0 | I'm trying to get a better grasp on my morning routine.
+0 | a 30-minute walk, breakfast, and getting ready before my day starts at 8:30 AM?
+0 | I wake up 1.5 hours before my training session to fit in some breakfast and get ready.
+2 | I'm not sure if it'll work on Mondays and Thursdays when I have my training session.
+2 | my 7:30 AM training sessions on those days
+6 | I'll try to dedicate some time on Sundays to prep my breakfasts for the week.
+@@ aba72bdf
+0 | I'm thinking of trying a new pasta recipe this week
+6 | I want to try making a cauliflower crust pizza this weekend.
+10 | I want to try reheating my cauliflower crust pizza in the air fryer.
+@@ answer_991d55e5_1
+0 | I'm 32-year-old male, and I'm trying to get a better understanding of the green card application process.
+0 | professionals with advanced degrees like myself
+2 | As a computer science professional with a master's degree from New York University
+4 | As a 32-year-old male with a master's degree in data science from New York University
+10 | I'm not sure if I want to stay in the US permanently, but I do want to work here for a few years.
+@@ ultrachat_196776
+2 | I don't want to exercise, but I don't want a flat butt either.
+4 | I'll try to do some exercises for my glutes.
+6 | working out is so boring and time-consuming.
+8 | I don't have the time or energy to exercise regularly, and I don't want to take the risks associated with surgery.
+@@ a68ad96e_1
+0 | I'm planning a trip to New York City
+0 | I stayed at a hostel in Brooklyn last month when I visited the Statue of Liberty, Central Park, and the Metropolitan Museum of Art from March 15th to 22nd.
+2 | I'm actually planning a return trip to NYC and I want to try some other hostels. I tried Joe's Pizza and Lombardi's last time, but I'm looking for some other good pizza spots in Brooklyn.
+4 | I'm still deciding on the hostel, but I'm leaning towards The Brooklyn Riviera.
+6 | I think I'll go with Robertas for a quick and delicious pizza fix.
+6 | I walked across the Brooklyn Bridge on a sunny afternoon during my last trip to NYC. The views were amazing!
+8 | I think I'll check out The High Line and Riverside Park this time around.
+8 | I visited the Metropolitan Museum of Art last time, but I'd love to explore some other ones.
+10 | I think I'll check out the MoMA and the American Museum of Natural History this time around.
+@@ sharegpt_xd1G5uV_0
+0 | My name is Scott. We see each other a few times a year.
+0 | We loved to skateboard in elementary school. She love alternative music. I played tennis. She was like a sister to me. We've known each other our entire lives. She got married about 10 years ago. They adopted a boy named Jed with her wife, Nancy. She lives near a mutual childhood friend, Abby. I live a farm in Indiana. She lives in Brooklyn.
+0 | my childhood friend, Barbara, whose nickname was Barbie.
+@@ debc34d7_2
+0 | I've been really into 80s synth-pop lately and I just added about 20 songs to my Favorites playlist in the past 5 days from this "Retro Electro" playlist on Spotify.
+2 | I've been listening to a lot of music podcasts like "All Songs Considered" and "Pitchfork", and I love getting recommendations from people who really know their stuff.
+4 | I've been listening to a lot of music on Spotify, especially on my daily commute to work. Just last week, I discovered the "Retro Electro" playlist, which has become my go-to playlist for the morning drive.
+6 | One of my favorite discoveries from that playlist is the song "Take On Me" by A-ha, which I hadn't heard in years. I've also rediscovered my love for 80s synth-pop, which has led me to explore more music from that era.
+6 | I've already saved about 20 songs to my personal Favorites playlist in the past 5 days from that playlist, so it's definitely been a great source of new music for me.
+8 | I think it's a combination of the nostalgic value and the catchy melodies. I grew up listening to this music, and it brings back fond memories of my childhood. But at the same time, the synth-heavy sound and the energy of the songs are still really appealing to me today. I love how the genre blends catchy hooks with a darker, more introspective tone.
+10 | I think my favorite synth-pop album is probably "Violator" by Depeche Mode. There's just something about the way the album balances catchy hooks with darker, more introspective lyrics that really resonates with me.
+10 | I've also been listening to a lot of Eurythmics lately, and their album "Sweet Dreams (Are Made of This)" is another favorite of mine.
+@@ ultrachat_333097
+4 | Congaree National Park sounds amazing, I'll definitely check it out. And I love visiting historic landmarks, so I'll add Burt-Stark Mansion and Trinity Episcopal Church to my list.
+6 | I'm looking forward to trying some Southern comfort food.
+@@ sharegpt_nGdPxao_0
+@@ ultrachat_326427
+12 | I hope that more religions and societies follow suit in accepting and celebrating different gender and sexual identities.
+@@ 64460e9d_1
+0 | I just finished playing The Last of Us Part II on my PS4 last month, which took me around 20 hours to complete the story mode and get the platinum trophy. I'm in the mood for something similar
+2 | I'm actually interested in God of War.
+4 | I was looking for something new.
+6 | I'm really interested in the story and characters of God of War, especially Kratos and Atreus' relationship.
+8 | I'm really excited to explore the world of God of War and experience the story and characters.
+8 | I spent around 20 hours playing The Last of Us Part II on my PS4 last month, completing the story mode and earning the platinum trophy. It was an incredible game, and I'm hoping God of War will be just as engaging.
+10 | I'm thinking of getting a new gaming keyboard to replace my old one. I've been reading reviews and watching YouTube reviews to help me decide between a few different models.
+@@ sharegpt_CWiYdQ8_13
+@@ answer_991d55e5_2
+0 | I'm trying to gather information on the green card application process. I've been living in the United States for the past five years on a work visa, sponsored by my company, and I'm planning to apply for a green card.
+2 | I'm glad I have a master's degree in data science from New York University, which should qualify me for the Advanced Degree Holders subcategory.
+4 | I've been living in the United States for the past five years on a work visa, and I'm not sure if I need any additional vaccinations for the medical examination.
+6 | I'm originally from India
+8 | Since I've been living in the United States for the past five years on a work visa, I'm not sure if I need to get any additional vaccinations.
+@@ fbd67491_2
+0 | I'm planning a potluck for our family gathering today
+0 | We have a smaller family gathering at my grandparents' place to celebrate their 50th wedding anniversary today, so I want to make something special.
+2 | I think the Spinach and Artichoke Dip and the Mini Caprese Skewers would be great appetizers. For the main course, I'm torn between the Sliders and the Chicken Caesar Wraps.
+4 | I think I'll go with the Italian-Style Sliders, with marinara sauce, mozzarella cheese, and sliced pepperoni.
+6 | I think the Classic Vanilla Cake with a light powdered sugar glaze and a simple "50" on top would be perfect. It's simple yet elegant, and I'm sure my grandparents will appreciate the thought.
+8 | I think I'll use the chocolate ganache to write the "50" on top of the cake.
+8 | I want to make it feel special and celebratory for my grandparents' 50th anniversary.
+10 | I think I'll go with a simple yet elegant table setting with a white tablecloth, gold accents, and fresh flowers. I'll also hang family photos around the room and set up a special seating area for my grandparents. For the anniversary banner, I can use a gold balloon banner with the number "50" and my grandparents' names. I'll also play their favorite music in the background and have a special toast prepared.
+@@ ultrachat_456819
+4 | I can't wait to try Pok Pok's Fish Sauce Wings.
+6 | I love spicy food
+@@ 12be262f_1
+0 | I'm currently working on a project
+0 | I just attended a 3-day project management workshop at the Marriott hotel last month, and I learned about the Agile methodology, which I'm trying to apply to my project.
+2 | My project is a marketing campaign for a new product launch, and the objective is to increase brand awareness and drive sales. The scope is to develop a social media strategy, create promotional content, and collaborate with influencers. I'm working solo on this project, and the estimated duration is about 3 months. I'm interested in using the Agile methodology, specifically the Scrum framework, which I learned about at the workshop.
+4 | I'm a bit concerned about the amount of work involved in Sprint 2.
+6 | I tend to get overwhelmed when faced with a lot of tasks at once.
+6 | I've been reviewing my notes from the project management workshop I attended at the Marriott hotel last month, and I realized I need to set up a dashboard to track my progress.
+8 | I think I'll try out Trello and see how it works for me. I like the idea of visualizing my tasks and progress on a board.
+@@ ultrachat_201613
+@@ ultrachat_275858
+6 | Out of all the themes Shakespeare explored, I find his portrayal of human nature the most fascinating.
+12 | I once saw a production of A Midsummer Night's Dream on a warm summer night in an outdoor theater. It was magical!
+@@ answer_5a0d28f8_4
+0 | I've been doing a lot of rice and roasted veggies lately, but I want to mix it up.
+0 | I tried out a new Ethiopian restaurant in town last week and loved it!
+2 | I think I'll try out the Ethiopian-inspired dishes, especially the misir wot.
+4 | I'd love to make it from scratch to go with the misir wot.
+6 | I've never worked with teff flour before, so this will be a new experience.
+@@ c328cd4f
+0 | I'm looking to improve my guitar playing
+2 | I've been wanting to learn more about fingerpicking
+4 | I've been thinking about getting into ukulele playing too
+6 | I've been thinking about starting a YouTube channel or Instagram account focused on my musical journey
+8 | I think YouTube might be a better fit for me, since I can share more in-depth videos of my playing and singing.
+10 | I think I'll focus on creating content that showcases my guitar playing and singing, and maybe even some tutorials or lessons. I'll also try to collaborate with other musicians and YouTubers to reach a broader audience.
+@@ c8c90a81_1
+0 | I'm planning a trip to Japan in April
+0 | I bought a new adapter at the airport in Dubai, and it cost 50 dirhams, which was pretty reasonable.
+2 | I was thinking of packing a portable charger as well
+4 | I'm thinking of bringing my laptop as well
+6 | I'm also considering packing a power strip, since I have multiple devices to charge at once.
+8 | I had a similar experience with adapters when I traveled to Dubai recently. I had to buy a new adapter at the airport, and it cost 50 dirhams, which was pretty reasonable.
+10 | Dubai was amazing! The flight attendants on Emirates were super friendly, and the in-flight entertainment was top-notch. I watched like 5 movies and listened to a ton of music. The vegan meal option was surprisingly delicious too. And when I arrived, I was able to stretch out a bit since I had an empty seat next to me.
+@@ answer_5a0d28f8_2
+0 | I'm planning a dinner party for this weekend
+0 | I'm thinking of serving an Indian-inspired dish, but I'm not sure what to pair with it.
+0 | I learned how to make a perfect chicken tikka masala in a class on Indian cuisine, so that's definitely on the menu.
+4 | I like the sound of the Saffron Gin Fizz and the Mumbai Mule.
+8 | I'm planning to make a big batch of saffron-infused simple syrup for my dinner party
+10 | I'm planning to make a few other Indian-inspired dishes for my dinner party, including naan bread and saag paneer.
+@@ ultrachat_553398
+@@ ultrachat_350322
+@@ ea909af1
+0 | I'm thinking of trying out a new coffee shop downtown.
+4 | I've been experimenting with different ratios
+6 | I've been playing around with the ratio too, and I think I've found a good balance - 1 tablespoon of coffee for every 6 ounces of water. It's been working out pretty well for me.
+8 | I've been meaning to cut down on caffeine, so I've switched to decaf coffee in the afternoons.
+10 | I've been thinking of trying out a coffee subscription service.
+@@ answer_5a0d28f8_3
+0 | I've been trying to cook more at home, and I want to make sure I'm using up all the ingredients I buy.
+0 | I just tried out a recipe for Korean bibimbap from the cooking class's online recipe library, and it was amazing.
+2 | I was thinking of doing a stir-fry with chicken and mixed veggies this week.
+4 | I was thinking of adding some kimchi to my stir-fry for an extra kick.
+6 | I've actually made kimchi before from a workshop I attended on fermentation.
+8 | I'm thinking of making a big batch of kimchi this weekend and experimenting with different flavor profiles.
+10 | I'm thinking of making some kimchi fried rice to go with my kimchi.
+@@ answer_5a0d28f8_1
+0 | I've been trying to eat more plant-based lately, and I recently attended a class on vegan cuisine that got me really inspired.
+2 | I'm particularly interested in the vegan stir-fry idea.
+6 | I've been meaning to try tempeh for a while now
+6 | I recently attended a workshop on fermentation at a local food co-op, where I learned how to make my own sauerkraut and kimchi.
+8 | I've been wanting to try to incorporate more fermented foods into my diet
+8 | I recently attended a class on vegan cuisine, where I learned how to make a delicious vegan lasagna with a cashew-based ricotta cheese substitute.
+10 | I'm interested in learning more about cashew-based cheese substitutes.
+@@ be0962fb_1
+0 | I've been meaning to upgrade mine for a while now.
+0 | I just found my favorite scarf that I thought I lost while unpacking the last box from my move in January. It was a box of winter clothes that I didn't need right away, and I'm glad to have it back.
+2 | I've been using my old utensils for a while now, and they're starting to show their age. I like the sound of the silicone spatulas and kitchen shears.
+4 | I think I'll check out OXO and KitchenAid for the silicone spatulas, and Wüsthof and KitchenAid for the kitchen shears.
+4 | I also need to get a new set of pots and pans soon, my old ones are starting to flake.
+6 | I've also been thinking about getting a new desk for my home office, the one I have is a bit small and cramped.
+8 | I've also been thinking about getting a new TV stand, I think I'm going to order one online this week.
+8 | I finally replaced the burnt-out light bulb in the hallway, it was driving me crazy.
+10 | I think I'll go for a simple, modern TV stand with some storage space for my gaming console and a few DVDs. I've been looking at some options on Amazon and Wayfair, and I think I'll be able to find something that fits my needs.
+10 | I've also been meaning to get some new kitchen utensils, like a new blender and a set of pots and pans. I've been using my old ones for a while now, and they're starting to show their age.
+@@ 5fcca8bc_2
+0 | I'm heading to the US soon for a semester abroad
+0 | I've been attending pre-departure orientation sessions at my home university every Friday since 3/27, which has been really helpful in preparing me for the journey.
+2 | I've already got a laptop and a portable Wi-Fi hotspot, so I don't need to worry about those.
+4 | I'm planning to stay in touch with my family and friends back home
+@@ 16d79242_4
+0 | I'm thinking of getting a pet camera to keep an eye on my cat, Luna, when I'm away. I've been reading reviews online, but there are so many options.
+0 | I've noticed she's been getting a bit bored with her toys, she's been playing with the same old laser pointer for months.
+2 | I like the sound of the Petcube Bites 2, especially with the built-in laser toy feature.
+4 | I'll definitely rotate her toys and provide new experiences to keep her engaged.
+4 | I've been thinking of taking her on more outdoor adventures. I got her a harness and leash a few months ago, but I haven't had a chance to take her on a real walk yet.
+6 | I'm thinking of taking her to the park this weekend.
+8 | I'll make sure to bring some of those treats you mentioned, especially the freeze-dried chicken ones - she loves those!
+10 | I think I'll bring a few of her favorite toys, but not the laser pointer.
+@@ ultrachat_196864
+6 | I've actually been thinking about visiting Amsterdam soon.
+@@ 90342357_3
+0 | I've been involved in a few charity events recently, like the Walk for Hunger last month, and I'm eager to do more.
+2 | I'm actually interested in volunteering at an animal shelter. I had a great experience helping out at a charity bake sale last December, and I think I'd really enjoy working with animals.
+4 | I'm really interested in volunteering at an animal shelter that's involved with a local charity event I participated in recently. You know, like the one I helped organize at my workplace last December. I'd love to help out with their fundraising efforts, especially since I've had experience with charity events like the Walk for Hunger last month.
+6 | I'm actually thinking of volunteering at a shelter that's close to where I live, so it'll be easy for me to get there regularly.
+8 | I'm planning to visit the shelter this weekend. I'll make sure to ask them about their volunteer program and how I can get involved. I'm really excited to see the shelter and meet the animals. I've had a great time participating in charity events recently, like the Walk for Hunger last month, and I'm looking forward to continuing my involvement in the community.
+10 | I'm planning to ask about their volunteer program and how I can get involved. I'll also ask about their fundraising efforts and if they need any help with organizing events or campaigns.
+@@ answer_35d6c0be_1
+0 | I'm trying to plan my schedule for the week.
+0 | my language exchange class with Juan
+2 | I remember Juan mentioned that we're meeting this week to practice some conversational dialogues.
+4 | I know it's a weekday, but I'm not sure which one.
+6 | I remember that Juan and I always meet in the evening, and I usually have dinner plans with friends on Thursdays. I'm pretty sure it's not Thursday.
+8 | I had a language exchange class at a local language school, where I'm paired with a Colombian tutor named Juan. We meet every Wednesday evening, and he helps me with my Spanish pronunciation and grammar while I assist him with his English vocabulary. Now I remember! My language exchange class with Juan is on Wednesday evening.
+@@ ebe3b6bf_7
+0 | I've been having some issues with my Netflix account lately
+0 | The video quality has been poor, and I've had to restart the app multiple times.
+0 | when I'm not binge-watching shows like "The Crown" or "The Office", I've been listening to a lot of indie and alternative playlists on Spotify lately.
+2 | I'm using my laptop to watch Netflix, and it's connected to my home Wi-Fi network. I haven't seen any error messages or codes when the issue occurs. I haven't tried watching on a different device or network yet
+2 | I recently discovered Phoebe Bridgers on Spotify, and her music has been on repeat for me.
+4 | I've been exploring the "Discover Weekly" playlist on Spotify, which has introduced me to some great new artists.
+6 | I'm always excited to discover new music.
+8 | I've already heard of Courtney Barnett and Sharon Van Etten, but the others are new to me.
+@@ answer_35d6c0be_2
+0 | I'm trying to plan a trip to Colombia
+0 | I have a language exchange session with my tutor Maria this week, so I want to make sure I'm prepared.
+2 | I'm actually meeting Maria on Thursday,.
+4 | I'm actually planning to visit the Gold Museum in Bogotá
+8 | I'm thinking of visiting the nearby Plaza de Bolívar after the Gold Museum.
+10 | I think I'll grab a snack at one of the cafes around the plaza before exploring the surrounding streets.
+@@ sharegpt_rFRu6yk_0
+0 | I want to develop a model for soccer results where I use historical results grouped into clusters using kmeans as a fundamental part of the strategy.
+@@ sharegpt_DiRAKDo_0
+@@ ultrachat_277066
+@@ ultrachat_68062
+6 | I can't wait to try it out for dinner tonight!
+10 | I'll definitely try cooking each ingredient separately and adding some Sriracha sauce to make it spicier.
+@@ 7de51ffe_1
+0 | I'm planning a road trip to the Grand Teton National Park in Wyoming
+0 | I've done a similar trip to Yellowstone last month, which was amazing - we covered around 1,100 miles in two days from our hometown in Illinois to Wyoming.
+2 | I'm thinking of taking the I-80 W route, but I'm worried about traffic.
+4 | I think I'll try to leave early in the morning around 5 am to avoid traffic. We did that on our last road trip to Yellowstone and it worked out well.
+8 | I'm definitely going to check out some of those restaurants and rest stops.
+8 | we had to stop for gas a lot on our way to Yellowstone, and it was good we did because some of those stations were pretty far apart.
+10 | I'm thinking of taking a break at the Iowa 80 Truckstop
+@@ ultrachat_308848
+6 | my cloves during the colder months
+@@ sharegpt_PfiDxfU_37
+@@ ultrachat_433104
+4 | I've always been fascinated by the history behind Doge's Palace.
+6 | I'll have to read up on the Palace's history before visiting.
+8 | I absolutely love Italian food, especially pasta, so I can't wait to try some local dishes in Venice!

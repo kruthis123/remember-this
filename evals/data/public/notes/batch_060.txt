@@ -1,0 +1,252 @@
+@@ 508d552e_5
+0 | I'm planning my meals for the week and making a grocery list. I want to make sure I'm using my coupons efficiently.
+0 | I have a coupon for $1 off a pack of chicken breasts and I want to plan a few meals around that.
+0 | I'm really happy with my meal planning so far - I meal planned and made a grocery list yesterday and I'm expecting to save $3 on my total grocery bill by using my coupons wisely.
+2 | I like the Chicken Fajitas idea
+4 | I think I'll go with the bell peppers. I'm not too comfortable with a lot of heat in my food.
+4 | I've been keeping them in a binder
+6 | I think I'll stick with the binder system, but I'll try to organize them by expiration date so I can use the ones that are closest to expiring first.
+8 | I was thinking of planning a meal for next week using the chicken breasts I'm buying this week.
+10 | I think I'll go with the Chicken Salad idea. I love salads
+@@ sharegpt_CpVLHnZ_62
+@@ ultrachat_324444
+2 | I'm feeling a little nauseous and my stomach is upset
+4 | I don't have the time to go to the doctor.
+6 | I still don't think it's that serious.
+8 | I really don't want to go to the doctor.
+@@ answer_d3bf812b_2
+0 | I'm trying to plan out my week ahead.
+0 | I'm thinking of rewarding myself with a post-workout smoothie on Saturday, since I've been consistent with my gym routine - four times a week, actually.
+2 | I'm thinking of trying out the Quinoa and Roasted Vegetable Bowls recipe this Sunday.
+4 | I think I'll try adding grilled chicken and black beans to the quinoa bowls.
+4 | I just finished my last one on Saturday and I'm looking for something new.
+6 | I'm in the mood for a mystery/thriller.
+8 | I'll definitely add it to my reading list.
+8 | I need to plan out my week ahead.
+10 | I currently use a habit tracker app to keep track of my daily and weekly tasks, as well as my meditation and exercise routine. It's been really helpful in keeping me consistent and on track. I also try to dedicate specific days to certain tasks, like Fridays for admin tasks and Sundays for meal prep.
+@@ b2d284b1
+0 | I'm trying to get more into acting
+2 | I've been doing some acting workshops lately
+4 | I've been doing some acting workshops lately.
+4 | I just attended a 3-day theater workshop at the local community center last month, and it was really helpful in building my confidence.
+6 | I think the most valuable thing I took away from the workshop was the importance of trusting my instincts and not overthinking my actions. Our instructor kept reminding us to focus on the moment and respond truthfully to our scene partners. It was really helpful in letting go of my self-doubt and just being present in the scene.
+8 | I did notice a difference in how I felt during the scenes. I felt more relaxed and confident, and my scene partners seemed to respond more positively to me as well.
+8 | I have been trying to apply this mindset to other areas of my life.
+8 | I've been doing some volunteer work backstage at a children's theater production, and I found myself getting anxious about making mistakes. But then I remembered what our instructor said about trusting my instincts, and I took a deep breath and just focused on the task at hand. It really helped me stay calm and focused.
+8 | I'm thinking of putting together a short play with some friends. We're still brainstorming ideas, but we're considering something by Samuel Beckett.
+10 | We're still in the brainstorming phase, so we haven't settled on a specific play yet. We're all fans of Beckett's unique style and tone, so we're thinking of staying true to that. But at the same time, we want to make it our own and bring a fresh perspective to the material.
+10 | I think what draws us to Beckett is the way he explores the human condition and the absurdity of life.
+10 | I'm always looking to stay involved in the community and learn from other artists.
+@@ 6f8f4c80_1
+0 | I'm really interested in contemporary literature, especially books that explore diversity and representation.
+0 | I attended a panel discussion on that very topic at the city convention center today, featuring authors Nicola Yoon, Angie Thomas, and Jason Reynolds.
+2 | I've been meaning to read more novels-in-verse, so "The Poet X" caught my attention.
+4 | I'm really interested in the way the verse format amplifies the emotional impact of the story. I've been to a few author readings recently, and I've noticed how effective it can be when authors read their poetry aloud. Emma Taylor, the author of "The Whispering Walls", has a great reading style that really brings her work to life.
+6 | Emma Taylor has a very conversational tone when she reads, which makes the audience feel like they're having a personal conversation with her. She also has this gentle, soothing voice that draws you in and makes you want to listen to her for hours.
+6 | I feel like that's something that really resonates with me, and I'd love to read more about it.
+8 | I'm familiar with some of those authors, but I haven't read all of their works. I think I'll start with "The Brief Wondrous Life of Oscar Wao" since I've been meaning to read it for a while now. I've heard great things about Junot Díaz's writing style and the way he weaves together different narratives.
+8 | I've been thinking about starting a book journal to keep track of all the books I've read and the authors I've met.
+10 | I'm excited to include a section for author events and signings, as well as a section for quotes and passages that resonated with me.
+10 | I also want to include a section for my personal reflections and thoughts on the book, as well as any connections I make to my own life or experiences.
+10 | I'm thinking of using a physical notebook with a mix of writing and collage elements. I love the idea of making it visually appealing and personal.
+@@ sharegpt_I0uNTjm_16
+@@ ultrachat_360867
+@@ 2946bf12
+0 | I'm looking to improve my 5K time
+6 | I've been experiencing some tightness in my IT band and hip flexors lately, especially after my Saturday morning bike rides.
+10 | I'm feeling a bit tight in my IT band and hip flexors after my Saturday morning bike ride.
+@@ ultrachat_354946
+2 | That's one of my favorites!
+@@ e4881cbd_4
+0 | I'm thinking of expanding my online presence, but I'm not sure where to start. I've been doing pretty well at local markets, like the Tuesday evening night market - I had a particularly good night two weeks ago, selling around $300 worth of candles and soaps.
+2 | I think I'll start by setting up a business Facebook page and Instagram account.
+2 | my products are visually appealing like candles and soaps
+4 | I think I'll start by posting some product showcases on both Facebook and Instagram, and then try to engage with my audience by responding to comments and messages. I'll also try to share some behind-the-scenes content to give my followers a sense of how I create my products.
+6 | I'll try to keep my captions and descriptions concise and engaging, and make sure to include relevant hashtags and calls-to-action. I'll also experiment with different tones and voices to see what works best for my brand. Since I've had a particularly good night at the Tuesday evening night market two weeks ago, selling around $300 worth of candles and soaps, I might mention that in my captions to build credibility and trust with my audience.
+8 | I think I'll start by sharing some customer photos on my social media stories and feed, and create a branded hashtag to encourage more user-generated content. I'll also add a call-to-action to my packaging and website, asking customers to share their experiences with my products. Since I've had a successful night at the Tuesday evening night market, I might share some behind-the-scenes content from that event to give my audience a glimpse into my process.
+10 | I think I'll start by running a photo contest, asking followers to share a photo of them using my products, and choosing a winner based on creativity or popularity. I'll promote the contest across all my social media platforms, use relevant hashtags, and encourage engagement by asking followers to share their experiences with my products. Since I've had a successful night at the Tuesday evening night market, I might share some behind-the-scenes content from that event to give my audience a glimpse into my process and build excitement for the contest.
+@@ ultrachat_144730
+8 | I'm definitely adding these to my playlist.
+@@ ultrachat_186481
+4 | I've never really listened to industrial music before.
+6 | I'll definitely give those songs a listen.
+8 | I'll definitely check out Fractured's website and social media pages to see if they have any upcoming shows.
+10 | I just checked out Fractured's website and they have a few upcoming shows in my area. I'm definitely going to try to attend one!
+@@ 89b1028d_1
+0 | I'm planning to create a memory book for my family
+0 | I'm thinking of dedicating a section to my paternal grandmother, who passed away on February 10th.
+2 | I like the idea of including a biography and photos of my grandmother.
+2 | her struggles with Alzheimer's disease, as it was a big part of her life towards the end
+4 | I'll make sure to approach the section with sensitivity and respect for my grandmother's memory.
+8 | I'll definitely consider sharing this section with my family members and close friends, and ask for their input and perspectives.
+8 | One thing I'm also considering is including a section on the lessons I've learned from my grandmother's journey with Alzheimer's.
+10 | I'll definitely consider including a section on the lessons I've learned from my grandmother's journey with Alzheimer's.
+10 | I want to make sure it flows well and is easy to follow.
+@@ 89c1cdfa_1
+0 | I'm considering taking a certification course in digital marketing to stay updated with the latest trends.
+0 | I recently filled out a survey for my alma mater and realized it's been five years since I graduated with a Bachelor's degree in Business Administration.
+2 | I'm particularly interested in the HubSpot Academy and Google Analytics Academy certifications.
+4 | I think I'll start with the HubSpot Inbound Marketing Certification. Since I've been attending online courses to improve my data analysis skills
+6 | I've been thinking about my career growth and how my education has played a significant role in it. I've been considering pursuing an MBA, and I've been researching different universities and programs.
+8 | I've been thinking about how my education has shaped my career, and I realized that it's been five years since I graduated with a Bachelor's degree in Business Administration.
+@@ answer_f6168136
+0 | I need to update my address with my health insurance provider.
+0 | I just recently changed my last name, and I'm still getting used to it - it's funny, my old name was Johnson, but now it's Winters.
+2 | I think I'll call them, it's easier to get it done quickly.
+4 | I don't want to lose my friends and memories
+10 | I need to update my credit card information with my new name as well.
+@@ sharegpt_3dtASzd_0
+@@ ultrachat_168639
+@@ fc6549b2
+0 | I'm trying to get back into swimming
+2 | I've been pretty active lately, and I'm thinking of joining a master's swim program to improve my technique. I've been doing a lot of other sports too, like volleyball, running, tennis, and cycling.
+4 | my Fitbit, Strava, and swim logs
+6 | I'm thinking of adding a section to my dashboard that shows my upcoming sports events and activities. I've got a few things lined up, like the volleyball league on Thursdays and the pick-up soccer game on Sundays.
+6 | my yoga classes and cycling events
+8 | I think it's a good idea to include all my sports-related activities in one place. I'm planning to create a calendar view that shows all my upcoming events, with different colors or icons for each type of activity.
+8 | I'll also add a section for notes or reminders, so I can jot down any specific things I need to do or bring to each event.
+8 | I realized that I started participating in it around mid-June, and we've had a pretty good run so far. We're currently ranked 3rd in the league standings.
+10 | I think I'll just celebrate with my teammates after our next game. We usually grab some drinks and food together after the game
+10 | I'll definitely consider adding some metrics to monitor my performance and my team's performance in the volleyball league.
+@@ sharegpt_qLEszEA_235
+@@ answer_70dc7d08_1
+0 | I'm looking for some gift ideas for my sister's birthday, which is coming up soon. I'd like to get her something nice, but I'm on a budget.
+0 | I attended the annual Holiday Market at the local mall a week before Black Friday, and I saw some unique handmade jewelry there, but I'm not sure if that's her style.
+4 | I think a customized phone case or a personalized journal could be a great idea.
+6 | I think I'll try out Canva or Adobe Spark to design a custom phone case. I've heard of them before, and they seem easy to use.
+8 | I think I'll keep it simple and add her name in a elegant font, and maybe a small message like "Sis" or "Birthday Girl" to make it more personal.
+8 | I attended the annual Holiday Market at the local mall a week before Black Friday, and I saw some unique handmade jewelry there that I think she might like.
+10 | I think I'll go back to the Holiday Market and take a closer look at the jewelry vendors. I remember seeing a few pieces that caught my eye, but I wasn't sure if they were the right fit for my sister.
+@@ sharegpt_Rz6qxHY_0
+@@ ultrachat_197468
+@@ sharegpt_BQ3jrV3_0
+10 | I want to propose a cultural project in Tenerife (Canary Islands).
+@@ ultrachat_212877
+6 | I've heard that tourism is picking up in Roscommon, especially with all the beautiful lakes and countryside.
+8 | I've been thinking about taking a trip to Roscommon soon.
+10 | I think I'll definitely check out Strokestown Park and Lough Key Forest Park.
+10 | I'd love to try some local cuisine.
+@@ answer_70dc7d08_2
+0 | I'm looking to upgrade my phone case and screen protector.
+0 | I got my iPhone 13 Pro at a discounted price of $800 from Best Buy on Black Friday, which was a great deal considering the regular price was $1,000.
+2 | I'm planning to use my phone more outdoors and want to make sure it's protected from water and dust.
+4 | I'm also planning to buy a new TV
+6 | I'm looking for a TV with good picture quality and HDR support. I scored an amazing deal on a 4K TV from Amazon on Cyber Monday, getting 30% off the original price of $1,200.
+8 | I'm looking for a TV with a similar price point to what I got on Cyber Monday, around $800-$1,000.
+10 | I'm also looking for a soundbar to complement my new TV.
+10 | a budget of around $200-$300
+@@ sharegpt_xOzzaof_0
+@@ 78c3d7ab
+0 | I'm thinking of recording a walkthrough for Resident Evil Village, but I'm not sure what software to use for screen recording and video editing.
+2 | I've heard of OBS Studio and Adobe Premiere Pro before, but I've never used them.
+4 | I think I'll try out OBS Studio first since it's free and has more customization options.
+6 | I'm thinking of recording a walkthrough for Resident Evil Village, and I want to focus on the game's story and characters.
+8 | I think I'll focus on the story and characters of Resident Evil Village, and try to create a narrative thread throughout my walkthrough. I'll also make sure to research the game's lore and backstory to provide more context for my viewers.
+10 | I'm thinking of creating a series of walkthroughs for Resident Evil Village, each focusing on a specific aspect of the game's story or characters.
+@@ ultrachat_345992
+@@ sharegpt_f9Y3Wf3_9
+@@ be32ad25_3
+0 | I just finished a great binge-watching session of Schitt's Creek on Netflix - it took me about two weeks to finish all six seasons, and I loved it!
+2 | I'm really in the mood for something with great characters and humor.
+2 | I've been on a bit of a media kick lately - I just watched the play "Hamilton" on Disney+ a few weeks ago and loved it, and before that, I binge-watched all six seasons of Schitt's Creek on Netflix in two weeks. Musicals and TV shows with great characters have really been my thing lately.
+4 | I've been hearing good things about it
+6 | I'm really interested in Ted Lasso now! I love the sound of the characters and the humor. I think I'll give it a try.
+6 | I recently watched the play "Hamilton" on Disney+ and loved it, and before that, I binge-watched all six seasons of Schitt's Creek on Netflix in two weeks. It's been a great few weeks for media consumption!
+8 | I actually just rewatched "La La Land" on Amazon Prime recently, and it reminded me of how much I love musicals. The music and cinematography were so beautiful, and I found myself singing along to the soundtrack for days afterward.
+@@ answer_70dc7d08_abs_2
+0 | I'm looking to upgrade my phone case and screen protector.
+0 | I got my iPhone 13 Pro at a discounted price of $800 from Best Buy on Black Friday, which was a great deal considering the regular price was $1,000.
+2 | I'm planning to use my phone more outdoors and want to make sure it's protected from water and dust.
+4 | I'm also planning to buy a new TV
+6 | I'm looking for a TV with good picture quality and HDR support. I scored an amazing deal on a 4K TV from Amazon on Cyber Monday, getting 30% off the original price of $1,200.
+8 | I'm looking for a TV with a similar price point to what I got on Cyber Monday, around $800-$1,000.
+10 | I'm also looking for a soundbar to complement my new TV.
+10 | a budget of around $200-$300
+@@ answer_70dc7d08_abs_1
+0 | I'm looking for some gift ideas for my sister's birthday, which is coming up soon. I'd like to get her something nice, but I'm on a budget.
+0 | I attended the annual Holiday Market at the local mall a week before Black Friday, and I saw some unique handmade jewelry there, but I'm not sure if that's her style.
+4 | I think a customized phone case or a personalized journal could be a great idea.
+6 | I think I'll try out Canva or Adobe Spark to design a custom phone case. I've heard of them before, and they seem easy to use.
+8 | I think I'll keep it simple and add her name in a elegant font, and maybe a small message like "Sis" or "Birthday Girl" to make it more personal.
+8 | I attended the annual Holiday Market at the local mall a week before Black Friday, and I saw some unique handmade jewelry there that I think she might like.
+10 | I think I'll go back to the Holiday Market and take a closer look at the jewelry vendors. I remember seeing a few pieces that caught my eye, but I wasn't sure if they were the right fit for my sister.
+@@ 2cfd748e_5
+0 | I'm having trouble sleeping lately
+0 | I've been watching Gentle Whispering ASMR videos for the past month, and I remember watching her video on "Personal Attention" on February 15th, it really helps me unwind.
+2 | I've also been watching a lot of educational content on YouTube, like Crash Course and Vsauce
+4 | I've been really interested in the science of dreams lately, I remember watching a video on it by AsapSCIENCE on January 20th and it really caught my attention.
+6 | I've also been getting into gaming content, especially Fortnite gameplay videos
+8 | I've also been watching some beauty tutorials and vlogs from NikkieTutorials
+10 | I've been enjoying NikkieTutorials' beauty tutorials and vlogs
+10 | I'm interested in makeup tutorials and product reviews.
+@@ ultrachat_197390
+10 | I don't really care about fashion or clothing during the Crusades. I'm more interested in the battles and the tactics used.
+@@ sharegpt_VuhKH2K_0
+@@ 65c21f34_1
+0 | I'm looking to insure my new vintage Omega Seamaster watch.
+0 | I recently picked up a rare 1985 Nike Air Jordan 1 shoe from an online auction site for $1,200 - I'm thinking of insuring that too.
+2 | my grandmother's antique diamond necklace
+4 | I've been thinking of selling my rare 1960s-era Beatles vinyl record online.
+6 | I'm actually thinking of listing it on eBay, but I'm not sure how to determine the starting price.
+8 | I think I'll start my auction at $450, and I'll make sure to include high-quality photos and a detailed description of the record's condition. I'll also mention that it's a rare 1960s-era Beatles vinyl record, which should attract some serious collectors.
+10 | I'll also include some background information on the Beatles and the significance of this particular record to appeal to collectors.
+@@ f10be626
+0 | I'm trying to plan my next trip and was thinking about my past travel experiences.
+2 | I'm looking for a mix of outdoor adventures and cultural exploration. My budget is around $2000 for the trip. I have 5-7 days for the trip. I'm open to new destinations. I prefer Airbnb. I'm looking for a mix of relaxation and adventure. I've traveled solo before, and I enjoyed the freedom to do what I want.
+4 | I've been thinking about my past family trips and how they compare to my solo travels.
+4 | I remember our last family trip to Hawaii was amazing, but it was so hectic managing the kids' schedules and nap times.
+4 | I think I'm leaning towards Medellín, Colombia.
+6 | I was thinking about my previous family trip to Hawaii and how different it was from my solo travels.
+6 | I'm concerned about the safety aspect, but it sounds like the city has made a lot of progress.
+6 | I'd like to stay in a safe and convenient area with access to good restaurants and transportation.
+10 | I'll start looking for Airbnb options in El Poblado or La Llanura.
+@@ 536c3cdd
+0 | I'm trying to plan a social media campaign for my freelance writing services.
+2 | I'm also thinking of running a Twitter chat to promote my services and engage with potential clients.
+4 | I'm actually thinking of hosting a Twitter chat on the importance of sustainable practices in the beauty industry, which is a topic I'm passionate about. I participated in a similar chat two weeks ago, where we discussed the impact of sustainable packaging on the environment.
+6 | I'm thinking of asking participants to share their favorite sustainable beauty brands or products, and how they incorporate eco-friendly practices into their daily routines.
+8 | I'm thinking of asking participants to share their favorite sustainable beauty brands or products, and how they incorporate eco-friendly practices into their daily routines. I also want to ask them about their thoughts on the impact of sustainable packaging on the environment, since I participated in a similar Twitter chat two weeks ago that focused on that topic.
+10 | I think I'll ask participants to share their thoughts on the impact of sustainable packaging on the environment, and how they think beauty brands can improve their sustainable packaging practices. I'll also ask them to share their favorite eco-friendly beauty products and how they incorporate sustainable practices into their daily routines.
+@@ fda42399_3
+0 | I'm trying to get more organized with my daily routine.
+0 | I've been meeting her at 2 pm on Tuesdays and Thursdays.
+2 | I think I'll try the digital calendar method.
+2 | I've been really into peach tea lately, but I'm open to trying new flavors.
+4 | I'm also meaning to pick up a box of that green tea my colleague Emma introduced me to - she swears by it.
+6 | Emma is really lovely! We usually catch up on our weekends, talk about our projects at work, and sometimes share some funny stories. It's a nice way to take a break from the afternoon slump and refocus for the rest of the day.
+8 | I actually have a French press that I use to brew my morning coffee, but I've been thinking of getting a tea infuser for my afternoon tea sessions.
+10 | I think a silicone infuser would be a good option for me. I like that they're easy to clean and flexible.
+@@ ultrachat_374236
+6 | I'm going to look into supporting local farmers using sustainable practices.
+@@ ultrachat_369490
+8 | I'll definitely check out the local government website and see if there are any public art organizations in the area.
+@@ b8adda7f_1
+0 | I'm planning a trip to Hawaii and I'm considering flying with Hawaiian Airlines.
+0 | I just got back from a trip to Chicago and had a great experience on my return flight - I took American Airlines flight AA456 from ORD to LAX and was upgraded to first class, which was amazing!
+2 | I'm interested in the Extra Comfort seats
+2 | I was surprised by the upgrade on my American Airlines flight because I didn't expect it, since I'm not a frequent flyer with them, but I guess my frequent flyer status helped!
+6 | I'm considering booking a morning flight
+8 | I had a great conversation with a passenger named Rachel on my recent American Airlines flight from ORD to LAX, she was a business traveler heading to a conference in LA.
+10 | No, it was just a casual conversation. We chatted for a bit, exchanged some travel stories, and then went back to our own activities. It was a nice, friendly conversation, but we didn't exchange contact info or anything like that.
+10 | I'm really hoping to accumulate more miles on my Chase Sapphire credit card so I can redeem them for a free flight to Hawaii later this year.
+@@ sharegpt_9srz3L6_3
+@@ 9c5f1314_1
+0 | I'm planning a birthday dinner for my sister this weekend
+0 | I just got back from a shopping trip to the mall last weekend and got her a beautiful necklace from Tiffany's, and I also got my mom a customized photo album from Shutterfly for her anniversary, which cost around $50 and turned out really nice.
+2 | My sister loves chocolate, so the Decadent Chocolate Lava Cake sounds amazing.
+4 | I'm also giving her a $200 necklace from Tiffany's
+6 | I think I'll add a scoop of vanilla ice cream to the lava cakes to provide a nice contrast.
+6 | I also got my mom a customized photo album from Shutterfly for her anniversary, and it turned out really nice. It cost around $50 and was a great way to preserve some of our favorite family memories.
+8 | I'm also planning to give my sister the gift card to her favorite restaurant, which cost $50, so she can treat herself to a nice dinner with her friends.
+10 | I think I'll go with a decorative plate and arrange the lava cakes, gift card, and necklace on it.
+@@ ultrachat_97683
+@@ 25432e10
+0 | I'm looking to get a car cover for my Toyota Corolla.
+2 | I'm looking for something that can keep all my emergency stuff tidy and easily accessible.
+4 | my oil change and tire rotation
+6 | I've been using a local mechanic shop near my house and they're always very reliable and reasonably priced.
+8 | I think I'll stick with my current mechanic. They've been reliable and reasonably priced, and I've built a good relationship with them.
+8 | I'd love to save some money on my next oil change or tire rotation.
+10 | I think I'll check out RetailMeNot and Coupons.com to see if I can find any deals on oil changes or tire rotations.
+@@ sharegpt_6CsjCEy_0
+0 | I have a production facility on Poland that can produce high end climbing walls, climbing wooden volumes and all special interior a climbing or bouldering gym needs. I have a Team in Germany that consists of one architect, one projectmanager and a finance manager, a marketing manager and a interior designer.

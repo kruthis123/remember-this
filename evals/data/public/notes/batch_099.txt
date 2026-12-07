@@ -1,0 +1,355 @@
+@@ stale-28daa975-43
+0 | I'm trying to plan some healthy meals for the week.
+0 | I've been doing pretty well with meal prep, but I have to admit I've had a few slip-ups - like when I grabbed chips and a soda at the convenience store on Monday, or when I caved in to that amazing ice cream on Friday... and a couple of other times, so yeah, 4 times in the past two weeks I gave in to unhealthy snacks.
+2 | I like the roasted vegetable quinoa bowl idea, but I was thinking of something a bit more portable. The roasted veggie wrap sounds like a great option for lunch.
+4 | I think I'll try the avocado ranch dip, it sounds creamy and delicious. Also, I was thinking of trying to make my own granola at home
+6 | I'm thinking of trying out the roasted vegetable soup recipe you provided earlier.
+8 | I'll definitely try adding some protein and grains to make the soup more substantial.
+8 | I was thinking of making some homemade energy balls to snack on.
+10 | I'll have a few of those energy balls as a snack later.
+10 | I've been thinking about my snacking habits, and I realized I've given in to temptation four times in the past two weeks. I'm trying to do better, but it's not always easy!
+@@ stale-28daa975-45
+0 | I'm having some issues with the Wi-Fi signal in my bedroom
+0 | I've got a pretty solid setup at home, I can even control my smart bulbs using voice commands with my Amazon Echo Show, which is really convenient.
+2 | I've got an Asus RT-AC68U router, and it's located in a central spot in my living room. The bedroom is about 20 feet away, with a couple of walls in between. I've got a range extender in the living room, which helps with coverage, but the signal is still a bit weak in the bedroom. I've got a laptop and a smart speaker connected to the Wi-Fi in the bedroom, and they both experience slow speeds and occasional disconnections. I've tried restarting the router, but it doesn't seem to make a difference.
+4 | I'll try moving the router to a higher location and see if that helps. I've also been meaning to update the firmware, so I'll do that too.
+8 | I'll definitely check out the range extender's documentation and manufacturer's website to see what monitoring options are available.
+8 | It's getting a bit messy back there!
+@@ stale-2929006d-02
+0 | I'm planning a ski trip
+0 | I'm actually driving up to Lake Tahoe with my family today for a ski vacation, so I'm pretty excited!
+6 | I've been to Auburn before, it's a really cute town. We actually stopped there for lunch on our way to Yosemite last time.
+10 | I'm thinking of renting some ski equipment instead of bringing my own.
+@@ stale-2929006d-05
+0 | I’m trying to figure out how to set better boundaries with friends and family without coming off flaky. I really make an effort to attend whenever there's a planned gathering, since being present is how I value the experience. But lately I’m getting stretched thin with overlapping plans and last-minute invites
+4 | I want to be clear I need more notice going forward
+@@ stale-2929006d-07
+0 | I'm planning a solo trip and I want to get some recommendations for must-try foods in Japan.
+0 | I've been to Tokyo and Osaka before, and I loved the food scene in both cities.
+2 | I'm particularly interested in trying the soup curry in Hokkaido and the okonomiyaki in Hiroshima.
+4 | I actually visited Tokyo and Osaka on my previous solo trip to Japan, and I'm excited to venture out to these new regions.
+6 | I'm thinking of exploring more of Japan's rural areas and national parks.
+8 | I'm interested in exploring more of Japan's rural areas and national parks.
+10 | I'd love to explore more of Japan's rural areas and national parks. The ones you mentioned, such as Shikotsu-Toya and Akan Mashu, seem like great options. I'm particularly interested in visiting Hokkaido, as I've heard the scenery is stunning.
+@@ stale-2929006d-09
+0 | I recently participated in a webinar on digital marketing on January 24th, and I'm interested in implementing some of the strategies I learned into my own marketing campaign.
+2 | I'm looking to drive website traffic and generate leads. The webinar covered the latest trends in social media advertising, and I'm particularly interested in Facebook and LinkedIn ads. One of the strategies that resonated with me was the importance of targeting specific demographics and creating engaging ad content.
+4 | I'm going to start by setting up a test campaign on Facebook.
+8 | I'm going to go ahead and set up my tracking pixel and UTM parameters for my Facebook ad campaign.
+10 | I'm going to go ahead and create some ad content for my Facebook ad campaign.
+10 | I remember learning about targeting specific demographics in the webinar on digital marketing I attended on January 24th.
+@@ stale-2929006d-11
+0 | I'm looking for some DIY project ideas for my upcoming weekend. I recently discovered this awesome channel called "The King of Random" and I'm obsessed with their DIY tutorials and life hacks.
+2 | I'm also interested in learning more about personal finance and investing
+2 | I've been really into watching videos from Dave Ramsey and Graham Stephan lately.
+4 | I've been really into personal finance and investing lately, and I appreciate these resources. I've also been trying to be more mindful of my screen time, so I've been setting a timer to limit my YouTube watching to specific times of the day.
+6 | I've been really interested in learning more about ASMR content lately, and I've been enjoying the videos from Gentle Whispering and Heather Feather.
+8 | I've been really enjoying the DIY tutorials and life hacks from The King of Random
+8 | I'm particularly interested in projects that can help me optimize my space and reduce clutter.
+10 | I'm interested in exploring more about personal finance and investing. I've been watching videos from Dave Ramsey and Graham Stephan, and I'm curious to learn more about the stock market and investing strategies.
+@@ stale-2929006d-21
+0 | I've been using an all-purpose cleaner
+0 | I've been doing a good job of staying on top of cleaning the bathroom lately, thanks to a reminder that goes off every Sunday morning.
+2 | I'm also considering adding some plants to the bathroom to make it feel more spa-like.
+4 | I'm thinking of getting a small orchid for the bathroom
+6 | I think I'll go with a Phalaenopsis orchid, since it's easy to care for and can tolerate low light. I've been doing a good job of staying on top of cleaning the bathroom lately, thanks to a reminder that goes off every Sunday morning.
+8 | Now that I've decided on the orchid, I'm thinking of getting a new shower curtain to match its tropical vibe. I've seen some fun, tropical prints online, but I'm not sure if they'll really work in my bathroom.
+10 | I think I'll go with a shower curtain featuring a palm frond print. It's a classic tropical motif that will tie in nicely with my new orchid and add a touch of elegance to my bathroom.
+@@ stale-2929006d-23
+0 | I'm considering renovating an old farmhouse on a 5-acre property I inherited from my late grandfather in the countryside.
+2 | I'm also considering using the land around the farmhouse to create a garden or even a small farm.
+4 | I'm thinking of possibly selling the land, but I'm not sure if I'm ready to let it go yet.
+6 | I'm also thinking about renovating my own house
+6 | I've inherited a lot of old tools from my grandfather, and I've been using some of them to fix up my own house, which has been a nice feeling.
+8 | I'm thinking about using some of my grandfather's old tools to fix up the farmhouse I inherited from him.
+10 | I'm thinking of using some of the tools to fix up the farmhouse, especially the old farmhouse's garden.
+@@ stale-2929006d-31
+0 | I'm planning to expand my garden and want to know what other veggies I can plant alongside my tomatoes, cucumbers, and bell peppers.
+0 | I filled the new raised bed with a type of soil that is rich in nutrients and organic matter, which I think will support their growth.
+2 | I'm considering adding some marigolds to my garden, but I've never grown them before.
+4 | I'm thinking of adding some carrots to my garden as well.
+8 | I'm also considering adding some zucchini to my garden.
+10 | I filled the new raised bed with a type of soil that is rich in nutrients and organic matter, which I think will support the growth of my veggies, including the zucchini.
+@@ stale-2929006d-34
+2 | I’ve started taking on those month-long contract gigs where you live on-site—no visitors, no leaving the grounds unless there’s an emergency. It’s strange how quickly your world shrinks to whoever’s in the same building and whatever’s on the bulletin board.
+4 | The tricky part is there’s not much privacy—people notice if you’re suddenly not at meals or you skip the common room, and then it turns into “you okay?” conversations.
+4 | you’re going to be around the same people 24/7 for weeks
+@@ stale-2929006d-36
+0 | I became a lacto-ovo vegetarian today, so I'm excited to explore more plant-based options.
+2 | I'm especially excited to try out the veggie omelette and the roasted vegetable quinoa bowl.
+4 | I've been meaning to explore more plant-based milk options.
+6 | I've been meaning to try out oat milk as well.
+8 | I just wanted to mention that I became a lacto-ovo vegetarian today, so I'm excited to explore more plant-based options like oat milk.
+10 | I think I'd like to explore more vegetarian recipes that incorporate eggs as a protein source.
+@@ stale-2929006d-46
+0 | I'm trying to get a better handle on my spending habits
+0 | I've been noticing that I tend to splurge on luxury items every now and then, like that designer handbag I just got from Gucci for $1,200, but I also try to balance it out with more budget-friendly options.
+2 | I'd say I splurge on luxury items every few months, usually when I'm feeling stressed or celebratory. I don't really set a budget beforehand, which is probably a bad habit.
+6 | I think I tend to splurge on high-end accessories like handbags and shoes, but also occasional luxury clothing items like evening gowns. I've been trying to justify these purchases by telling myself they're investment pieces, but deep down, I know it's often just an emotional response to a particular occasion or mood.
+8 | I like the idea of setting a "treat yourself" budget. That way, I can still get the luxury items I want without feeling too guilty about it.
+10 | I think I can work with that formula.
+@@ stale-2929006d-48
+0 | I'm looking to explore some new meditation techniques to mix up my morning routine. I start my morning with a 30-minute meditation session
+2 | I'm interested in trying out the Loving-Kindness Meditation.
+4 | Since I already meditate for 30 minutes every morning, I think I'll try to incorporate the loving-kindness meditation into the last 10 minutes of my session.
+6 | I think I'll try the transition technique you suggested, starting with a few deep breaths and then shifting my focus to my heart center.
+6 | I've been noticing that my most productive hours are usually between 2-4 pm, when I can focus on complex tasks without too many distractions.
+8 | I think I'll try to prioritize my tasks and eliminate distractions during my most productive hours. I've also been meaning to try the Pomodoro Technique, so I'll give that a shot. One thing I've noticed is that I tend to experience a natural slump around 3 pm, so I'll make sure to take a short break and stretch or move around during that time.
+10 | I'm going to try some of these snacks and see what works best for me. I've also been thinking about my evening routine and how I can minimize screen time before bed.
+@@ stale-2ba8e3f4-12
+2 | One thing that’s been bothering me is that I usually wake up several times throughout the night, so I never really feel fully rested.
+4 | I usually wake up 3–5 times a night. Sometimes I fall back asleep in a few minutes, but other times I’m up for 20–40 minutes. I don’t usually feel panicky, but my brain can get “on” and start thinking. I do drink coffee most days (sometimes as late as 2–3pm), and I’ll often have a glass of wine with dinner. Bedroom is fairly dark, but I sometimes wake up feeling too warm. I don’t think I snore (no one’s mentioned it), but I do wake up with a dry mouth sometimes.
+8 | I’ll do one change at a time.
+@@ stale-2ba8e3f4-24
+0 | I'm planning a new trip and I'm trying to decide between a few different cities. I've been to Chicago recently, actually - I went for a conference from March 28th to 31st and it was my second time visiting the city.
+2 | I'm considering a few cities in Europe, actually. I've already been to Paris, Amsterdam, and Berlin, but I've never been to Italy.
+4 | I'm actually trying to decide between Rome and Milan
+6 | I'm actually more interested in the high-end fashion boutiques on Via Montenapoleone.
+8 | I'm actually thinking of visiting Gucci's flagship store on Via Montenapoleone. I've heard it's one of the most impressive stores on the street, and I'm a big fan of their luxury leather goods.
+10 | I'm actually thinking of treating myself to a new handbag, maybe something from their latest collection. I've been eyeing their Dionysus bag, but I'm not sure if I should go for the classic design or something more bold and eclectic.
+@@ stale-2ba8e3f4-25
+0 | I'm considering participating in the Night Market at the old warehouse district, but I need to finalize my product line and pricing.
+0 | I've been pretty active in the local market scene lately - just three weeks ago, I sold 25 jars of my homemade strawberry jam and 15 bouquets of fresh flowers at the Spring Fling Market at the local community center.
+2 | I'm also thinking about joining the local Makers' Guild, which would give me access to shared workspace and equipment.
+4 | I've been thinking about offering a soap-making workshop at the guild's shared workspace, which would allow me to share my knowledge and skills with other members, and also generate some additional income.
+6 | I'm thinking of offering a discount to guild members, as well as a bundle deal for students who sign up for multiple workshops.
+8 | I've been thinking about offering a free consultation to potential students who are interested in my soap-making workshops, but aren't sure if it's right for them.
+@@ stale-2ba8e3f4-27
+0 | I'm planning a trip to Chicago soon
+0 | I've been to Chicago before, but it was for a funeral, so I didn't get to explore much. I flew out to Chicago for the funeral and spent a few days with Rachel and her family, but we mostly stuck to comfort food during that time.
+2 | I'm looking for something more casual and affordable.
+4 | I'm actually thinking of trying some deep dish pizza while I'm in Chicago.
+6 | I remember trying deep dish pizza for the first time when I was in Chicago for a funeral, but I didn't get to explore many other options.
+8 | I'm thinking of trying some other types of food while I'm in the West Loop, maybe some Italian or Mexican.
+10 | I'm actually thinking of trying some Italian food, maybe something with pasta.
+@@ stale-2ba8e3f4-29
+0 | I'm planning a trip to Amsterdam and I need some help with packing.
+0 | I've also started rolling my clothes instead of folding them, which has significantly reduced wrinkles and saved me some valuable packing space.
+2 | I'm thinking of packing a portable laundry detergent sheet, like I did on my trip to Paris, just in case I need to wash some clothes in the hotel sink.
+4 | I've been using packing cubes to separate my clothes, toiletries, and electronics
+6 | I've been using Osprey packing cubes, and they've been working great for me. I have a set of three cubes in different sizes, which helps me keep my clothes, toiletries, and electronics organized. I also appreciate that they're made of durable, water-resistant material.
+8 | I've noticed that using packing cubes has definitely streamlined my packing process and reduced stress when preparing for trips. With the cubes, I can quickly identify what's inside each one and grab what I need without having to dig through my entire luggage. Plus, it's helped me avoid overpacking and has made it easier to compress my luggage to fit more items.
+8 | One tip I've found helpful is to use the smaller cube for essentials like undergarments and socks, the medium cube for clothes, and the larger cube for bulkier items like jackets or pants.
+8 | I've also started using the cubes to separate my clothes into outfits, which has been a game-changer. For example, I'll pack a cube with a day's worth of clothes, including a shirt, pants, and undergarments.
+10 | I've definitely noticed that using packing cubes has allowed me to fit more items in my luggage. Since I'm able to compress the cubes and make the most of my luggage space, I can pack more essentials without having to sacrifice anything. It's been a huge bonus, especially when I'm traveling for longer periods or need to bring specific gear for activities like hiking or biking.
+10 | As for airport security checks, using packing cubes has made a big difference.
+@@ stale-2ba8e3f4-35
+0 | I'm planning a trip to Japan and I'm interested in trying some local cuisine.
+0 | during my week-long vacation to Hawaii with my immediate family, we tried a variety of local cuisine, which was a lot of fun.
+2 | I'm interested in trying some street food, especially the ones you mentioned like takoyaki and okonomiyaki.
+4 | I'm also interested in trying some local desserts.
+6 | during my week-long vacation to Hawaii with my immediate family, we tried a variety of local cuisine, including some interesting desserts like shaved ice and pineapple upside-down cake.
+@@ stale-2ba8e3f4-36
+0 | I'm trying to plan a doctor's appointment for next week and I need to request a day off work.
+0 | I'm still getting used to keeping track of my schedule since I had to take a morning off on a Wednesday a while back, February 20th to be exact.
+2 | I'm pretty open on those days.
+4 | I think Thursday would be better for me, since I already had to take a morning off on a Wednesday recently, and I'd rather not do that again so soon.
+6 | since my appointment is on Thursday, I might as well check in with my mom and see how her recovery from her surgery on March 15th is going.
+8 | I'll plan to check in with her before her surgery instead.
+8 | my aunt's knee replacement surgery that's coming up on May 3rd
+10 | I'll make sure to ask my mom about her own surgery and offer my support, and then check in with my aunt closer to her surgery date.
+@@ stale-2ba8e3f4-39
+0 | Ever since I started sticking to a consistent bedtime, I’ve been sleeping straight through the night and waking up feeling genuinely refreshed most mornings.
+4 | I drink coffee
+6 | a work-from-home day where I want to start focused work right after
+@@ stale-2ba8e3f4-41
+0 | I just attended a book reading event at the local library today, where the author of "The Silent Patient" was discussing her latest thriller novel.
+2 | I've been reading a lot of thrillers lately, and I'm always looking for new authors to try.
+2 | I just started one in early January and I'm really enjoying it
+4 | I've heard of Goodreads
+4 | I like the idea of having a physical journal, but I'm also curious about using a digital platform to track my reading.
+6 | I think I'll definitely try using both a physical journal and a digital platform to track my reading. I like the idea of using my physical journal for reflection and note-taking, and my digital platform for tracking my reading stats and ratings.
+6 | I've been using a note-taking app on my phone, but I'm not sure if there's a better way to do it.
+8 | I think I'll try using a combination of Goodreads and a physical notebook to track my TBR list and book recommendations. I like the idea of having a visual representation of my TBR list, and Goodreads is already a great resource for me. For the physical notebook, I'll probably use a separate section in my bullet journal or a dedicated notebook.
+@@ stale-2ba8e3f4-44
+0 | I'm thinking of learning some new songs on my guitar, maybe something by Jack Johnson or Jason Mraz.
+0 | in addition to guitar, I've also been dabbling with the ukulele - it's so much fun!
+4 | I've been noticing that my chord changes could use some work
+6 | I've been trying to focus on my finger independence, and I've been doing some finger exercises to help with that. I've also been practicing switching between G and Em a lot, since those are two chords I use a lot in the Jack Johnson songs I'm learning.
+6 | I've been playing it a lot lately
+8 | I've been trying to be more mindful of keeping my guitar clean and storing it properly. I've also been thinking about getting a humidifier for my practice space, since I live in a pretty dry climate.
+10 | I've been thinking about getting a humidifier for my practice space
+@@ stale-2ba8e3f4-45
+0 | I'm considering expanding my farm to include sheep.
+0 | I need to schedule vaccinations for my horses next month
+2 | I'm also thinking about ordering some organic feed for my chickens
+4 | I want to make sure I don't forget to schedule those vaccinations next month.
+6 | I need to schedule vaccinations for my horses next month
+8 | I'll make sure to prepare everything beforehand and follow the post-vaccination instructions carefully.
+10 | I was thinking about adding some supplements to my horses' diet to help boost their immune systems before the vaccinations.
+@@ stale-2ba8e3f4-49
+0 | I'm planning a trip to Japan and I'm trying to finalize my travel arrangements. I've booked a trip with Sakura Travel Agency, but I'm still waiting to hear back about my flight tickets.
+0 | the corrected price for the entire trip was $2,800.
+2 | I didn't pay by credit card, I paid by bank transfer, so I'm not sure if I can dispute the charge.
+4 | I'm also concerned about my hotel booking in Tokyo. I booked it through Expedia and I need to pay the outstanding balance by March 1st to avoid cancellation.
+8 | I think I'll use my credit card to pay the outstanding balance.
+10 | I remember that the corrected price for the entire trip was $2,800. I'm not sure how much of that is attributed to the hotel booking, but I should probably review my booking details to get a clear breakdown of the costs.
+@@ stale-2bd27aa4-01
+0 | I'm having trouble waking up in the morning and I've been trying to adjust my morning routine to help me feel more alert.
+2 | I've actually been trying to wake up 15 minutes earlier every day and it's been helping. I've been using the extra time to squeeze in a quick coffee before getting ready for work.
+2 | I've been brewing a strong French roast in my French press every morning, but I think I might need to switch to a lighter blend soon since it's been keeping me up at night.
+4 | I've been having herbal tea on weekends to cut back on caffeine, and it's been really relaxing.
+6 | I've been meaning to try a new coffee shop downtown that I visited last Thursday, they had a great cappuccino and I want to go back and try more of their coffee.
+8 | I'm glad I got to try that cappuccino last Thursday, and I'm definitely going back to try more of their coffee.
+8 | I've been thinking of switching to a lighter blend for my morning coffee since the French roast has been keeping me up at night.
+10 | I think I'll give Colombian Supremo a try. I've also been meaning to try out a new tea brand that my colleague Emma recommended. She swears by their green tea.
+@@ stale-2bd27aa4-02
+0 | I'm planning to attend a wedding soon and I'm still deciding on what to wear.
+0 | I wore a silk blouse to a dinner party last weekend and received tons of compliments, so I'm thinking of building an outfit around something similar.
+2 | I like the idea of keeping the top simple and choosing a neutral color to complement the necklace. I've been to this store called The Vintage Closet downtown, and they have some beautiful silk blouses that might work well.
+4 | I think I'll try on a few different options at The Vintage Closet. I remember they had a few blouses with subtle patterns, so I might look into those.
+6 | I think I'll also ask the sales associate for their opinion, since they might have some great suggestions as well.
+8 | I'll also ask the sales associate about any new arrivals they might have, since I've been to the store a few times recently and I'm familiar with their current inventory.
+10 | I'll ask the sales associate if they have any new silk blouses that have arrived recently, especially ones with subtle patterns that might complement my statement necklace.
+@@ stale-2bd27aa4-04
+0 | I've been drinking a blend of green tea and lemon every morning and I love it, but I want to mix things up a bit.
+0 | I used to start my day with a medium-sized coffee from the café down the street every morning on my way to work, but I've switched to tea to reduce my caffeine intake.
+4 | I think I'll try the Green Tea with Grapefruit first, I love the sound of the citrusy flavor.
+4 | I used to grab a pastry or a muffin to go with my coffee every morning, but now I'm trying to cut down on sugar.
+6 | I've also been thinking about making my own snacks at home, like energy balls or granola.
+8 | I think I'll start with the energy balls, they seem easy to make and I already have most of the ingredients at home.
+8 | I've been enjoying the process of grinding my own coffee beans at home, it's been a game-changer for me.
+10 | I've been thinking about trying out different types of milk alternatives, like oat milk or almond milk, in my tea.
+@@ stale-2bd27aa4-05
+0 | I recently started a crafting meetup group in my neighborhood and we had our first meeting two weeks ago, which got me motivated to tidy up my space.
+2 | I was thinking of setting up a specific area for my yarn stash, since I've been decluttering it and selling some of it online.
+4 | I like the idea of categorizing my yarn by color and weight.
+6 | I like the idea of using a needle roll to store my knitting needles. I've also been meaning to get a few more storage bins to keep my craft room organized.
+6 | I've been thinking of hosting a craft supply swap at our next meetup group meeting.
+8 | I'll definitely suggest it to the group and see what everyone thinks.
+8 | I've been meaning to set one up to sell some of my handmade items, but I'm not sure where to start.
+@@ stale-2bd27aa4-14
+0 | I’ve had a chronic sleep disorder for a while now, so my rest cycles tend to be fairly inconsistent.
+2 | I work 9–5 most days (remote, flexible-ish), and I tend to have better focus in the first 3–4 hours after I’m up.
+6 | I’m trying not to end up working late into the night
+@@ stale-2bd27aa4-23
+0 | I'm looking for a BBQ sauce recipe that has a spicy kick. I recently had this amazing BBQ pulled pork sandwich at an outdoor music festival last month, and it had this perfect balance of flavors. The vendor was selling these huge sandwiches, and I ended up going back for seconds!
+2 | I'd say the BBQ sauce at the festival was pretty balanced - it had a bit of sweetness, tanginess, and a nice spicy kick. The spiciness was noticeable but not overwhelming. I don't remember any specific ingredients like chipotle peppers or garlic, but the flavor was definitely smoky. The vendor's sauce was thicker and more syrupy, almost like a glaze.
+4 | I'm intrigued by the Bourbon BBQ Sauce with Smoked Paprika recipe. I've never used bourbon in a BBQ sauce before, so I'm curious to try it out.
+6 | I remember it was almost like a glaze.
+8 | I've been experimenting with BBQ recipes recently and had an amazing time at this outdoor music festival last month where one of the food vendors was selling these incredible BBQ pulled pork sandwiches with a spicy kick. The vendor's sauce was so good that I ended up going back for seconds!
+10 | I'm looking forward to trying out the Bourbon BBQ Sauce with Smoked Paprika recipe.
+10 | I've been thinking about that amazing BBQ pulled pork sandwich I had at the outdoor music festival last month. The vendor's sauce had this perfect balance of flavors, and I'm still trying to replicate it.
+@@ stale-2bd27aa4-24
+0 | I'm looking for a new pair of sandals.
+0 | I'm thinking of donating some of my old shoes, like my old Nike running shoes, which I haven't worn since I got my new Adidas ones - I think I last donated shoes on March 10th.
+2 | I'm also considering organizing my shoe rack again, it's getting a bit cluttered since I got my new Adidas shoes and my mom gave me her old Ugg boots.
+4 | I think I'll start by categorizing my shoes and assigning a home for each type.
+4 | I was thinking of donating some of my old shoes, including those old Converse shoes I haven't worn in years.
+6 | I'm glad I can finally get rid of those old Converse shoes. You know, I think I'll also donate my old Nike running shoes. I haven't worn them since I got my new Adidas ones, and they're still in decent condition.
+8 | I already donated those Nike running shoes on March 10th, so that's taken care of.
+10 | I think I'll prioritize comfort for my new sandals, since I plan to wear them for outdoor activities.
+@@ stale-2bd27aa4-31
+0 | I'm planning a BBQ at my place this weekend
+0 | I just got back from an amazing week-long road trip to the beach with my family, and I'm still in that summer mood.
+4 | I think the Coconut Lime Refresher and the Cranberry Lime Sparkler sound perfect for the BBQ. I'm thinking of setting up a DIY drink station with these two options and letting everyone create their own flavors.
+4 | my siblings and I had a blast building sand sculptures during our road trip to the beach.
+6 | The coconut shell cups and sea glass tumblers are perfect for the beachy vibe I'm going for.
+6 | my siblings and I were really surprised by how creative we all got with the sand sculptures - we even had a little competition to see who could make the most intricate design.
+8 | I think the beach ball toss and the coconut bowling will be a hit with my guests.
+8 | I tried surfing for the first time during our road trip to the beach, and it was so much fun! I fell off the board a lot, but it was an exhilarating experience.
+@@ stale-2bd27aa4-33
+2 | Had my flight physical for the new job yesterday—turns out they’re strict about anything that could mess with alertness, so I spent the last couple months doing the full sleep-lab workup and following their specialist’s plan to the letter until I could get medically cleared.
+8 | I’m using CPAP
+@@ stale-2bd27aa4-42
+0 | I want to replace my showerhead
+2 | I'm looking for something with low flow rate and a good water-saving technology.
+2 | my old showerhead has been leaking water and making a weird noise for about 5 weeks now.
+6 | I was thinking about my old showerhead, and I realized that I've been meaning to replace it for a while now. I think it's been leaking water and making a weird noise for about 5 weeks, which is pretty ridiculous.
+8 | I think I'll go with the Delta Faucet H2Okinetic Low-Flow Showerhead. I like that it's designed to work well with low water pressure, and the 1.5 GPM flow rate will help me save water. Plus, it's quiet and has a self-cleaning design, which is a big plus for me.
+10 | I think I need to add the showerhead to my shopping list. I've been meaning to replace it for a while now, and I don't want to forget again.
+10 | I have a few other bathroom-related items I need to pick up as well.
+@@ stale-2bd27aa4-44
+0 | I'm looking for some healthy meal prep ideas for the upcoming week.
+0 | I've been relying a lot on food delivery lately, like that time I got the 10-piece boneless wings with a side of fries from Wingstop on Friday, which cost around $18.
+2 | I'm definitely going to try out the vegan quinoa bowl and lentil soup.
+4 | I've been relying on food delivery so much lately, but it's not the healthiest habit.
+4 | I've been using their service and they have some great healthy options.
+6 | I'm thinking of making a big batch of quinoa and roasted vegetables this weekend for meal prep.
+8 | I'm thinking of making a big batch of roasted vegetables this weekend, and I want to try out some new seasonings and spices.
+8 | I had a great experience with Foodora last Sunday when I ordered from Tandoori Nights, an Indian vegan place. The vegan butter chicken with basmati rice and naan bread was around $12 and tasted so authentic.
+10 | I'm excited to try out these seasonings and spices on my roasted vegetables this weekend.
+10 | the new coffee shop that delivers coffee and pastries to my office building? I got a cappuccino and a chocolate croissant one morning, which was around $5. The coffee was strong and rich, and the croissant was flaky and buttery.
+@@ stale-2bd27aa4-48
+0 | I'm looking for some inspiration for a new art project. I've been meaning to get started with the acrylic paints and brushes I ordered online last month, but I'm not sure what to create.
+2 | I'm really drawn to the idea of abstract expressions. I've been inspired by the contemporary sculpture exhibit I saw at the modern art museum recently, and I think it would be cool to capture that same energy in my painting.
+6 | I just got my new set of acrylic paints and brushes online last month, and I want to make sure I keep everything tidy and within reach.
+10 | I think I'll get started on that warm-up exercise now. I'll just grab my new acrylic paints and brushes and see what kind of expressive mark I can make on the canvas.
+@@ stale-2c35494b-01
+2 | I’m pretty loyal to my current group; I’ve known most of them for over a decade.
+@@ stale-2c35494b-08
+0 | I'm trying to plan my meals for the week
+2 | I've been using my slow cooker at least three times a week lately, so I'm always looking for new ideas.
+4 | I'm especially interested in the Classic Chicken Soup recipe.
+6 | I'll definitely try browning the chicken and onions before adding them to the slow cooker. And I'll add some celery and carrots for extra flavor.
+8 | I think I'll try serving the soup with some crusty bread and a side salad.
+8 | I'm also thinking of making some homemade pasta again this weekend.
+@@ stale-2c35494b-09
+0 | I'm planning a dinner party and I need some cooking inspiration.
+0 | I recently attended my cousin Michael's culinary school graduation in January, and it was amazing to see his skills in action.
+2 | I'm planning a dinner party for around 8-10 guests. I think most of them will be meat-lovers, so I don't have to worry about any dietary restrictions. I'm open to any cuisine, but I'd love something that's a bit impressive and flavorful. As for time, I have around 3-4 hours to prep and cook.
+4 | I think I'll go with the Italian-Inspired option. The braised short ribs and roasted vegetable bruschetta sound amazing.
+6 | For the wine pairing, I think I'll go with the Barolo. I've had it before and I know it pairs well with rich flavors.
+6 | I recently attended my cousin Michael's culinary school graduation in January, and it was amazing to see all the talented young chefs showcase their skills.
+8 | I was thinking of doing something simple like a fruit platter or a green salad, but a Italian-inspired dessert would be a nice touch. I think Tiramisù would be a great choice.
+@@ stale-2c35494b-25
+0 | I'm trying to get back into a consistent sleep schedule, specifically on weekends. I've been waking up later than I'd like, around 8:30 am.
+0 | I always make sure to drink a full glass of water and take my vitamins as the first thing in the morning, it's become a habit for me.
+2 | Maybe I could try going to the gym a bit earlier, around 9:30 am, instead of 10:30 am, and then gradually move it up to 9:00 am over time
+4 | I think I can definitely try to use my gym routine to help me wake up earlier. Now that you mention it, I've also been trying to cook more at home and eat healthier.
+6 | I think I'll try making some overnight oats or muffin tin frittatas this weekend.
+8 | I think I'll try making some trail mix with nuts and dried fruit to take with me to the gym. I also like the idea of having energy balls as a quick snack at my desk.
+10 | I think I'll try to mix up my workout routine by trying new exercises and taking a group fitness class. I've also been thinking about finding a workout buddy to help keep me motivated.
+@@ stale-2c35494b-26
+0 | I'm looking for some new workout gear
+2 | I'm actually looking for something specific - a new pair of sneakers. I recently got a great deal on Adidas sneakers during their 24-hour flash sale, 35% off the original price
+6 | I'll check the Nike website and authorized retailers for those deals.
+10 | I recently got an amazing 35% off my new pair of Adidas sneakers during their 24-hour flash sale.
+@@ stale-2c35494b-28
+0 | I'm looking to cancel an Amazon order I placed yesterday.
+0 | I've been using Amazon a lot lately, I'd say I make around 3 to 4 online purchases a week, and this has been the case for the past two months.
+2 | I'll try to cancel the order myself
+4 | I'm interested in the Amazon Prime Rewards Visa Signature Card since I already have a Prime membership.
+8 | I've been doing a lot of online shopping lately, and I'm thinking of getting a new laptop soon.
+10 | I'm thinking of getting a laptop with at least 8GB of RAM and an SSD. I'm not sure about the processor yet.
+@@ stale-2c35494b-30
+0 | I'm planning a wine tasting trip with my sister
+0 | I actually drove up there with my sister last year and spent two nights in St. Helena, which was a great experience.
+2 | I'm actually thinking of visiting some wineries that are a bit more off the beaten path.
+4 | I've been to Napa Valley before with my sister, and we really enjoyed our stay in St. Helena. We drove up from San Francisco and spent two nights there, which was a great way to experience the valley without feeling rushed.
+6 | I'm thinking of planning a picnic lunch at one of the wineries we visit.
+8 | I'll definitely check with the wineries before we go.
+8 | I was thinking of packing some sandwiches and cheese, but I'm not sure what kind of wine would pair well with them.
+10 | I think I'll pick up a few bottles of Sauvignon Blanc and Pinot Grigio to pair with our sandwiches and cheese.
+@@ stale-2c35494b-34
+0 | I'm looking to find some volunteer opportunities in my local community. I've been involved in a few charity events recently, actually. Between September and October, I participated in or volunteered at 2 charity events, including the Food for Thought charity gala and Walk for a Cure charity walk.
+2 | I'm particularly interested in the health-related organizations.
+2 | I had a great experience with them during the Walk for a Cure event.
+4 | I'm interested in volunteering for the Road to Recovery program.
+8 | I'm feeling more confident about getting involved with the program now.
+@@ stale-2c35494b-38
+2 | I feel like I can get to the “friendly” stage pretty easily, but I’m not sure how to do that little step into vulnerability without making it awkward or feeling like I’m oversharing.
+4 | I had to rebuild my whole circle after moving across the country, so the people I see on weekends now are friends I’ve made here over the past year or so. It’s been good, but I still feel like I’m hovering at “fun hangout buddy” with a lot of them
+@@ stale-2c35494b-42
+0 | I recently got a new pair of running shoes from SportsDirect on February 1st, and I've been trying to get into a regular running routine.
+2 | I've been doing 3km runs every Tuesday and Thursday morning. I've been trying to get into a consistent rhythm, but sometimes I feel like I'm not getting enough speed.
+4 | I think I'll try incorporating interval training into my routine.
+8 | I'll start incorporating interval training into my routine and track my progress.
+8 | I've been going to the gym regularly, usually 3 times a week, to improve my overall fitness. My goal is to increase my bench press to 80kg by the end of April. Currently, I can lift 70kg for 8 reps.
+10 | I'll start incorporating the workout plan into my routine and track my progress.
+10 | I've also been taking spin classes on Fridays, which have been helping me improve my cardio endurance.
+@@ stale-2c35494b-43
+0 | I'm trying to improve my Japanese language skills
+0 | I've been taking Japanese language classes at a local language school for about a month now, and it's been really helpful in improving my communication skills.
+6 | I've been trying to cook more Japanese dishes at home, and I've had some successes and failures. I managed to make a decent tonkatsu with shredded cabbage and rice, but my attempt at making sushi from scratch was a disaster – let's just say it was more like "sush-fail"!
+8 | I've been wanting to try making ramen from scratch, but I'm a bit intimidated by the thought of making the broth from scratch.
+10 | I'd love to try making ramen broth from scratch.
+10 | I've been taking Japanese language classes for about a month now, and I think understanding the culture and cooking techniques would really help me improve my language skills.
+@@ stale-2c35494b-47
+0 | I recently took some great shots at a family photo shoot with my new 50mm prime lens, and I'm looking to take my skills to the next level.
+0 | I spent another 3 hours on Thursday evening editing those photos on Lightroom.
+2 | I'm interested in learning more about flash photography
+4 | I've been watching some YouTube tutorials on photography, specifically on how to shoot in manual mode and how to use off-camera flash, and I think I'm starting to get the hang of it.
+6 | I've been really enjoying portrait photography lately, especially after attending that photography workshop and learning more about composition and lighting. I love capturing candid moments and playing with different poses and angles. But I've also been inspired by some amazing landscape photography I've seen online, and I'm planning a road trip to Yellowstone National Park soon to capture some breathtaking vistas.
+8 | I'm planning to bring my trusty camera, a few lenses, and my new 50mm prime lens that I've been enjoying using for portraits. I've also invested in a tripod, which I think will be essential for landscape photography. I'm considering renting a wide-angle lens, as I don't have one in my current kit, and I think it would be perfect for capturing the vastness of the Yellowstone landscapes. I've also heard that a polarizing filter can be useful for reducing glare and enhancing colors, so I might look into renting one of those as well.
+8 | I've been thinking about getting a remote shutter release or a camera timer to help reduce camera shake when I'm shooting in low light or using slower shutter speeds.

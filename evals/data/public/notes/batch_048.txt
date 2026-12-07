@@ -1,0 +1,276 @@
+@@ 74e9cf45_1
+0 | I recently bought a new sectional sofa at a local furniture store on October 30th, and the original price was $1,200.
+2 | I'd say my living room is around 15 by 20 feet, and it's a rectangle shape. The sofa is about 10 feet long and 4 feet wide. I'm thinking of a modern style with a neutral color scheme, maybe with some pops of blue. The flooring is hardwood, and I already have a TV mounted on the wall.
+4 | I'm thinking of adding a few gaming consoles and a soundbar to the room as well.
+6 | For the gaming console station, I'm thinking of getting a media console with a glass top and metal legs. It's modern and sleek, and it will match the overall aesthetic of my living room. The soundbar I'm looking at is a wall-mounted one with wireless connectivity, so it should be easy to set up and use. I'm also considering getting a few extra throw pillows and blankets in blue to tie in with the accent wall and add more pops of color to the room.
+8 | I've been meaning to get some plants for my living room, but I wasn't sure what kind would work well with the modern aesthetic I'm going for.
+@@ 7a389bd1_7
+0 | I've been thinking about how my gender identity intersects with my other demographic information, like my race and sexual orientation, and I want to learn more about others' experiences.
+4 | I'm really interested in "Sissy: A Coming-of-Gender Story"
+@@ 020149a5_1
+0 | I usually have some free time on Sundays
+4 | I've been following a fitness influencer on Instagram who posts workout videos every week, and I've been doing her HIIT workouts. I love how quick and effective they are.
+6 | I think I'll start with Kayla Itsines' HIIT workouts
+8 | I'm excited to try out Kayla's HIIT workouts. I'll make sure to start with shorter intervals and gradually increase the duration as I build endurance.
+10 | I'll start with the BBG HIIT Core Blast and see how it goes.
+@@ sharegpt_rtjWwY6_0
+@@ ultrachat_430992
+@@ answer_0b1a0942_1
+0 | I'm planning a trip with friends and we're deciding between a beach town in Florida and a hiking trip in Colorado.
+2 | I'm also thinking about visiting my friend Rachel who recently moved to a new apartment in the city.
+4 | She moved to Chicago.
+8 | I'll ask Rachel which neighborhood she's living in
+10 | I'll ask Rachel about her neighborhood and favorite spots in the city.
+@@ sharegpt_BK0BcTz_0
+0 | I am preparing a e-book for an australian property buyers' agent company.
+@@ sharegpt_NRqjZJS_0
+@@ dfbda5e9
+0 | I'm planning a trip to visit my paternal grandparents in August.
+2 | My grandparents live in Orlando, Florida. They love outdoor activities, especially walks and picnics. I'm 20, and I'm interested in a mix of relaxation and cultural activities. We're planning to spend a week with them.
+2 | I just went through some old family photos recently, and I found some really cool ones from my maternal grandparents' 50th wedding anniversary celebration, which was on June 17th.
+6 | My grandparents love picnics
+8 | I was thinking of asking my siblings to help me plan a surprise brunch for my mom's birthday in July.
+10 | I'm actually from the same area where my maternal grandparents live, so I'm familiar with the local restaurants. I was thinking of booking a table at that new bistro downtown, the one that just opened a few months ago. I've heard great things about their brunch menu and atmosphere.
+@@ answer_0b1a0942_2
+0 | I'm thinking of planning a trip with some friends
+2 | Miami Beach sounds fun, but I've been there before. I'm thinking of somewhere more relaxed. My friend Rachel actually just moved back to the suburbs again, so I was thinking of somewhere not too far from a major city.
+4 | I think Fort Myers Beach sounds nice. I've heard good things about it.
+6 | I think we'll want to stay in Fort Myers Beach itself.
+8 | I think The Outrigger Beach Resort sounds nice.
+@@ ultrachat_218093
+8 | I feel like I can trust the Associated Press and other reputable news sources to give me the facts, and that's important to me.
+10 | It's been helpful to have trusted news sources that provide accurate information and updates on COVID-19.
+@@ answer_3a6f1e82_1
+0 | I'm in the process of buying a new home and I'm trying to finalize my budget.
+2 | I'm actually buying a $325,000 house, and I got pre-approved for $350,000 from Wells Fargo.
+6 | I think I can try to negotiate with the seller to cover some of the closing costs, given the minor issues with the roof and plumbing found in the inspection report. Since we already agreed on a credit of $2,000 towards the closing costs, I was thinking of asking the seller to cover an additional 1% of the purchase price, which would be $3,250.
+8 | I'll ask the seller if they're willing to cover the additional 1% of the purchase price towards closing costs, given the minor issues found in the inspection report.
+@@ 0840765f_2
+0 | I'm planning to participate in another charity cycling event soon
+0 | I recently participated in a similar event, "Ride for a Reason" on March 25th, which had around 200 participants and was a great experience.
+2 | I'm actually looking to improve my fundraising skills, specifically on social media.
+4 | I've had some experience with social media fundraising before, but I'd like to know more about creating a compelling story.
+10 | I'll make sure to keep it simple, easy to navigate, and up-to-date. I'll also make sure to get permission from donors before listing their names and amounts, and respect their preferences for anonymity or specific recognition levels.
+@@ ultrachat_327379
+@@ 114c1fb7_4
+0 | I'm considering a career transition
+0 | I've recently been promoted to senior software engineer, but I've also been approached by a rival company offering me a position as a technical lead, so I'm weighing my options.
+2 | I'm considering a career transition because I want to stay competitive in the industry and take on more challenging roles. I'm interested in exploring MBA programs that can help me move into leadership positions or specialize in a particular area of software engineering. I'm also open to certifications that can enhance my technical skills.
+4 | I'm interested in exploring the MBA programs that can help me move into leadership positions.
+@@ b0fd1357
+0 | I'm looking for some ideas on how to organize the clutter on my coffee table.
+2 | I like the idea of using a tray or container to corral small items.
+4 | I'm looking for something that will go well with my vintage-style lamp.
+6 | I'm thinking of getting a metal tray with a geometric pattern.
+8 | I think I'll go with the brass finish. I like the warm, luxurious look it adds to the space.
+10 | I'm thinking of getting a tray that's around 12-15 inches in diameter.
+@@ ultrachat_475483
+@@ 1e32d50a
+0 | I'm planning a camping trip to Yosemite National Park next month
+2 | I'd love to explore the park on two wheels as well.
+6 | I was thinking of trying out some surfing in Santa Cruz, I've heard the waves are pretty consistent there.
+8 | I'm planning to spend a few days in Santa Cruz before heading to Yosemite, so I'll definitely check out some of these surf schools and rentals.
+8 | I'd love to camp near the beach and be close to the surf spots.
+10 | I'm planning to surf at Cowell's Beach, so I think I'll check out the campgrounds you mentioned near Santa Cruz.
+@@ sharegpt_V2j1zkI_1
+@@ answer_3a6f1e82_2
+0 | I'm planning to move into my new home soon and I need to set up cable and TV services.
+0 | I'm really looking forward to finally owning a home, it's been a long process, but it'll be worth it to have a backyard like the one I'll have - remember when I got pre-approved for $400,000 from Wells Fargo?
+2 | I'm in the 78749 zip code. Also, I need to set up electricity and gas services as well.
+4 | I'll need to schedule appointments for electricity and gas setup.
+6 | I think I'll try out Trello for now. I also need to schedule a home insurance policy with Liberty Mutual.
+8 | I'm still excited about my new home, and I can't wait to start moving in. Speaking of which, I need to finalize the moving details with the storage unit company.
+10 | I rented a storage unit from a company on March 1st to store my belongings while I'm in the process of closing on the house. I need to confirm the moving details with them, such as the moving date, truck size, and labor assistance.
+@@ ebb5bc7c_2
+0 | I'm planning to order a humidifier for my living room to help my plants thrive.
+0 | I had to replace one of the plants in my succulent arrangement that had died, but the others seem to be doing well.
+2 | I think I'll look for a humidifier with a built-in humidistat and adjustable output. That way, I can ensure my plants get the right amount of moisture.
+4 | I'm thinking of starting a small indoor garden in my bedroom with some of the plants you mentioned.
+4 | the same potting mix I used for my snake plant
+6 | I was thinking of getting a planter on Etsy that I think would be perfect for my bedroom indoor garden.
+8 | I'm going to order a planter that's about 8 inches in diameter, which should be perfect for the plants I've chosen.
+10 | I think I'll start with a conservative watering schedule and adjust as needed.
+10 | I'm excited to get started on my indoor garden and see my plants thrive.
+@@ sharegpt_6SFDwjt_17
+3 | I work in the affiliate team at a company called Cafe24 in South Korea.
+7 | I work in the affiliate team at a company called Cafe24 in South Korea.
+9 | I work in the affiliate team at a company called Cafe24 in Korea.
+@@ sharegpt_wyUdYur_0
+@@ sharegpt_MvMW3zZ_0
+@@ answer_69811d4a
+0 | I'm trying to organize my jewelry collection
+2 | I like the spreadsheet idea.
+4 | I think I'll start by adding the pieces that are most sentimental to me, like the silver necklace my grandma gave me on my 18th birthday. I remember I lost it a couple of months ago, but that's a story for another time.
+6 | I'm going to start by adding the silver necklace my grandma gave me on my 18th birthday. I'll write in the "Provenance/Story" column that it was a gift from her, and that I lost it about two months ago at my friend's house during a sleepover. I'm still hoping to find it, but in the meantime, I'm making a note to ask my friend if she's seen it.
+8 | I think I'll add the pearl earrings my parents gave me when I graduated from high school. I remember wearing them on the day of my stats final three weeks ago and feeling really confident. I'll write in the "Provenance/Story" column that they were a gift from my parents, and that I associate them with good luck and important milestones.
+10 | I think I'll add the gold chain with the tiny diamond cross pendant that I borrowed from my mom. I need to ask her if she's seen the small silver clasp I used to fix the chain when it broke.
+@@ sharegpt_9ISnBk0_0
+@@ sharegpt_B7mSlfQ_55
+@@ sharegpt_c2LF3xK_12
+@@ 701ea427_1
+0 | I watched the NFL playoffs last weekend and had a blast watching the Kansas City Chiefs take down the Buffalo Bills at my friend's place, and I'm looking for a similar vibe for the next game.
+8 | I'm still thinking about that thriller between the Chiefs and the Bills last weekend.
+10 | I think they do! They've been playing some great football lately, and Mahomes is just incredible. I'm hoping they can keep the momentum going and make it to the Super Bowl.
+@@ ultrachat_449245
+6 | I'll have to check out some of those modern adaptations!
+@@ 4f9928bb
+2 | I'm actually planning to visit the Modern Art Museum again soon
+2 | I really enjoyed the exhibit I saw there last month, especially the Pollock piece that caught my attention for a good 20 minutes.
+4 | I actually visited the Modern Art Museum a few weeks ago, on Saturday, March 12th, and saw an impressive collection of contemporary paintings and sculptures.
+6 | I visited the local Modern Art Museum in my city. I'm still interested in learning more about abstract expressionism.
+@@ sharegpt_OiLI4jB_35
+@@ answer_c8354ae9
+0 | I'm planning a summer dinner party and want to create a signature cocktail for the event.
+0 | fresh herbs from my garden
+2 | I'm particularly interested in the Lavender Dream, as I've been experimenting with lavender in my cocktails lately. Speaking of which, I tried a lavender gin fizz recipe last weekend, but it didn't quite turn out as expected - I didn't have simple syrup, so I had to improvise with honey and water.
+4 | I think I'll try making my own this weekend. For the Lavender Dream, I actually didn't infuse my gin with lavender, I just found a recipe online that called for lavender syrup and gin. I didn't have lavender syrup, so I tried to make a lavender gin fizz instead, but like I said, it didn't turn out so well. Anyway, I was thinking of experimenting with different gin brands for my summer dinner party.
+6 | I actually have a bottle of Bombay Sapphire at home, which I've been enjoying lately. I've been using it to make classic gin and tonics, and I have to say, it's become my go-to for that particular drink. I've also been experimenting with different tonic waters, and I'm currently obsessed with the elderflower tonic from Fever-Tree.
+8 | I've been meaning to experiment with lavender in my cocktails more, and using it in a gin and tonic sounds like a fantastic way to do so. I'll definitely look into making a lavender syrup or infusion to add to my Bombay Sapphire and Fever-Tree elderflower tonic.
+10 | I think I'll start with the 1:1:1 ratio and adjust from there. I'm excited to experiment and find the perfect balance of flavors for my Lavender Dream cocktail.
+10 | I've been trying out different hot sauces lately and I recently made my own hot sauce using jalapenos from my garden.
+@@ 7b78417e_1
+0 | I'm planning to get my mom a gift for Mother's Day, and I was thinking of getting her a necklace similar to the one I got my sister for her birthday last month.
+2 | I actually got my sister's necklace from Tiffany's, and she loved it. I spent around $250 on it, which was a bit more than I had budgeted, but it was worth it.
+4 | I'm thinking of getting my mom a necklace that's a bit more elegant and sophisticated, similar to the silver necklace with a small pendant that I got my sister for her birthday on February 15th.
+6 | the silver necklace I got my sister was from Tiffany's, and it was around $250.
+8 | I think I'll take a look at Tiffany & Co.'s current collection to see if they have something similar to the necklace I got my sister.
+10 | I'm going to check Tiffany's website and see what they have in their current collection that's similar to the necklace I got my sister.
+@@ ultrachat_122734
+@@ sharegpt_H8FrXvr_25
+@@ 295dc1ab_1
+0 | I'm having some trouble with my daily routine
+0 | I attended a seminar on productivity a couple of weeks ago and it got me thinking about how I can optimize my day.
+2 | I wake up at 7:00 AM, but since the daylight saving time change last month, I've been having trouble getting out of bed before 7:30 AM. I usually get to work by 8:30 AM. My top priorities are usually responding to urgent emails and tackling the most important tasks for the day. I have a team meeting on Fridays at 2:00 PM, so I try to get as much work done as possible before then. I feel stuck around 3:00 PM when I start to feel sluggish and my energy levels drop. I want to make time for meditation and exercise, but it's hard to fit them in.
+4 | I like the idea of dividing my workday into focused 90-minute blocks, and scheduling my most important tasks for the morning when I'm most focused. I've been trying to reduce my coffee intake, so I'd like to explore some alternative energy boosters.
+6 | I think I'll try out some of the options you mentioned, like nuts and seeds, fresh fruits, and protein-rich snack balls. I've also been meaning to start incorporating more meditation and exercise into my daily routine, so I'll definitely make sure to schedule those in.
+8 | I think what I need to do is make a plan and stick to it. I'll start by scheduling my meditation and exercise sessions into my daily planner, and make sure to set aside time for healthy snacks. I'll also try to start small and focus on making one or two changes at a time. And I'll definitely celebrate my small wins along the way.
+10 | I'm going to try to use a habit tracker to monitor my progress and stay on track.
+@@ 828264fd_1
+0 | I'm looking for some gift ideas for my friends' birthdays. I recently got a silver necklace with a small pendant from Zara for my sister's 25th birthday, which cost $40
+2 | I like the personalized necklace idea.
+6 | I think I'll go with Etsy for my friend's gift. Since I got a silver necklace with a small pendant from Zara for my sister's 25th birthday, which cost $40, I want to get something similar but more personalized.
+10 | I'm looking for a seller who can deliver a customized necklace within a week.
+@@ a7189b75
+0 | I'm planning a dinner party for this weekend
+2 | I think I'll go with the Creamy Mushroom Sauce with Prosciutto and Sage for the main course.
+2 | I've been taking classes at a local culinary school and it's been a game-changer for my cooking skills - I just made homemade spaghetti and fettuccine from scratch in my pasta making class a few weeks ago!
+4 | I'm still deciding on the starter and dessert
+4 | I've been keeping a cooking journal to track my progress and note down any tips or techniques I learn in class, it's been really helpful in identifying patterns and areas where I need to improve.
+6 | I'm still undecided about the dessert
+8 | I think I'll go with the Bread Pudding, it sounds amazing! I've been experimenting with different toppings and flavor combinations at home, and my family has been loving the new flavors. Speaking of experimenting, I've been taking cooking classes for three months now, and it's been a game-changer for my cooking skills.
+10 | I think I'll move on to planning the drinks for the dinner party.
+@@ 4f234e2c
+0 | I need help with organizing my photos from last week's family brunch.
+2 | I think I'll try Google Photos, I already use it for my personal photos.
+2 | I was just looking at some old photos and I realized I need to catch up with my sister Emma, she came to visit me last week and we had a blast.
+4 | we had a lot of fun together. We went out for dinner a few times, and I took her to my favorite Italian place, Bella Vita. We also went to the zoo and she loved the giraffes.
+6 | Emma loved the giraffes, and I was surprised by how much she loved them too.
+8 | I think I'll name it "Emma's Visit 2023". That's a simple and straightforward name.
+8 | I've been meaning to call my grandma, I haven't spoken to her in a while and I want to ask her about the book club she's in.
+10 | I don't have a favorite book or author from her recommendations yet, but I've been meaning to ask her more about the Jane Austen novel they're reading in her book club.
+@@ ultrachat_193868
+@@ ultrachat_182718
+4 | I'll definitely look into these software options and see which one works best for my business needs.
+6 | I'm also considering using barcoding for my inventory management.
+8 | I think I'll go with the Zebra DS9208 scanner and the DYMO LabelWriter 450 Turbo printer.
+10 | I'm excited to implement these inventory management strategies and tools in my shop to reduce waste and losses.
+12 | I'm also thinking of offering online ordering and delivery to expand my customer base.
+@@ d2b2c091
+0 | I'm working on a project that involves sentiment analysis
+2 | I'm currently working on a similar project, and I'm about to present a research paper on sentiment analysis using deep learning techniques at the International Conference on Artificial Intelligence in June.
+4 | I'm actually a master's student in Computer Science, and I've been working on a chatbot project that uses natural language processing to assist customers with their queries. I'm thinking of incorporating sentiment analysis to improve the chatbot's responses.
+6 | I've been taking online courses in my spare time to improve my data science skills, and I'm currently working on a course on data mining.
+8 | I've been thinking about incorporating sentiment analysis into my chatbot to better understand customer queries.
+10 | I'm considering using MeaningCloud's sentiment analysis API for my chatbot, as it seems to offer a high level of accuracy and supports multiple languages.
+@@ 159ab103
+0 | I'm considering getting a subscription to a monthly gift box service for my best friend's birthday in May.
+4 | I'm interested in the gourmet food and tea options.
+@@ ultrachat_365912
+2 | I know how to install and maintain an air conditioning unit.
+@@ sharegpt_jgqCFKi_37
+@@ sharegpt_7rLq4MQ_9
+@@ sharegpt_ml8x0uL_15
+@@ ultrachat_30666
+@@ answer_dc11c1eb
+0 | I'm trying to get more organized
+2 | I think I'll try out Closet or Stylebook. I've been meaning to organize my closet for ages and just did it last weekend.
+2 | I also got rid of some old books and donated them to the local library, it feels great to declutter.
+4 | I'm also thinking of organizing my living room
+6 | I recently rearranged the furniture in my living room to create more space, and it's made a huge difference. I swapped the couch and armchair, and now I have more room to move around. I also got a new bookshelf, which has helped me declutter my book collection.
+8 | I just kind of went for it and started moving things around until it felt right. I wanted to create more space and make the room feel less cluttered. The new bookshelf is from IKEA, and I'm really happy with it. It's exactly what I needed to get my books organized.
+10 | I think I'll just stick with reading for now
+10 | I'm just happy to have my books organized and within reach.
+@@ 784ed4a9_1
+0 | I've been trying to increase engagement on my social media posts
+0 | I've noticed that my Instagram posts were getting a lower engagement before I started using the hashtag #fitnessmotivation.
+2 | I've been using the Instagram built-in hashtag suggestions, but I'm not sure if there are better ways to do it.
+4 | I've been using Hashtagify and RiteTag, but I haven't tried Google Keyword Planner or TagCrowd yet.
+6 | I'll definitely try using Google Keyword Planner for hashtag research.
+6 | I've been noticing that my Instagram posts were getting a lower engagement before I started using the hashtag #fitnessmotivation, and I'm glad I made the switch.
+8 | I'm actually thinking of starting a new Instagram account focused on vegan recipes and cooking experiments.
+10 | I'm excited to start my new Instagram account focused on vegan recipes and cooking experiments!
+10 | I've been thinking about using the hashtag #veganfood on my posts, but I'm not sure if it's too broad.
+@@ ultrachat_121159
+4 | I'm excited to try them out during my next cultural immersion experience.
+8 | I'm a bit shy when it comes to talking to strangers.
+12 | I feel more confident about my upcoming cultural immersion experience.
+@@ sharegpt_oTnUt5N_15
+@@ 137d8c6a_2
+0 | I'm having trouble sleeping and I've been having these vivid dreams.
+0 | I've been having a tough time lately, my cousin Rachel passed away suddenly in a car accident on February 2nd, and it's been hard to cope with the loss.
+2 | I'm having trouble sleeping and I've been having these vivid dreams.
+2 | I've been having a tough time lately, my cousin Rachel passed away suddenly in a car accident on February 2nd, and it's been hard to cope with the loss.
+4 | I've been trying to focus on the happy memories of my cousin Rachel, but it's hard when the pain of her loss still feels so raw. I've been thinking about planning a memorial or a small ceremony to celebrate her life
+6 | I like the idea of a memory book or scrapbook.
+6 | my favorite recipes that Rachel used to make, or even my grandmother's chicken soup recipe that I recently found
+8 | maybe I could also include some quotes or lyrics that were meaningful to Rachel, or even some of her favorite songs.
+10 | maybe I could also include some stories or anecdotes about Rachel's sense of humor, or some funny moments we shared together.
+@@ answer_96b8c9ee
+0 | I'm trying to figure out how to fit more reading time into my daily routine.
+0 | I'm currently devouring "The Seven Husbands of Evelyn Hugo" and it's hard to put down!
+2 | I actually do that already, reading before bed every night. I've been averaging 20-30 pages a night, and some nights I've stayed up way too late reading 50-60 pages in one sitting.
+4 | I think I'll check out Libib and StoryGraph. I'm actually curious about tracking my reading speed and comprehension, so maybe BookNerd will be a good option too.
+4 | I've been thinking about starting a book club with some friends.
+6 | I've actually already started a book club with some friends, and our first meeting is scheduled for next weekend. We're going to discuss "The Last House Guest" by Megan Miranda, which I've already read and really enjoyed.
+8 | I'm really looking forward to it! We're just going to have a casual discussion and see where it takes us. I might prepare some snacks and drinks to make it feel more relaxed. We'll probably just sit around, chat, and see what everyone thought of the book.
+8 | I was thinking of checking out some book awards and lists to find new titles to read.
+10 | I've been meaning to check it out. I've been trying to support more indie authors and bookstores lately.
+10 | I've been thinking of joining it, but I'm not sure if it's worth it.
+@@ ultrachat_540666
+4 | I'm interested in learning more about the Buddhist ideas of ethics and morality.
+@@ 830c739e
+0 | I'm having some issues with my WiFi router and was thinking of upgrading my plan or getting a new one.
+2 | I'm leaning towards a mid-range option.
+4 | I don't have any WiFi 6 devices yet
+6 | I'm looking for something that's high-performance and has good range.
+8 | I'm considering the Asus RT-AX88U and the Netgear Nighthawk RAX80.
+10 | I'm considering getting a mesh network system to improve the WiFi coverage in my home.
+@@ d7cffd42_1
+0 | I'm looking for some recipe ideas for a dinner party I'm hosting this weekend. I just got a new set of cookware and a kitchen utensil set that I purchased on Thursday, and I want to try them out.
+2 | I think I'll try the One-Pot Chicken Fajitas recipe.
+4 | I think I'll go with flour tortillas. I've had them before and they're easier to handle. I'll check out La Tortilla Factory or Mission Foods
+6 | I think I'll go with Monterey Jack. I've had it before and it's a good all-around cheese. I'll make sure to shred it so it melts well.
+8 | I was thinking of organizing my kitchen utensils and cookware. I just got a new set of cookware and a kitchen utensil set that I purchased on Thursday, and I want to make sure I'm storing them properly.
+@@ 35c5419d_abs_3
+0 | I'm looking to learn more about the latest developments in AI and machine learning. I've been taking online courses to improve my skills, but I'd like to stay updated on the latest research and breakthroughs.
+0 | I graduated with a Bachelor's in Computer Science from UCLA in 2020, which took me four years to complete.
+2 | I'm particularly interested in the applications of AI in robotics, as I was part of the robotics team in high school and enjoyed it.
+4 | I'm also interested in exploring AI applications in healthcare, as I have a younger sister who's currently studying biology at Stanford.
+6 | I'm interested in exploring AI applications in healthcare, particularly in medical imaging and diagnostics. I had a strong academic background in computer science, graduating from UCLA in 2020 with a Bachelor's degree in Computer Science, where I had a GPA of 3.6 out of 4.0. I was also part of the Dean's list for three consecutive semesters.
+8 | I'm interested in exploring AI applications in medical imaging and diagnostics, particularly in radiology and oncology. I've been taking online courses on Coursera and edX to improve my skills in machine learning and deep learning, and I'm eager to apply them to real-world problems.
+@@ sharegpt_kdQX0FT_0
+@@ 6e672b84_3
+0 | I need help planning my upcoming trip to New York City.
+0 | I've been meaning to catch up on some reading, and I actually spent the first Saturday of the month relaxing at home and doing just that.
+2 | I'm actually interested in visiting some museums during my trip.
+2 | that Saturday I spent catching up on reading was really rejuvenating, especially after a busy week.
+4 | I'm actually thinking of visiting the 9/11 Memorial & Museum as well.
+6 | I think I'll definitely plan to visit the 9/11 Memorial & Museum
+6 | I'm also interested in visiting Central Park during my trip.
+8 | I'm thinking of visiting the Brooklyn Bridge as well.
+8 | I'm glad I spent that Saturday catching up on reading, it really helped me clear my mind before my trip.
+@@ d0091194
+0 | my new abstract painting
+2 | I have a few rare prints and limited edition pieces that I'd like to get appraised.
+8 | I'm thinking of hosting an art supply swap with friends and fellow art enthusiasts.
+@@ sharegpt_PQ71V9I_7

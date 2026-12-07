@@ -1,0 +1,277 @@
+@@ ultrachat_90882
+2 | I think technology has made shopping easier, but I miss the personal touch of interacting with store employees.
+4 | I still prefer human interaction over virtual interactions. I hope stores won't completely replace employees with machines.
+6 | You know what I miss? The joy of accidentally running into a friend or acquaintance at the store.
+@@ e7cc9c25_1
+0 | I'm working on my thesis and I need help with organizing my references. I've been using a citation manager, but I'm not sure if I'm doing it correctly.
+0 | I'm on the final stretch of my thesis, I presented my research proposal to the department on March 10th, and it was approved, so I'm looking forward to wrapping this up soon.
+4 | I think I need to adjust the hanging indent on my reference list.
+4 | I'm feeling a bit relieved that my research proposal was approved on March 10th, it's been a long journey so far.
+6 | I'm also a bit concerned about the word count of my thesis.
+8 | My current word count is around 27,000 words, and the target word count is 25,000 words, so I need to cut down about 2,000 words. I think I can manage that with some careful editing and trimming.
+10 | I've been taking online courses to improve my data analysis skills, and I just completed a course on R programming on March 25th. I'm currently working on a course on machine learning.
+@@ ultrachat_72765
+4 | I think I'll start with planting some trees in my backyard.
+@@ ultrachat_44939
+4 | I still think moderators have too much power.
+6 | I still don't like the idea of moderators having so much power.
+8 | I still think moderators are just power-hungry individuals who want to control others.
+10 | I still don't trust moderators.
+@@ sharegpt_W35IQm3_0
+@@ ultrachat_199631
+@@ sharegpt_2wY0N2C_0
+@@ sharegpt_J9HjTMU_0
+2 | I have an existing repository with a render.yml that's used for infrastructure.
+6 | I want it to run on HTTPS publicly.
+@@ dc0802a9_3
+0 | I just made my own BBQ sauce from scratch yesterday after watching a YouTube video, and I want to try it out on some burgers this weekend.
+2 | a beginner like me
+4 | I like the Classic BBQ Bacon Cheeseburger recipe. But I'm still a bit concerned about the grill marks.
+4 | I currently have a gas grill.
+6 | I've actually been thinking about getting a charcoal grill for a while now.
+8 | I think I'm convinced to take the plunge and get a charcoal grill. I've been experimenting with different BBQ sauces and flavors, and I think the smoky flavor from a charcoal grill would really take my burgers to the next level.
+10 | I'm excited to try out my new charcoal grill and experiment with different BBQ sauce flavors.
+10 | I was thinking of trying out some new recipes, like a Korean-style BBQ sauce or a spicy Tex-Mex-inspired sauce.
+@@ d7cffd42_2
+0 | I'm planning to cook a meal this weekend
+0 | I just got my new cookware and kitchen utensil set delivered on Saturday, so I'm excited to try them out!
+2 | I think I'll try the One-Pot Pasta. It sounds simple and quick, and I've got all the ingredients at home.
+6 | I'm a bit concerned about the chicken broth.
+8 | I'm thinking of adding some protein to my One-Pot Pasta, maybe some chicken or sausage.
+8 | I'm really excited to try out my new cookware and kitchen utensil set that I got delivered on Saturday.
+10 | I'm thinking of adding some vegetables to my One-Pot Pasta, maybe some bell peppers, onions, and mushrooms.
+@@ 7f9a8a69
+0 | I'm looking for some tips on fly fishing, specifically on how to cast with a fly rod. I've been watching some YouTube videos, but I want to learn more about the proper technique.
+2 | a beginner like me
+4 | I've been looking at some online reviews and I'm interested in the Orvis Clearwater combo.
+8 | I'm thinking of getting a fly fishing vest to carry all my gear.
+@@ c3023a45_2
+0 | I'm considering buying a new board game
+0 | I introduced my coworker, Rachel, to Codenames last Friday over lunch, and she loved it.
+2 | I'm intrigued by Mysterium and Deception: Murder in Hong Kong, but I've heard Ticket to Ride is a bit more complex.
+4 | I think I'll take a closer look at Mysterium.
+6 | I have a board game cafe near my house and I've been meaning to try out more games there.
+8 | I think I'll give it a shot and try to play Mysterium with a group of strangers at the board game cafe.
+10 | I'm actually thinking of buying a new game to add to my collection, and I was considering getting Azul. I recently played it at a board game cafe and loved it.
+@@ 2dfc1443_1
+0 | I'm planning a trip to Frankfurt in March
+0 | I just received my TSA Pre-Check approval today, so I'm hoping to breeze through security on my way out.
+2 | I'm considering the Hilton Frankfurt Airport since I was recommended Hilton hotels by a fellow traveler on my recent flight from New York to LA.
+6 | I've been considering applying for a new credit card, and a Hilton Honors credit card might be a good option.
+8 | I'm thinking of applying for the Hilton Honors Aspire Card, but I want to make sure I understand the benefits and requirements.
+10 | I'm also considering applying for the Chase Sapphire card, which offers a 60,000-point bonus after meeting the minimum spend requirement.
+@@ e8e65a1f
+0 | I've been reading a lot of thrillers and mysteries lately
+2 | I've read some of these books already, including The Silent Patient and The Girl with the Dragon Tattoo. I'm actually trying to read more from authors from diverse backgrounds
+4 | I've actually been doing pretty well on my reading goals, having finished three books in the past three weeks. I'm hoping to keep up the pace and finish at least two books a month, which is my goal.
+6 | I've been using the Goodreads app to track my reading progress and set goals for myself. It's really helpful in keeping me organized and motivated.
+8 | I've been thinking about starting a book club with some friends. We've been discussing it for months, but haven't had a chance to meet up and plan it out yet.
+10 | I'm thinking of suggesting we focus on thrillers and mysteries for our book club, since we all seem to enjoy those genres.
+@@ ultrachat_552714
+@@ 1a5369b9
+0 | I'm trying to plan out my week ahead.
+2 | I think I wake up at 6:30 am on weekdays, but I remember being a bit late on Saturday, I was still in bed till 8:30 am, which is pretty unusual for me.
+4 | I was thinking of trying out a new recipe this weekend.
+6 | I've been taking a cooking class and learned how to make pasta from scratch, so I'd love to use that skill.
+8 | I think I'll try the Creamy Chicken Fettuccine recipe. I've been meaning to try a creamy sauce with my homemade pasta.
+10 | I've been trying to prioritize my fitness goals, and meal prep seems like a great way to stay on track.
+@@ answer_124f5dc3_1
+0 | I'm looking for some recommendations on gifts for a friend who's into music. I recently got a wireless headphone for my brother as a graduation gift on the 3/8, and it was a big hit.
+2 | I think the portable speaker or music subscription would be great options.
+4 | I'm also considering getting a gift for my neighbor who helped me with dog-sitting last month.
+6 | I was thinking of getting a gift card to a popular coffee shop, like the one I got for my neighbor last month.
+@@ answer_124f5dc3_2
+0 | I'm looking for some gift ideas for a friend who's into fashion. I recently got a silver necklace with a tiny pendant for another friend, and it was a hit.
+2 | I'm particularly interested in the minimalist chic earrings.
+4 | I've been trying to be more thoughtful and intentional with my gift purchasing habits, and it's been a fun and rewarding experience.
+4 | I recently got a silver necklace with a tiny pendant for my best friend's 30th birthday on the 15th of March, and it was a hit.
+6 | I'm also interested in getting a gift for my neighbor who helped me with dog-sitting while I was away on a trip last month.
+8 | I actually got a $10 gift card to a coffee shop for my neighbor who helped me with dog-sitting while I was away on a trip last month. It was a small token of appreciation, but I'm sure they'll enjoy it.
+10 | I'm still interested in getting those earrings.
+10 | the silver necklace I got for my best friend's 30th birthday on the 15th of March
+@@ 6c6c8df7
+0 | I'm looking for a new pair of running shoes, something similar to my current ASICS Gel-Kayano 28.
+2 | I've been thinking about getting a bike for the cycling group ride
+4 | I'm located in the city, and I'm looking for a road bike. My budget is around $800. I'm not too particular about the features, just something that's easy to ride and maintain.
+4 | I've been doing pretty well with my fitness goals lately - I even finished a charity 5K run back in April with a personal best time of 27 minutes and 12 seconds.
+6 | my upcoming sprint triathlon on August 14th
+8 | I'm excited to start training for my sprint triathlon.
+8 | I have limited time before the event
+10 | I think I'll focus on my swimming training and make sure I'm comfortable and efficient in the water.
+@@ 7ef465f3_1
+0 | I've been getting into painting lately and I'm interested in exploring different techniques and materials.
+0 | I just got back from the "Women in Art" exhibition at the Modern Art Museum today, and it was amazing to see the works of so many talented female artists.
+2 | I'm particularly interested in Impressionist techniques, I recently took a workshop at the local art gallery where we learned about Monet's water lilies and I really enjoyed it.
+4 | I've been really interested in learning more about art history, and I was thinking of taking an online course or watching some documentaries on the subject.
+6 | I'm particularly interested in learning more about female artists from the 19th century to the present day, as I just attended the "Women in Art" exhibition at the Modern Art Museum today.
+8 | I'm interested in learning more about the female artists featured in the "Women in Art" exhibition I attended at the Modern Art Museum.
+10 | I'd like to learn more about Berthe Morisot and her Impressionist style.
+@@ sharegpt_6DlPq48_0
+@@ answer_e2278b24_1
+0 | I'm looking to transition into a data science role
+0 | I recently completed my Master's degree in Data Science from the University of Illinois at Urbana-Champaign, where I maintained a GPA of 3.8 out of 4.0.
+4 | I'm particularly interested in the finance and banking sector.
+6 | I'm interested in the Quantitative Analyst role at Goldman Sachs.
+@@ 075f0e65_1
+0 | I'm looking for some tips on how to clean and organize my shoe rack. It's gotten pretty cluttered lately.
+0 | I just ordered a new pair of sneakers online today, so I want to make sure I have enough space for them when they arrive.
+2 | I'm thinking of getting a shoe rack with individual slots to keep my shoes organized.
+4 | I'm also thinking of getting my mom a new pair of shoes for her birthday, which is coming up soon.
+6 | I was thinking of getting her a pair of loafers I saw at the mall last week. I think she'd really like them.
+10 | I think a neutral color would be a great choice. I was thinking of getting them in black, since it's a timeless color that goes with everything.
+@@ ultrachat_90455
+2 | I really struggle with finding time to exercise during the workday.
+4 | I think I'll try to schedule in a quick workout during my lunch break.
+@@ c8b1178f_1
+0 | I'm thinking of rearranging my bedroom furniture now
+0 | I finally decluttered and organized my closet today, and it feels amazing to have everything tidy and easy to find!
+2 | I'm actually thinking of getting a new desk for my bedroom
+4 | I'm actually looking for a desk that would complement my new lamp from IKEA, which has a modern and sleek design.
+6 | I think I'll go with the IKEA MICKE Wall-Mounted Desk. I like the idea of having a wall-mounted desk to save floor space, and it seems like it would match well with my lamp.
+6 | I'm also planning to add some plants to my bedroom, like I did with the fern in my living room.
+@@ c0bc1710_2
+0 | I'm particularly interested in explainable AI, which I got to learn more about at a conference I attended recently.
+0 | I'm attending the annual TechCon conference in San Francisco today, which is a fantastic opportunity to network with industry leaders and peers.
+2 | I'm particularly interested in the applications of XAI in the fintech industry, especially in areas like credit risk assessment and fraud detection.
+4 | I met someone at TechCon who was working on a fintech startup and we discussed potential synergies.
+@@ ultrachat_122225
+2 | I think it's really important to spread awareness about the deforestation happening in the Amazon rainforest.
+4 | I really like the idea of supporting indigenous people who live in the Amazon rainforest.
+6 | It's really frustrating to see the Amazon rainforest being destroyed when it's such an important part of our planet's ecosystem.
+10 | I have a bit of a sweet tooth!
+12 | I'm definitely going to start looking for these sustainably-sourced products next time I go shopping!
+@@ c36f4196
+0 | I'm trying to plan a hike with some friends this weekend
+0 | I've been getting some great tips from a fellow hiker I met on Facebook, but I'd love some more suggestions.
+2 | I've been pretty active on WhatsApp lately, especially with my cousins for our family reunion planning, and I feel like I'm averaging around 30-40 messages per day on that app alone.
+4 | I've been experimenting with Instagram Stories and the "Question" sticker
+6 | I've also been trying to be more mindful of my screen time and messaging habits, especially before bed.
+8 | I've been using the "Close Friends" feature on Instagram to share exclusive content with a smaller group of people.
+10 | I'm considering creating a private Instagram account for more personal content, but I'm not sure if it's worth it.
+@@ c9489af0_2
+0 | I'm planning a baby-themed gift basket for my friend Sarah, who recently brought home her adopted daughter Lily from China with her husband.
+2 | I was thinking of including a personalized baby blanket with Lily's name on it. Sarah and her husband traveled to China to bring Lily home, so I thought it would be a nice way to commemorate their journey.
+4 | I was thinking of adding a few books to the gift basket, something that would help Lily learn about her cultural heritage.
+6 | I think "The Story of Kites" and "God Found Us You" would be great additions to the gift basket. I'll make sure to include a heartfelt note with the books to express my love and support for Lily and her family.
+8 | Sarah and her family live in San Francisco, California. They're open to trying different cuisines, but they especially love Chinese food. As for meal delivery services, they're open to anything that's convenient and delivers to their area.
+10 | I think I'll go with a $50 Grubhub gift card. That way, Sarah and her family can try out different restaurants and cuisines, including their favorite Chinese food. I'll include a heartfelt note with the gift basket, expressing my love and support for Lily and her family.
+@@ answer_e2278b24_2
+0 | I'm looking to explore career opportunities in data science. I recently completed my Master's degree in Data Science from the University of Illinois at Urbana-Champaign
+0 | my strong foundation in computer science from my undergraduate studies at the University of Mumbai, where I graduated with a First-Class distinction has helped me a lot in my data science journey so far.
+2 | I'm interested in the Data Scientist role
+10 | I graduated with a First-Class distinction in Computer Science from the University of Mumbai, with an overall percentage of 83%, equivalent to a GPA of 3.86 out of 4.0. This strong foundation in computer science has helped me understand the technical aspects of data science and machine learning.
+@@ c96fac82_3
+0 | I'm looking for some gift ideas for my friend's birthday, which is coming up soon. I've been good about sending gifts on time, like that necklace I got for my sister's birthday - I ordered it on January 25th and it arrived on January 30th, just in time!
+0 | a friend who likes simple yet elegant jewelry
+2 | I like those ideas, especially the minimalist necklace and elegant earrings. My sister loved the necklace I got her, and I think my friend might appreciate something similar.
+4 | I'm thinking of spending around $50 to $100. My friend likes silver jewelry, so I'm looking for something in that range. Also, I want to make sure the shipping is fast, since her birthday is coming up quickly.
+8 | I think I've found a few options that I like. I'm going to check the shipping times and prices to make sure they fit my needs.
+10 | I'm going to go ahead and place the order now.
+@@ sharegpt_F1lIiep_0
+@@ answer_477ae455_1
+0 | I've been noticing some interesting trends in the demographics of my social circle and professional network.
+2 | I'm particularly interested in the studies on how gender influences social network structure. I come from a family with 3 sisters, so I've always had a strong female presence in my life, but I've noticed that my professional network is more male-dominated.
+4 | I've been thinking more about my own professional network and how I can expand it to include more females.
+6 | I'm trying to find online communities and forums focused on women in my industry, but I'm having trouble finding ones that are active and engaging.
+8 | I'm going to try searching for some specific keywords on LinkedIn Groups and Facebook Groups to find communities focused on women in my industry. I'll also ask my colleagues and friends if they know of any active online communities that might be a good fit.
+@@ b8b49175
+8 | I'm thinking of going to a Manchester United match with my brother. We're both big fans, and it would be an amazing experience.
+@@ sharegpt_Z35PJ8x_2
+@@ answer_477ae455_2
+0 | I've been noticing some interesting trends in the demographics of the people I interact with
+0 | I've been attending a weekly book club with 10 females, 4 males, and 1 non-binary person, which got me curious about this.
+0 | I should mention that I have a brother, which might be influencing my social circle dynamics.
+8 | I'd like to explore the idea of book clubs focusing on emerging literary scenes in Asia and Africa.
+@@ 42e69993_2
+0 | I'm moving to Vancouver for university and I'm trying to finalize my accommodation.
+2 | I'm actually planning to move in around mid-August, which gives me some time to settle in before the semester starts on September 1st.
+4 | I'm planning to buy some winter clothes before I leave my hometown.
+6 | I'm also planning to explore the city before classes start
+8 | I'm planning to explore the city before classes start on September 1st
+10 | I'm planning to explore the city before classes start on September 1st, and I'm interested in visiting some of the popular neighborhoods.
+@@ ultrachat_183475
+@@ ultrachat_147574
+@@ sharegpt_C0uzhBr_40
+@@ 4e3da326_1
+0 | We're in the process of moving into our new home
+0 | We recently purchased a 3-bedroom colonial-style home for $400,000, which we fell in love with during an open house on February 10th.
+2 | I'm particularly interested in the coverage limits.
+2 | it's a 3-bedroom colonial-style home with a listing price of $425,000 when we first saw it, and we ended up purchasing it for $400,000
+6 | I'm still getting used to the new home, I'm thinking of getting a home inventory done to keep track of my belongings.
+8 | I'll look into those apps and tools to help me create a home inventory. Since I've recently purchased a 3-bedroom colonial-style home, I want to make sure I have a thorough record of my belongings.
+8 | I feel a bit overwhelmed with all the boxes and clutter from the move.
+@@ 94e2773e
+2 | I'm actually looking for something new to make for my family this weekend. I've been experimenting with different types of plant-based milk and I recently found that oat milk is my favorite. I've been using it to make vegan pancakes on Sundays, and they're a hit with my kids.
+4 | I think the oat milk creamy tomato soup sounds great. I've been looking for a good tomato soup recipe and using oat milk will definitely make it creamier.
+4 | I've been a vegetarian for about 6 months now and I'm always excited to try new recipes that fit my lifestyle.
+6 | I'm definitely going to try it out this weekend.
+8 | I'll definitely give it a try this weekend. I love the idea of using oat flour and sesame seeds to give it a nutty flavor and crunchy texture.
+@@ sharegpt_c0PdB3l_0
+0 | I want to have a successful online course. I can teach Android open source topics.
+4 | I Can work really fast if I set my mind to it.
+@@ 01e806f0_1
+0 | I'm trying to get my car's oil changed, but I've been putting it off.
+0 | I've had my 2018 Honda Civic for about 3 years now.
+2 | I think I might need to get my GPS updated again
+4 | I had a problem with my GPS a few weeks ago when I drove to my cousin's house. It kept taking me on a detour, so I had to use my phone's GPS instead. I updated the software when I got back home, but I still need to test it out to make sure it's working correctly.
+6 | I think I've been driving more aggressively lately, trying to get to work on time, and I've noticed my gas mileage has been getting worse over the past few months.
+8 | I've been keeping a log of my gas mileage, and I've noticed that it's been getting worse over the past few months. I think it might be because I've been driving more aggressively, trying to get to work on time.
+10 | I've been thinking about getting a new set of floor mats because the ones I have are getting worn out and stained.
+@@ ultrachat_294266
+@@ ultrachat_520787
+4 | I'm actually thinking of buying an electric car soon.
+@@ ultrachat_139563
+@@ sharegpt_63UtcGZ_0
+@@ sharegpt_rKUGa1d_0
+@@ answer_8ad8a34f
+0 | I'm looking to update my LinkedIn profile and I'm not sure how to best showcase my education section.
+2 | I need to add my latest certification in Data Science, which I completed last month, to my profile.
+4 | I'm also considering going back to school for my Master's degree, possibly in Business Administration.
+6 | I'm considering University of Florida and Arizona State University for my MBA.
+8 | I'm still considering my options for my Master's degree, but I think I'll reach out to some current students and alumni from both programs to get a better sense of what each program has to offer. In the meantime, I need to update my LinkedIn profile to reflect my latest certification in Data Science, which I completed last month.
+10 | I think I'll start by reaching out to some current students and alumni from both programs to get a better sense of what each program has to offer.
+@@ sharegpt_mWFmQxk_36
+@@ d87ea945
+0 | I'm trying to catch up on some TV shows while I'm on bed rest.
+0 | I just finished binge-watching an entire season of my favorite show and I'm looking for something new to watch.
+2 | I'm open to exploring different genres. I've been meaning to watch some sci-fi shows, so maybe something like The Witcher or Altered Carbon?
+2 | I'm recovering from pneumonia
+2 | I'm trying to focus on my nutrition and eat healthier to help my body recover faster.
+4 | I've been dealing with a lingering cough for a pretty long time - six weeks to be exact. It started after my trip to Paris in mid-January, and I'm just now starting to feel better after being diagnosed with pneumonia last week.
+6 | I'm actually thinking of watching The Witcher first since I've heard great things about it.
+6 | I've never read the books or played the video games, so I'm not familiar with the world of The Continent.
+8 | I'm excited to start watching The Witcher now.
+10 | I think I'm all set to start watching The Witcher now.
+@@ ultrachat_531250
+4 | I'll try to follow them and keep my blood pressure under control.
+6 | I'll definitely be more mindful of my blood pressure and try to follow the tips you gave me.
+@@ be050ab3_2
+0 | I'm in the process of buying a home with my partner Alex, and we're getting close to closing. I'm trying to stay organized with all the paperwork and tasks.
+0 | this research and prioritization process began six weeks ago, and it's been a wild ride so far.
+2 | I'm also concerned about the home inspection report we received last week, which mentioned some minor issues with the plumbing and electrical systems.
+8 | We've already locked in our interest rate, but I'm still a bit unclear on how it will affect our monthly payments.
+10 | the home inspection report we received last week, which mentioned some minor issues with the plumbing and electrical systems.
+@@ 932f35d5_1
+0 | I just got back from my solo trip to Portland, Oregon today and I'm already thinking about planning my next trip.
+0 | my upcoming girls' trip with my best friend
+2 | I'm thinking of staying in Midtown, as we plan to do a lot of sightseeing.
+4 | The rooftop bar sounds amazing, and I love the idea of staying in a trendy neighborhood like Chinatown.
+6 | I think a sightseeing pass could be a great way to save time and money. I've been to NYC a few times before, but my friend has never been, so we're both excited to explore the city together. We've already started making a list of all the attractions we want to see, and a pass would definitely help us make the most of our 5-day trip.
+@@ e7738e9a
+0 | I'm thinking of hosting another dinner party soon and I want to impress my guests with some unique cocktails.
+2 | I've actually been experimenting with new cocktail recipes over the past month, and I've already made a batch of homemade simple syrup. I was thinking of creating a signature cocktail for my dinner party.
+4 | My simple syrup is actually a basic one, made with equal parts water and granulated sugar. I've been using it to sweeten my cocktails, and it's been working out well.
+6 | I think I'll call it "Summer Sunset Spritz" since it's perfect for a warm evening gathering.
+6 | I was thinking of serving some small plates to accompany the cocktails.
+8 | I think I'll go with the Honeyed Goat Cheese Crostini and the Fresh Fruit and Prosciutto Skewers. They're both easy to make and seem like they'll pair well with the Summer Sunset Spritz.
+8 | I was thinking of serving a main course as well.
+10 | I think I'll go with the Grilled Lemon Herb Chicken. I love the idea of a light and refreshing main course that won't overpower the flavors of the Summer Sunset Spritz and appetizers. Plus, it's easy to make and can be prepared in advance, which is a big plus for a dinner party.
+10 | I want to make sure everything goes off without a hitch and my guests have a great time.
+@@ 73bc3176_1
+0 | I'm trying to get some cleaning supplies online
+0 | I'm focused on cleaning the bathroom today, scrubbing the shower, sink, and toilet, and restocking toilet paper and soap.
+2 | I need to get some cleaning products specifically for the shower
+4 | I'm also looking for a good toilet brush
+6 | I'm also looking for a good grout cleaner
+8 | I'm also planning to restock toilet paper and soap today
+10 | I'll definitely consider buying in bulk, thanks for the tips! I think I'll start with toilet paper and soap since they're essentials and I use them frequently.

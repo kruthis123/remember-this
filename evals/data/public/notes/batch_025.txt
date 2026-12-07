@@ -1,0 +1,245 @@
+@@ stale-eda4a6c5-00
+0 | I'm planning a bachelorette party and a wedding, actually.
+2 | I'm thinking of doing a weekend getaway for the bachelorette party.
+2 | I've already started planning the bachelorette party and the wedding itself, so I'm getting things done ahead of time.
+4 | I'm thinking of having the bachelorette party in Nashville, Tennessee.
+4 | a group of 8-10 girls
+6 | I think I'll go with the Airbnb option.
+8 | I think I've found a few options that fit our group size and preferences.
+@@ stale-eda4a6c5-01
+0 | I'm planning a trip to visit my friends soon
+0 | I just got a new backpack for traveling a few weeks ago, and it's been a lifesaver - I got a great deal on it, 20% off at that new outdoor store downtown, and it has extra compartments that really help with organization.
+2 | I'm thinking of packing some electronics like my laptop and portable charger.
+4 | I'm also planning on packing some documents and work files
+4 | I recently bought a new messenger-style bag for carrying my work files and laptop, and it's been really helpful in keeping my work stuff separate from my personal stuff.
+6 | I'm also thinking of packing some clothes for the trip.
+8 | I'm thinking of packing some toiletries as well.
+10 | I'm thinking of packing some snacks for the trip as well.
+@@ stale-eda4a6c5-02
+0 | I need help with canceling my United Airlines flight to LA on March 15th.
+2 | I'm also planning a trip to Tokyo in April with Japan Airlines.
+4 | I'm actually thinking of staying in the city center since I'll be exploring Tokyo's main attractions.
+6 | I actually reached elite status with American Airlines already, I just forgot how many miles I needed to complete.
+8 | I actually reached 30,000 miles in the last quarter, which got me to elite status.
+@@ stale-eda4a6c5-06
+0 | I’ve been thinking about getting more consistent with cardio, but I’m torn between running outdoors and doing something lower-impact like cycling or rowing.
+6 | I’ve kept up a routine of jogging five kilometers every other day for quite some time now.
+@@ stale-eda4a6c5-07
+0 | I'm thinking of creating a series of art pieces inspired by my trip to Yellowstone.
+0 | I've been experimenting with a new abstract style using a palette knife and vibrant colors - it's so liberating and fun to create!
+2 | I'm thinking of expanding my abstract art series, possibly exploring different techniques and tools.
+4 | I also love the work of Lisa, she's a great artist and her YouTube tutorials are so calming and informative. I've learned a lot from her about color mixing and layering.
+6 | I'm considering selling my art online, and I've been looking into platforms like Etsy and Redbubble.
+8 | I'm thinking of creating a series of abstract pieces inspired by my trip to Yellowstone. I'd love to experiment with different techniques and tools, maybe even try some new materials.
+@@ stale-eda4a6c5-09
+0 | I'm looking to buy a new pair of sneakers, as my old ones are no longer comfortable. I've been eyeing the ASICS Gel-Kayano sneakers
+0 | I recently bought a new pair of black leather boots on February 10th, and I've worn them five times since then, including to my friend's birthday party on the 14th, to work on the 17th and 22nd, and to a casual dinner with my family on the 25th.
+2 | I did notice that one of the buckles on my new boots is a bit loose, so I need to get it fixed soon.
+4 | I've been thinking about cleaning my white Converse, which I wore to a picnic on January 15th.
+6 | I'm planning to clean my Converse this weekend
+6 | I took my brown loafers to the cobbler to get them polished on February 1st, and I picked them up on the 5th. They look great, but I haven't worn them much since then.
+8 | I think I need to work on creating a shoe rotation and planning my outfits in advance. I tend to just grab whatever shoes are closest to the door when I'm in a rush.
+10 | I think I'll wear my new black leather boots, which I've worn five times since I bought them on February 10th, including to my friend's birthday party on the 14th, to work on the 17th and 22nd, and to a casual dinner with my family on the 25th. They're really comfortable and I think they'll be perfect for a casual dinner with my family.
+@@ stale-eda4a6c5-10
+0 | I recently cleaned my shower curtain with baking soda and vinegar, and it worked great.
+0 | after cleaning the curtain, I organized my bathroom cabinet a few days later and got rid of all the expired toiletries.
+2 | I just cleaned it last week with a mirror cleaner and microfiber cloth, but I want to make sure it stays that way.
+4 | I'm glad I got the mirror cleaner and microfiber cloth last week, that really helped. I also organized my bathroom cabinet a few days after cleaning the shower curtain, and that's been a big help in keeping everything tidy.
+6 | I think I'll look into getting an exhaust fan installed.
+8 | I've been putting it off for a while, but I know it needs to be done eventually.
+10 | I think I'm ready to tackle the re-grouting task now.
+@@ stale-eda4a6c5-17
+0 | I'm thinking of organizing my online purchases
+0 | I bought some handmade jewelry from Etsy today.
+2 | I'll probably create a spreadsheet to keep track of my purchases, that sounds like the most organized way to do it.
+4 | I think I'll also track the reason for each purchase, like if it was a gift or just something I wanted.
+6 | Another thing I want to start tracking is the shipping information, like the estimated delivery date and the actual delivery date.
+8 | I've had some issues with packages being delayed or lost in the past
+10 | I think I'll use this data to be more mindful of the shipping carrier and method when making a purchase.
+@@ stale-eda4a6c5-28
+0 | I've been watching a lot of plays and musicals lately, and I'm always up for something new.
+0 | The Book of Mormon is another musical theater soundtrack I've been listening to on my daily commute, and it's been a great way to relive the music and remember the story.
+2 | I think I'll start with Avenue Q.
+2 | I've been thinking of taking one to challenge myself and meet new people.
+6 | I'm definitely interested in checking out the cast album and maybe even seeing the show live if it comes to my area. I've been listening to a lot of musical theater soundtracks lately
+6 | I think I'll also check out the soundtrack of Something Rotten! you recommended earlier.
+8 | I'll definitely check out the cast recording of Something Rotten!
+8 | I was thinking about my daily commute and how I've been listening to The Book of Mormon soundtrack a lot lately. It's been a great way to relive the music and remember the story.
+10 | I think my favorite song from The Book of Mormon is probably "I Believe". There's something about the catchy melody and the hilarious lyrics that always puts me in a good mood. And I have to admit, I've been known to sing along to "Hasa Diga Eebowai" a time or two (or ten) on my commute.
+@@ stale-eda4a6c5-29
+0 | I've been really happy with the one I got from Best Buy last Black Friday, by the way - the original price was $600, but I got it for a steal.
+2 | I've been really happy with the picture quality on my current TV
+4 | I just remember it was a 55-inch 4K smart TV from Best Buy, and the original price was $600.
+6 | I remember it was a doorbuster deal, and I had to get there early to grab it. I think it was a Samsung or LG, but I'm not sure which one.
+8 | I'm thinking about getting a soundbar to complement my TV.
+@@ stale-eda4a6c5-36
+0 | when you’re temporarily dealing with limited mobility—especially getting around a home or workplace with stairs
+2 | At home I’ve got a bedroom upstairs but the kitchen and bathroom are downstairs, and at work the only restroom is up one flight.
+4 | I’m in a walking boot and was told to keep weight off the foot for now—so stairs are my biggest headache.
+6 | I’m still getting used to this walking boot—turns out a hairline fracture doesn’t care that I was just stepping off a curb. The orthopedist told me to keep weight off it for a while, so I’ve been mapping out how to get through the day without taking the stairs.
+@@ stale-eda4a6c5-40
+0 | I'm looking for some gift ideas for my friends. I've been loving the Threshold candles from Target, and I think they'd make great presents.
+2 | I like those ideas, especially the Voluspa candles.
+2 | I've been buying the Threshold candles from Target for myself and friends - I've actually purchased five of them so far.
+4 | I like the idea of adding some greenery to the room.
+4 | I've been trying to live more sustainably and reduce my waste.
+6 | I've been shopping at Thrive Market, an online store that specializes in organic and natural products, and I've bought a few reusable bags, beeswax wraps, and refillable water bottles from them. I'm loving the quality of their products.
+8 | I'm thinking of hosting a dinner party soon and I want to make it an eco-friendly event.
+10 | the Threshold candles I've been buying from Target.
+@@ stale-ee358975-02
+0 | I’m trying to build a better evening “shutdown” routine for my home setup
+2 | right now, I make sure to close the door between the living quarters and the office unit before I settle in for the evening.
+@@ stale-ee358975-04
+0 | I'm worried I might end up with another busy week like the previous one when I had to work on a project that was due on Thursday.
+2 | I'm available to work Monday to Friday, 9am-5pm. As for priorities, I don't have any specific deadlines yet, but I want to make sure I have enough time for my tasks. Last week's project was a bit of a rush, I had to work on it for most of the week, especially since it was due on Thursday the previous week.
+4 | I typically work on coding and meetings, and I have some ongoing projects that I need to continue working on. There are no new tasks or projects that I want to start this week, but I do need to complete some routine tasks on a daily basis like checking emails and updating reports. For the daily allocations, I think I'll need to allocate a bit more time for focused work, maybe 4-5 hours, considering my experience with last week's project.
+8 | I think adding a 30-minute buffer block after each focused work session is a good idea.
+10 | I'm feeling more confident about my schedule now.
+@@ stale-ee358975-10
+0 | I just finished watching the Crash Course series on YouTube about World History today
+2 | I'm particularly interested in the Medieval and Early Modern Periods, so I'd like to know more about the Renaissance.
+4 | I'm interested in the Renaissance because I saw some connections between the historical events and figures mentioned in the Crash Course series on World History that I finished watching today.
+8 | I'm interested in learning more about the Medici family's role in shaping the Renaissance.
+@@ stale-ee358975-12
+0 | I just organized my jewelry box and it looks great, but I'm worried that it'll get cluttered again.
+0 | I lost my favorite silver necklace with a small pendant on January 10th while getting ready for a party at my friend's place, and I'm still hoping to find it.
+2 | I think that's what I did when I organized my jewelry box on February 7th, and it really made a big difference. I was able to throw away some broken pieces and sort the rest into categories like earrings, necklaces, and rings. Now it's easier to find what I'm looking for.
+4 | I think I'll try out the spreadsheet method. I'm pretty familiar with Google Sheets, so that should be easy to set up.
+4 | I've been meaning to go back to my friend's place where I lost my silver necklace on January 10th. I think it must have slipped off my neck when I was putting on my coat.
+6 | I'll also ask my friend to help me search. I was getting ready for a party at her place, and I think it must have slipped off my neck when I was putting on my coat. I remember it was a bit hectic that evening, so I might have overlooked it.
+8 | I think I'll offer a small reward, just to show my appreciation for their help. I'll also make sure to search my coat and purse again, just in case it fell out when I was leaving.
+8 | I recently bought a new pair of earrings from a local boutique on Main Street. They were having a sale, and I couldn't resist the 20% off offer. The earrings are a beautiful pair of dangling silver hoops with small crystals. I've worn them three times already, and received so many compliments.
+10 | I've been thinking of getting my mom's old diamond ring appraised. It's been sitting in my jewelry box for months, and I'm curious to know its value.
+@@ stale-ee358975-13
+0 | our upcoming Cybersecurity Conference in April. I just got back from the Tech Expo in Las Vegas and realized we could improve our approach to collecting leads.
+0 | I attended a trade show training session at our company's headquarters back in January, and it was really helpful in preparing me for the Tech Expo.
+2 | I'm looking to attract IT professionals and cybersecurity experts, and we're aiming to collect at least 200 qualified leads at the conference. Our current plan is to have a booth where we'll be showcasing our new cybersecurity product, and we'll also be offering demos and educational content. I did find the training session helpful in terms of effective booth setup and lead generation strategies
+6 | I like the "Crack the Code" Challenge idea.
+6 | For the prizes, I think offering tech gadgets like smartwatches or wireless earbuds would be a great idea.
+@@ stale-ee358975-14
+0 | I'm planning to buy some new cookware online and I'm on a budget.
+0 | I recently went over my shopping allowance because I spent $120 on a kitchen appliance on Amazon, which was a bit pricey.
+2 | I'm interested in the T-fal Easy Care Non-Stick Cookware Set.
+4 | I just got a new kitchen appliance that I'm still getting used to
+6 | It's a kitchen appliance I bought on Amazon, and it cost me $120, which exceeded my monthly shopping allowance.
+8 | I'm actually thinking of hosting a dinner party soon, and I'd love to impress my guests with some delicious dishes.
+10 | I think I'll start with Ina Garten's Barefoot Contessa at Home. I've heard great things about her cookbooks and I love the idea of elegant yet easy-to-make recipes.
+@@ stale-ee358975-26
+0 | I'm looking to plan a team-building activity for my colleagues. We're a group of around 10 people
+0 | I've been with my current company for five years now
+2 | I like the outdoor scavenger hunt idea.
+6 | I'm thinking of incorporating a challenge that involves taking a team photo with a stranger wearing a funny hat.
+8 | I think I'll leave it up to the teams to decide.
+10 | I'm thinking of including a bonus challenge that involves taking a photo with a team member who's playing a musical instrument in a public area.
+@@ stale-ee358975-33
+0 | I'm looking to improve my volleyball skills, specifically my serves.
+0 | my volleyball team, the 'Net Ninjas', has lost 2 games so far in the local recreational volleyball league, so I'm looking to step up my game.
+8 | I think I'll focus on developing my topspin serve, as I've noticed our opponents have been struggling with passes lately.
+@@ stale-ee358975-39
+0 | my office is basically a construction zone. I spent the afternoon clearing out my desk because the contractor starts tomorrow—apparently the whole front suite is being gutted down to the studs, and for a while there won’t even be a finished wall where the old doorway used to be.
+4 | I’m going to have to bounce between home and the office a bit, so I want something idiot-proof.
+@@ stale-ee358975-40
+0 | I'm having trouble sleeping in on Fridays, probably because I know I have the weekend off.
+2 | I've been trying to establish a consistent sleep schedule, but it's been tough. On Tuesdays and Thursdays, I have to wake up at 6:30 AM, so I make sure to be in bed by 10:30 PM the night before.
+4 | I've been trying to read a book for 20-30 minutes before sleep to help me unwind.
+6 | I've also been trying to make my bedroom a sleep sanctuary by keeping it cool, dark, and quiet. I've been using earplugs and blackout curtains to block out any noise and light.
+8 | I'm thinking of trying progressive muscle relaxation to help me fall asleep.
+10 | I'm going to try progressive muscle relaxation tonight before bed.
+@@ stale-ee358975-43
+0 | I'm trying to optimize my daily commute. I've been taking the train to work, but last week I tried taking an Uber instead and it ended up taking longer due to traffic.
+2 | I've been getting ready for work around 6:30 AM, and lately, I've been making myself a cup of coffee and a slice of toast with avocado for breakfast before heading out the door.
+4 | I've been listening to audiobooks or podcasts during my daily commute, which has been really helpful in getting me in the right mindset for the day.
+6 | I'm thinking of exploring alternative transportation options, like carpooling or bike-sharing programs, to reduce my carbon footprint and save on gas.
+8 | I'd like to explore bike-sharing programs further.
+10 | I've been thinking about my daily commute and I realized that I've been taking the train to work, but last week I tried taking an Uber instead and it ended up taking longer due to traffic. I'm considering alternative transportation options, like carpooling or bike-sharing programs, to reduce my carbon footprint and save on gas.
+@@ stale-ee358975-48
+0 | I'm planning a weekend getaway with my siblings and was thinking of doing a road trip to visit our grandparents who live a few hours away.
+2 | I actually did something similar recently with my siblings, and it was really great. We went on a road trip to visit our grandparents who live a few hours away, and we had a blast together.
+4 | I'm thinking of asking my grandparents to share some stories about their childhood and parents.
+6 | I'm thinking of asking my grandparents about their parents, my great-grandparents.
+8 | I'm thinking of asking my grandparents about their parents, my great-grandparents, and their experiences during World War II. I've always been fascinated by history, and I think it would be really interesting to hear about their stories and perspectives on that time period.
+10 | I'm going to ask my grandparents about their parents, my great-grandparents, and their experiences during World War II. I've always been fascinated by history, and I think it would be really interesting to hear about their stories and perspectives on that time period.
+@@ stale-f57f6037-00
+0 | I’m trying to get a little more organized with my schedule and hobbies
+0 | Woodworking is my main passion, and I prioritize spending my free time creating furniture, but I keep getting pulled into random errands and screen time.
+0 | I’ve got about 1–2 hours on weeknights and a bigger chunk on Saturdays.
+4 | I’m about to start a small side table (tapered legs, aprons, maybe a drawer).
+6 | I’m working with rough 4/4 stock, using mortise-and-tenon for the base, and I want a simple overlay drawer with side-mounted runners (no fancy slides).
+@@ stale-f57f6037-04
+0 | I'm trying to get back on track with my New Year's resolutions.
+2 | I remember posting about mine on Instagram on January 1st and it got 27 likes.
+4 | I'm actually thinking of posting about my progress on Instagram again
+8 | I actually used to track my progress on Instagram by posting regularly and using relevant hashtags, and it worked pretty well for me.
+@@ stale-f57f6037-07
+0 | I'm planning a solo trip to South America and I'm considering going with a group tour or on my own.
+0 | I've had experience traveling solo before, like when I went to Thailand last year and had complete freedom to do whatever I wanted.
+2 | I'm considering visiting Machu Picchu, but I've heard it can be quite touristy.
+4 | I was just sharing my own experience of traveling solo in Thailand last year, where I had complete freedom to do whatever I wanted, stayed in hostels, and met other travelers.
+6 | I think I'll definitely look into hostels with social areas and group tours that cater to solo travelers.
+8 | I'm definitely considering the Gringo Trail and the Brazilian Coast.
+10 | I'm thinking of visiting the Galapagos Islands
+@@ stale-f57f6037-08
+0 | I need help finding a new cat tree for my cat Luna.
+2 | I think the FurHaven Pet Products Cat Tree looks like a great option. I'll need to order some more flea and tick medication for Max soon
+4 | I'm pretty sure it's a monthly treatment, and I think I've got one dose left.
+6 | I think the brand is Heartgard, but I'm not entirely sure.
+8 | I remember buying the flea and tick medication from Petco, and I think I got Max's new dog food bowl from there too - it was a stainless steel bowl with a non-slip bottom.
+10 | I got the dog food bowl from Petco, and it was $15.99.
+@@ stale-f57f6037-18
+0 | I'm planning a trip to Disneyland Resort with my family
+2 | I've actually stayed at the Grand Californian before, and I have to say it's definitely lived up to its reputation for luxurious amenities and being a popular choice among Disneyland Resort visitors.
+4 | I was thinking of visiting Knott's Berry Farm during my trip
+4 | I volunteered there last week and had a blast. The event maps I handed out came in handy, especially for the crowds that turned up.
+6 | I actually got to ride the Silver Bullet roller coaster three times in a row without waiting in line after my volunteer shift, which was amazing! The event itself was really well-organized, and it was great to see all the coaster enthusiasts having a blast. But yeah, that perk was definitely the highlight for me!
+8 | I've always been a fan of roller coasters, and I thought it would be a great way to get behind the scenes and see how the event is organized. Plus, I've been to Knott's Berry Farm a few times before, and I love the atmosphere of the park. Volunteering seemed like a great way to give back and get a unique experience at the same time. And, of course, the perk of getting to ride the coasters without waiting in line was a big bonus!
+10 | I was surprised by how much work goes into crowd control and making sure everyone has a safe and enjoyable experience. I was helping with crowd control and handing out event maps, and it was amazing to see how many details the event staff had to consider to make sure everything ran smoothly.
+@@ stale-f57f6037-22
+0 | I've been doing some soul-searching lately
+0 | I've been trying to incorporate it into my daily routine, but I'm not sure where to start.
+0 | I've been thinking about the lack of empirical evidence for a higher power, which led me to think about my own mortality, and it's really made me realize I need to focus on making the most of my time on this earth.
+2 | I've been thinking about how my recent reflection on mortality has made me realize that I need to focus on making the most of my time on this earth, and living in the present seems like a big part of that.
+4 | I'm really interested in the idea of mindful walking.
+4 | I've tried it before, but I feel like my mind starts to wander a lot and I get distracted.
+@@ stale-f57f6037-33
+0 | I’m trying to come up with a few new low-effort evening routines and could use some ideas that don’t feel like “productivity hacks.” Ever since the neurologist put my right wrist in a rigid brace and told me to keep it immobilized for the next few months, I’ve been getting weirdly good at finding quiet, one-handed ways to unwind in the evenings.
+4 | I’m trying to avoid apps/subscriptions if possible (no Calm), and I’m not super into “guided” anything unless it’s very minimal and not cheesy.
+6 | A few of those recs sound up my alley
+8 | I’m nervous about picking the wrong upload and getting hit with loud intros/ads.
+10 | I’d love a way for audio to stop automatically without a loud timer sound waking me up.
+@@ stale-f57f6037-35
+0 | I've been on a theater kick lately, and I recently attended a "Dear Evan Hansen" viewing party at my friend Rachel's house about three weeks ago, which got me even more excited about musicals.
+2 | I'm interested in watching "The Prom" on Netflix.
+4 | I'm really interested in the soundtrack
+6 | I've been listening to a lot of show tunes lately, including "Hamilton" and "Dear Evan Hansen", and I'm always fascinated by how the songwriters come up with the music and lyrics.
+8 | I've been meaning to explore more contemporary musicals. I actually attended a "Dear Evan Hansen" viewing party at my friend Rachel's house about three weeks ago, and it got me even more excited about musicals.
+10 | I've heard of BroadwayHD, but I haven't checked it out yet.
+@@ stale-f57f6037-37
+0 | I'm trying to keep track of my grocery expenses for the past few months.
+0 | I recently realized that I spent around $120 on a shopping trip to Costco, which seems like a lot, but I guess it was worth it for all the bulk items we got.
+2 | I think I'll add the other trips I've made to the spreadsheet.
+2 | I remember I went to FreshMarket on January 28th, and before that, I cancelled my FarmFresh subscription on January 5th. And I think there were a few more trips in between...
+4 | I did an online grocery order from Instacart on February 28th, and I spent around $60. Then, on March 4th, I stopped by Whole Foods and spent around $25. And last Saturday, March 11th, I went grocery shopping and spent around $85.
+6 | I went to a regular grocery store that day, so I'll just put "Grocery store" as the store name. Also, I remember I bought a bunch of stuff for the week, including chicken breasts, ground beef, apples, carrots, and almond milk.
+10 | I think I spent around $40 at FreshMarket that day.
+@@ stale-f57f6037-41
+0 | I just attended the Maundy Thursday service at the Episcopal Church, which is a beautiful and moving experience, and I want to learn more about the history and traditions surrounding this week.
+4 | I'm planning to attend the Easter Vigil at St. Joseph's Church this Sunday, where my friend Rachel is getting baptized.
+6 | I'm getting excited for the Easter Vigil service now.
+8 | I think I'll write a letter to Rachel, expressing my support and encouragement as she prepares for her baptism.
+10 | I think I'll write a heartfelt letter to Rachel, expressing my support and encouragement as she prepares for her baptism. I'll make sure to be sincere and authentic, sharing my own faith journey and offering words of encouragement and prayer. I'll also include a favorite Bible verse and end with a blessing, asking God to guide and bless her as she prepares for this special day.
+@@ stale-f57f6037-42
+0 | I'm looking to create a new social media campaign to promote a local mental health support group.
+0 | I recently participated in a social media campaign for mental health awareness and the response was overwhelming, with over 200 people sharing their own stories and using the hashtag.
+2 | I'm thinking of using Instagram Reels to create engaging content for my campaign.
+4 | For my "Mental Health Monday" series, I was thinking of sharing my own personal struggles with anxiety and depression, and how I've learned to cope with them.
+6 | I'm also thinking of collaborating with other mental health advocates or influencers to create a more diverse range of perspectives and experiences.
+@@ stale-f57f6037-46
+0 | I'm planning a 5-day trip to San Francisco and I want to pack smart. I realized that I always pack too many clothes, like on my last trip to New York City three weeks ago - I brought way more than I needed.
+2 | For toiletries, I tend to overpack too.
+4 | I actually have a travel-sized skincare kit that I've been keeping in my luggage, which has been a lifesaver for quick touch-ups on-the-go. But I still overpack on toiletries. I'll definitely consider decanting liquids into smaller containers and using travel-sized toiletries to save space.
+6 | I also want to make sure I pack comfortable shoes, considering my last experience in Chicago.
+8 | I'll definitely pack my trusty sneakers, which were a lifesaver during my trip to Chicago. I also have a pair of comfortable boots that I can dress up or down, depending on the occasion. I think I'll pack those as well.
+8 | I realized that I always pack too many clothes, like on my last trip to New York City three weeks ago - I brought way more than I needed.
+10 | I think the 3-4-5 rule will really help me narrow down my options and avoid overpacking.
+10 | San Francisco can be pretty chilly and foggy, especially in the mornings and evenings.
+10 | my lightweight jacket

@@ -1,0 +1,249 @@
+@@ 451ecb23_3
+0 | I'm interested in learning more about different cultural events happening in my community. I've been attending cultural events in my community, like the Chinese New Year parade last month and the Indian festival of lights, Diwali, a few weeks ago.
+4 | I'm interested in attending a cultural festival during AAPIHM.
+6 | I'm really interested in the martial arts demonstrations.
+8 | I'm really interested in trying some traditional Filipino dishes, especially after learning how to make adobo and lumpia from my grandma last week.
+10 | I'm so excited to try all these dishes! I've heard of some of them before, but I've never had the chance to try them. I'll definitely make sure to try the adobo and lumpia, since I just learned how to make them from my grandma.
+@@ ultrachat_530260
+@@ ultrachat_182880
+6 | I'd love to enjoy some traditional British food while soaking up the sunshine.
+8 | I'm not really in the mood for British food anymore.
+10 | I'm not really in the mood for Italian food either.
+@@ sharegpt_zoTDCU6_0
+@@ sharegpt_7ce5xOg_0
+@@ 40a1e681_1
+0 | I'm looking for some new recipe ideas, specifically for chicken dishes. I've been experimenting with different seasonings and spices lately, and I recently made a delicious chicken fajitas dish using a recipe from the NYT Cooking app the previous Tuesday, which turned out really well.
+2 | I like the sound of the Korean-Style Fried Chicken
+4 | I'm thinking of serving the Korean-Style Fried Chicken with some steamed bok choy and kimchi coleslaw.
+4 | I'm really glad I tried that NYT Cooking app recipe for chicken fajitas last Tuesday, it turned out so well.
+6 | I'm thinking of serving the Korean-Style Fried Chicken with a side of steamed bok choy and kimchi coleslaw.
+8 | I think I'll try making my own kimchi from scratch. It sounds like a fun project, and I'm excited to experiment with different flavors and levels of spiciness.
+@@ sharegpt_8LT4mI1_0
+@@ 5ff94163_4
+0 | I'm trying to track my growth on YouTube
+0 | I didn't mention getting any new subscribers from any other live streams except the first YouTube live stream on March 1st.
+2 | I had around 100 subscribers before my first YouTube live stream on March 1st, and I currently have around 150 subscribers. As for other factors, I don't think there's anything significant that could have contributed to subscriber growth besides my live streams and regular video uploads.
+6 | I think I'll start tracking my live streams and their impact on my subscriber growth.
+6 | my Instagram live streams
+@@ 85736a07_1
+0 | I've inherited some pieces and I'm not sure where to start.
+0 | I recently picked up a 19th-century Victorian-era music box at an antique fair in the city for $250, and I'm curious to know more about the process of evaluating the worth of items like that.
+2 | I'm especially interested in learning more about the music box, as it's my first time owning an item like that.
+4 | it still plays perfectly and has intricate carvings, but I didn't see any maker's mark or signature?
+@@ 4c128d97_2
+0 | We've recently had one done on a townhouse we're interested in
+0 | We contacted a real estate agent 4 weeks ago, and they've been guiding us through the process, but I want to make sure I understand everything.
+2 | Our inspector did mention some minor issues with the plumbing and electrical systems, but we're working with the seller to get those fixed or get a credit at closing.
+2 | We had one done recently and it came back with a value slightly higher than our offer price.
+4 | We've finalized our loan application and locked in our interest rate, but I want to make sure we're on track to close on the property in 2 weeks.
+6 | We're getting close to the finish line. Since we've already had some issues with our mortgage broker, I want to make sure we've got a solid plan in place for the closing process.
+8 | We've had some issues with our mortgage broker, Mike, going on vacation without warning us, but thankfully, Rachel, our real estate agent, was able to recommend a reliable replacement.
+@@ sharegpt_AEwb22H_0
+@@ sharegpt_FhDeVf0_0
+@@ answer_c9dfeaea_1
+0 | I'm thinking of getting a new dog bed for Max
+0 | I just took Lola to the vet last week and got a discounted consultation fee of $50 as a regular customer, which was nice.
+2 | I'm looking for something durable and comfortable, so maybe orthopedic or memory foam would be a good option.
+4 | I'm also looking for a pet grooming kit
+6 | I'm actually looking for a pet grooming kit because my friend Rachel borrowed mine, and I need to groom Lola soon. I hope she returns it soon, but I might need to buy a new one if she doesn't.
+8 | I need to check the prices of dog beds and pet grooming kits at Petco, maybe they have some good deals on them.
+10 | I'm thinking of checking out the prices of dog beds and pet grooming kits at Petco, maybe they have some good deals on them.
+10 | I remember when I took Lola to the vet last week, the consultation fee was $50, which was a discounted price for regular customers.
+@@ sharegpt_TT0Krbd_0
+2 | i want to create a web portal project: Smart Reservation System for Multiple Venues
+8 | this project is composed from 5 sprints each is one week and there is only two developers
+@@ 886e6769
+0 | I'm looking for some resources to improve my skills in deep learning.
+2 | I'm also interested in learning more about Explainable AI.
+4 | I'm also interested in learning more about Natural Language Processing.
+6 | I'm particularly interested in sentiment analysis and text classification.
+8 | I'm also interested in learning more about computer vision, especially object detection and image segmentation.
+@@ sharegpt_7eNXbTf_0
+@@ sharegpt_uRwln6Y_0
+@@ sharegpt_uuMpgpX_23
+@@ answer_c9dfeaea_2
+0 | I just got a new one from Petco last Saturday, but I'm not sure if it's the best one for Lola.
+0 | I also got her flea and tick prevention medication, it was $25 for a 3-month supply.
+2 | I'm open to trying different textures and types, but I do want something that's easy to scoop and clean. I'm not too concerned about the budget, as long as it's effective. Lola doesn't have any sensitivities or allergies that I'm aware of. I usually scoop the litter box every other day, and it's just Lola who uses it.
+4 | I think I'll try the Arm & Hammer Super Scoop Cat Litter. I've heard of it before and it sounds like a good all-around option.
+4 | I also got Lola a bag of cat food from Petco, it was $35 for a 20-pound bag, and she seems to be doing fine with it.
+6 | It's the same brand and type she's been eating for a while now, so I'm glad it's still agreeing with her. I've been thinking about getting a new dog bed for Max, actually. I saw a nice one at the pet store down the street for $40.
+8 | I think I'll go to the pet store this weekend and check out their selection.
+8 | I've been adding steamed carrots and green beans to his dog food, but I'm not sure if it's making a difference.
+10 | I have one that I use for Lola, it was $80 when I bought it last year, and it's been a good investment since I use it regularly.
+@@ sharegpt_CVXwMrC_0
+@@ ultrachat_233144
+2 | I'll check the Fort Worth Convention and Visitors Bureau website for more information.
+4 | I just checked the Fort Worth Convention and Visitors Bureau website, and I found a few outdoor concerts that I'm interested in attending!
+6 | I'm excited to attend these concerts!
+8 | I'll definitely pack all those items.
+@@ ultrachat_10825
+6 | It can be difficult to get them to brush twice a day.
+@@ 080a4000_2
+0 | I'm looking to update my LinkedIn profile to showcase my new data analysis certification.
+0 | I just attended a graduation party for a colleague's son on June 27th, and it got me thinking about my own professional development.
+4 | I've been thinking about my own professional development and how I can apply my new skills to help others. I've been mentoring a college student, Rachel, who's interning at my company this summer, and I'm planning to attend her graduation ceremony on August 10th.
+6 | I'll definitely keep those tips in mind as I continue to mentor Rachel.
+6 | I also attended a graduation party for a colleague's son on June 27th, and it was great to see him celebrate this milestone. It got me thinking about my own college days and how fast time has flown by.
+8 | I've been thinking about my own professional development and how I can leverage my new data analysis certification to take on more senior roles in my company.
+10 | I've been thinking about my own professional development and how I can continue to learn and improve in my field.
+@@ answer_d7de9a6a_1
+0 | I'm currently on episode 10 of the Science series!
+2 | I wake up at 7:30 AM and go to bed at 11:30 PM. My work hours are from 9:00 AM to 5:30 PM. My lunch break is 1 hour. I want to watch 1 Crash Course episode daily. I'd also like to prioritize reading and exercise in my daily routine. I don't have any fixed appointments or commitments that I need to schedule around.
+4 | I've finished "Sapiens" and I'm currently reading "The Power of Habit". I'd like to focus on books that are related to science, history, or self-improvement.
+6 | I'm interested in "A Short History of Nearly Everything" by Bill Bryson.
+8 | I've been watching tutorials on LinkedIn Learning, but I'd like to explore more options.
+10 | I'm thinking of taking an online course on Data Science with Python.
+@@ ultrachat_329703
+8 | I think I'll definitely take a boat tour and visit the vineyards.
+@@ be8c3970_2
+0 | I'm planning a fun day out with my family soon and I was thinking of visiting a museum.
+0 | I just took my niece Emily to the "Dino Fossils" exhibit at the Natural History Museum last week and she loved it!
+2 | I think Emily would love the dinosaur dig site, she was really into the fossil-digging activity we did at the "Dino Fossils" exhibit.
+6 | I was thinking of bringing Emily to a café that's near the Natural History Museum, where we went to the "Dino Fossils" exhibit.
+8 | I'm thinking of getting Emily a little treat after lunch, maybe some art supplies or a dinosaur-themed toy.
+10 | I think Emily would love a dinosaur figurine or a fossil-making kit. She really enjoyed the fossil-digging activity we did at the "Dino Fossils" exhibit, so I think she'd have a blast making her own fossils at home.
+@@ 9adc81d7_1
+0 | I've been listening to a lot of show tunes lately and I recently watched the movie adaptation of the musical "Dear Evan Hansen" on Amazon Prime, which really got me in the mood for more musicals.
+2 | I really loved Ben Platt's performance in the movie, and his rendition of "Waving Through a Window" is one of my favorite songs. I've been listening to the soundtrack nonstop since I watched the movie.
+4 | I was really moved by the scene where Evan writes the letters to himself and sings "Waving Through a Window". It's such a powerful moment in the movie. I've been listening to a lot of show tunes lately and I think "Dear Evan Hansen" really got me in the mood for more musicals.
+6 | I think what I love most about musicals is how they can convey complex emotions and tell stories in a way that's both entertaining and thought-provoking. I've been listening to a lot of musical soundtracks on Spotify lately, and I recently discovered the musical "Hadestown" which I've been listening to nonstop. I even made a playlist with all my favorite show tunes and have been listening to it on my daily commute.
+8 | I'm really loving the music from "Hadestown" and I think my favorite song is probably "Way Down Hadestown". I've also been listening to a lot of "Hamilton" and "Dear Evan Hansen" lately, and I've got a playlist with songs from those shows as well as "Waitress" and "The Greatest Showman". I'm always looking for new musicals and show tunes to add to my playlist
+8 | I've been meaning to rewatch some of my favorite old movies, and I recently had a movie marathon and watched "Chicago", "Moulin Rouge", and "Sweeney Todd" back to back. I made some homemade pizza and had a really cozy time just relaxing at home.
+8 | I'm also excited to see "Wicked" when it comes to town in April, and I've already ordered tickets to see it with my sister who's visiting from out of town. We're planning on making a whole day of
+10 | I'm definitely Team Elphaba! I love her complexity and depth as a character, and her songs are so powerful and emotional. My favorite song from the show is probably "Defying Gravity" - it's just such an iconic and uplifting anthem.
+10 | I've never really explored opera or ballet before, but I'm always open to new experiences!
+10 | I watched the movie adaptation of "Dear Evan Hansen" on Amazon Prime recently, and it really got me in the mood for more musicals.
+@@ answer_d7de9a6a_2
+0 | I'm looking for some book recommendations on data science and machine learning. I've been taking a course on Coursera and I want to supplement my learning with some books.
+2 | I'm interested in the "Data Science for Dummies" book
+4 | I think I'll get the "Data Science for Dummies" book, it sounds like a great resource for a beginner like me.
+4 | I'm also interested in learning more about linear algebra
+6 | I think I'll start with Khan Academy's Linear Algebra Course and then move on to the Coursera's Linear Algebra Specialization.
+6 | I've been using Duolingo, but I want to supplement my learning with other resources.
+8 | I think I'll start with SpanishDict and then move on to Coursera's Spanish for Beginners course.
+8 | I've been watching Crash Course's Science series, and I just completed 50 episodes - it's been really helpful in understanding the basics of science.
+@@ cc635a92_2
+0 | I have a morning yoga class at 7:00 AM on weekdays, so I'd like to make sure I have some time to get ready beforehand.
+2 | I'd say 45 minutes should be enough time for me to get ready, considering I just need to shower and grab a quick snack.
+4 | I have a bunch of work tasks I need to tackle today, including responding to some emails and making a few phone calls.
+6 | I'm thinking of also fitting in some time for hobbies, maybe around 7:30 PM after dinner.
+8 | I'm looking to dedicate some time to painting and drawing.
+10 | I'm glad I mentioned my morning yoga class earlier, since it really sets the tone for my day. I'm grateful to have found a routine that works for me.
+@@ d4a1d883_2
+0 | I just got a call-back for the role of Puck in a local production of A Midsummer Night's Dream and I want to nail it.
+2 | I've been taking an improv class on Sundays to help with my spontaneity and thinking on my feet, which should come in handy for Puck's mischievous nature.
+4 | I've actually been taking a theater appreciation class on Tuesday evenings, where we've been discussing the history of theater and analyzing various play scripts, which has been really helpful in understanding the context of A Midsummer Night's Dream.
+6 | I've been trying to find ways to get into character and stay focused during long rehearsals. I auditioned for a local production of A Midsummer Night's Dream and got a call-back for the role of Puck, which I'm really excited about. I've been rehearsing my lines and practicing my physical comedy skills to prepare for the part.
+8 | I was thinking about how I can also use my experience from helping out backstage at a children's theater production of The Jungle Book to inform my work on A Midsummer Night's Dream.
+10 | I was thinking about how I can use my experience from attending a theater workshop on character development at the local community center to inform my work on A Midsummer Night's Dream.
+@@ sharegpt_icKePTP_0
+@@ answer_1881e7db_1
+0 | I'm feeling a bit overwhelmed with work after the long weekend.
+2 | I had a doctor's appointment last Monday, so I took a half-day off from work and got back to the office around 1:00 PM. I've been playing catch-up since then. As for my projects, I have a deadline approaching fast, and I'm not sure where to start.
+4 | I left home at 7 AM on Monday for my doctor's appointment, and I'm still trying to get my rhythm back. As for the project, it's a marketing campaign, and the deadline is in two weeks. I'm not sure where to start, but I know I need to finalize the content, design the visuals, and coordinate with the team for the launch.
+6 | I'm still feeling a bit overwhelmed.
+8 | I'm concerned about fitting in some extra hours to account for unexpected tasks or delays.
+10 | I think I'll try to allocate some buffer days and pad my task estimates by 10-20%. I've used Trello before, so I might stick with that for task management. I'm also curious about RescueTime, as I've heard it can help me optimize my productivity.
+10 | I have a lot of meetings and calls scheduled
+@@ ad4d4ce4_1
+0 | I'm looking for some recommendations on high-performance tires for my 2018 Mustang GT. I'm planning to upgrade my wheels and tires before the next auto racking event on August 14th.
+0 | I washed and waxed my car to make it look its best, and it really made a difference at the last event I attended.
+2 | I'm considering the Michelin Pilot Sport 4S
+4 | I'm also looking into upgrading my brakes, as I want to ensure I can handle the increased speed and performance of the new tires.
+6 | I've heard good things about Brembo brakes, but I'm not sure if they're worth the extra cost.
+8 | I've been doing some research on Brembo brakes and I think I'm leaning towards upgrading to their GT-R rotors. I've heard they're a great option for high-performance driving and can handle the increased speed and aggression of my Mustang GT.
+10 | I'm glad I decided to wash and wax my car to make it look its best, and now I'm excited to upgrade my brakes with the Brembo GT-R rotors.
+@@ de5f2701_1
+0 | I've been listening to a lot of indie folk music lately, particularly artists like Bon Iver, Sufjan Stevens, and Fleet Foxes.
+2 | I've been meaning to explore more of the indie folk scene
+4 | I've been using Spotify so far, but it's good to know about other options.
+4 | I've been making my own playlists on the platform lately.
+6 | I've been thinking about creating a playlist for relaxing or focusing, since I've been listening to a lot of ambient electronic music lately.
+8 | I think I'll create a playlist for focusing, since I've been listening to a lot of ambient electronic music lately and I want to create a playlist that's more energetic and stimulating. I've been really into artists like Tim Hecker and William Basinski, but I want to explore more music that's similar to Tycho and Four Tet.
+10 | I'll explore these tracks and artists to create a focusing playlist. I've been listening to a lot of ambient electronic music lately, so it'll be great to switch gears and create a playlist that's more energetic and stimulating.
+@@ 097e9ef2
+0 | I'm looking for some new vegan recipes to try out.
+2 | I'm looking for something a bit more savory
+4 | I've been experimenting with different plant-based milks, trying to find one that I like best.
+6 | I've been experimenting with oat milk lately and really like its creamy texture and neutral flavor. I've even started making my own oat milk at home, which has been a fun process. I've been using it in smoothies and cereal, and it works really well.
+8 | I've been making a lot of progress in my transition to a more plant-based diet over the past few months, and I've been experimenting with different types of milk alternatives. Oat milk has definitely become a staple in my pantry, and I love using it in smoothies and cereal. I've also been trying to cut down on dairy significantly, and I've replaced milk with oat milk and almond milk. I've even started making my own vegan yogurt using soy milk and a probiotic powder, which has been a game-changer.
+10 | I've been thinking about trying out some new vegan protein sources, like seitan or tempeh. I've heard great things about them, but I'm not sure where to start.
+@@ sharegpt_0BZVqwW_0
+@@ sharegpt_3BxDVlw_0
+@@ ultrachat_526862
+@@ a1251fef_2
+0 | I was thinking about a sermon I heard recently and it really stuck with me.
+2 | I loved the part about forgiveness being a constant attitude. It made me think of a recent Bible study group I attended at my friend Emily's house, where we discussed the importance of forgiveness in our daily lives. I brought some homemade cookies to share, and it was a great way to bond over our shared values.
+4 | I was really moved by the passage about not being separated from God's love in Romans 8.
+6 | I actually like to take notes on my phone during sermons or Bible studies, and then reflect on them later. I also like to share inspiring quotes or passages on my social media stories to encourage my friends and family.
+8 | I've had a few instances where someone reached out to me after I shared a quote or passage on social media, and we ended up having a great conversation about faith or a specific Bible study.
+8 | As for Bible study apps and resources, I really like using the YouVersion Bible app.
+8 | I also enjoy using the Bible Gateway website, which has a vast library of commentaries, devotionals, and study resources.
+10 | I think the most important aspect of Bible study is applying the scripture to daily life.
+10 | When I apply scripture to my daily life, I feel more connected to God, and I'm able to live out my faith in a more intentional and meaningful way.
+10 | I think that's why my cookies at Emily's Bible study group were such a hit - it was a small way to show God's love and care for others, and to put scripture into practice.
+@@ ultrachat_61444
+@@ 3cb41ab8_1
+0 | I'm trying to find some new TV shows to watch. I've been watching the same old shows for a while now, and I'd love some recommendations. I usually watch TV every evening after dinner, around 7:30 pm, and I've been making a bowl of popcorn to snack on while I watch.
+2 | I'm really interested in The Crown, but I've heard it's a bit of a commitment since there are so many episodes.
+4 | I think I'll start with the first season and see how it goes. I've got a pretty consistent evening routine, so I should be able to make time for it.
+8 | Since I'm watching it in the evenings, I might also do some additional reading on the historical events and figures depicted in the show to get a better understanding.
+10 | I'm looking forward to watching The Crown and learning more about the royal family's history.
+@@ answer_1881e7db_2
+0 | I need to reschedule my follow-up doctor's appointment.
+0 | I'm coming from my home, and it took me two hours to get to the clinic last time, so I'd like to find something closer.
+2 | I'm located in 12345, and I need to see my primary care doctor. I'm available anytime on weekdays, but I'd prefer morning slots.
+2 | it took me two hours to get to the clinic from my home last time, so if I could find something within an hour's drive, that would be great.
+4 | I think I'll try to contact Family Care Medical Center first.
+6 | I'll ask them about the wait time for new patients.
+10 | I think I'll ask them about the doctor's experience with my condition.
+@@ a1f67b3b
+0 | I've been thinking of creating a content calendar to help me stay organized.
+2 | I think I'll start with the basic template and see how it goes.
+2 | I've seen a surge in engagement on Instagram and Twitter lately, but I'm always looking for ways to improve.
+4 | I've been doing some of those things already, like using high-quality visuals and engaging with others on Instagram. I've also seen success with Instagram Stories and Twitter Chats.
+6 | I've been using Instagram Insights to track my performance, and it's helped me understand what type of content resonates with my audience. I've also been experimenting with different hashtags and captions to see what works best.
+8 | I've been using Hashtagify to research and find relevant hashtags for my content. I've also been experimenting with creating a unique branded hashtag to track user-generated content and build brand awareness.
+@@ sharegpt_6fTnCnw_37
+@@ ultrachat_315184
+2 | I had no idea Kirstie Alley was originally a guest star on Cheers.
+@@ answer_94650bfa_1
+0 | I'm planning a weekend getaway to Las Vegas and considering staying at the Hilton Lake Las Vegas Resort.
+2 | I'm considering redeeming my Hilton points for this stay.
+4 | I've accumulated enough points for a single free night's stay at any Hilton property. Since Hilton Lake Las Vegas Resort is a Category 5 hotel, I'm good to redeem my points for a weekend getaway.
+6 | I'm also considering other Hilton properties in Las Vegas.
+8 | I'm also considering other Hilton properties in Las Vegas.
+10 | I'm interested in learning more about the Waldorf Astoria's rooms and suites.
+@@ sharegpt_Ah0tRO5_0
+0 | I'm creating a role-playing game with some friends.
+@@ answer_94650bfa_2
+0 | I'm planning a trip to Europe in November and considering hotels in Paris with an Eiffel Tower view.
+0 | I've accumulated enough points for two free night's stays at any Hilton property, so I might use that for a separate trip to Las Vegas.
+2 | My budget is around $200-300 per night. I'm open to different locations, but would prefer something relatively central. For amenities, I'm looking for a hotel with a fitness center and breakfast included.
+@@ b7146673_1
+0 | I've been living in Tokyo, Japan for about 6 months now and I'm loving the city, but I'm also eager to get out and explore the great outdoors.
+2 | I'm interested in visiting Nikko National Park.
+4 | I'm actually thinking of staying overnight in Nikko.
+4 | I'd love to try some traditional Tochigi cuisine.
+6 | I'd like to try some yuba dishes while I'm in Nikko.
+8 | I'm excited to try some yuba dishes while I'm in Nikko.
+10 | I'm excited to try some yuba dishes while I'm in Nikko. Since I've been living in Tokyo, Japan for about 6 months now, I'm eager to explore more of Japan's local cuisine.
+@@ 42e69993_1
+0 | I'm moving to Vancouver for university and I need to find a good place to stay.
+0 | I'll be arriving on August 15th, so I need to find a place ASAP.
+2 | I've already looked into Fairview and found two apartments that seem nice. One of them is a basement suite and the other is a shared apartment with two other students.
+4 | I'm planning to take a few days to explore the city after I arrive.
+6 | I'm moving to Vancouver for university, and I've booked a one-way ticket from my hometown to Vancouver International Airport on August 15th, which gives me about 2 weeks to settle in before classes start.
+8 | I'll need to stock up on essentials once I arrive
+10 | I'm actually thinking of checking out some of the local farmers markets, especially the one at Granville Island. I've heard great things about it and I'd love to try some fresh produce and artisanal products.
+@@ sharegpt_SZtdiEn_0
+@@ sharegpt_Fi5UpOu_38
+@@ ultrachat_425141
+@@ ultrachat_340330
+@@ c0c929d0
+0 | a minimalist design like mine
+4 | I'm interested in adding a sculpture to my coffee table, but I'm not sure about the size.
+6 | I'm interested in adding a woven basket to my coffee table as well.
+8 | I'm considering adding some plants to my living room, maybe that fiddle leaf fig tree I've been eyeing.
+10 | I'm thinking of rearranging my bookshelf to make it look more visually appealing.

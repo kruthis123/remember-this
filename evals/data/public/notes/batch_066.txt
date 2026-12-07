@@ -1,0 +1,309 @@
+@@ e9e19917_2
+0 | I've been doing a 30-minute walk with my best friend, Emily, every Monday, Wednesday, and Friday
+2 | I usually wake up at 7 am and go to bed around 10:30 pm. I have work from 9 am to 5 pm, Monday to Friday, and I'd like to prioritize some family time in the evenings. I'd like to get at least 7 hours of sleep each night. I'm most productive in the morning, so I'd like to fit in some personal development activities then.
+4 | my Thursday brunch with friends and Friday family game night
+10 | I think I'll try to prioritize my tasks and leave some whitespace in my schedule to accommodate unexpected events. I also want to make sure I have enough time for my daily walks with Emily.
+@@ answer_0d4d0347_1
+0 | I want to make sure I'm consistently posting engaging content that will attract potential clients.
+0 | I just launched my website and created a business plan outline, so I want to make sure my social media aligns with my overall business strategy.
+2 | I want to establish myself as an expert in my field.
+6 | I think I'll start by turning one of my blog posts into a Facebook post and an Instagram post. I'll choose a blog post that's related to design principles and fundamentals, since that's what I want to focus on for my educational content theme.
+8 | I think I'll go with sharing a key takeaway with a visual on Facebook, and creating a visual summary on Instagram.
+10 | I think I'll add a few more hashtags to the Facebook post to reach a wider audience. And for Instagram, I'll consider adding a few more visuals to make the series more comprehensive.
+@@ 490bb46d_3
+0 | I'm thinking of attending another concert soon
+0 | I've been to a few concerts recently, like the Arctic Monkeys one, which was awesome by the way - I got the ticket for free from a friend who couldn't make it, so that was a bonus!
+4 | I actually just saw The 1975 in concert recently, they were amazing! It was a music festival and I got to see some other great bands like The Neighbourhood and Billie Eilish too.
+4 | I think I'll check out The Black Keys, I've heard great things about them.
+6 | I'm thinking of checking out their older albums
+8 | I'll start with "Brothers" then
+10 | I'm thinking of making a playlist with some of my favorite concert memories
+@@ 9ee69ca6_1
+0 | I think it was about three weeks ago when I first tried making a Negroni at home, and it turned out pretty well, but a bit too bitter.
+2 | I used Bombay Sapphire gin and sweet vermouth. I also garnished it with an orange twist.
+4 | I've been meaning to try a Daiquiri, but I'm not sure about the simple syrup.
+6 | I learned how to make a classic Daiquiri at a cocktail-making class recently. The recipe was really simple - just rum, lime juice, and simple syrup. I was surprised at how easy it was to make.
+8 | I've also been experimenting with different types of bitters at home.
+10 | I've been experimenting with smoked orange bitters and chocolate mole bitters. I've been adding them to my Old Fashioneds and Manhattans, and it's amazing how much depth they add to the flavor.
+@@ 21f8f481_1
+0 | I just got back from a beach trip with my friends Rachel and Mike, and I have a ton of photos to sort through and share on social media.
+2 | I think I'll try out VSCO and Lightroom Mobile. I've heard great things about them.
+2 | I want to make sure I capture the fun and relaxed vibe of the weekend.
+6 | I think I'll try the hybrid approach and post a few photos at once, then space out the rest.
+8 | I think I'll try to stick to a beachy theme and use a consistent filter to tie everything together. I'll also make sure to balance my feed with different types of photos and leave some whitespace to create a clean layout.
+10 | planning a movie night with my friends Alex and Sarah. We've been meaning to do it for a while, but we keep pushing it back due to conflicting schedules.
+@@ 80a6c3b7
+0 | I'm struggling to wake up early in the mornings due to the darkness.
+2 | I've tried some of these tips before, but I think I need to get more serious about establishing a bedtime routine.
+4 | I'm actually a big fan of hot chocolate.
+4 | I've been looking to try something new.
+6 | I've never used it before, but I'm interested in trying something new.
+8 | I'm excited to try the Spiced Hot Chocolate recipe with cardamom. I'll make sure to start with a small amount and adjust to taste.
+8 | I've been thinking of decorating my apartment for Halloween.
+10 | I'm excited to start decorating my apartment for Halloween! I think I'll try creating a pumpkin pyramid as the centerpiece and then arrange some gourds and fall foliage around it. I'll also add some candles and string lights to create a cozy ambiance.
+10 | I've been wanting to get back into knitting and make a scarf for my sister for Christmas.
+@@ ultrachat_387180
+@@ answer_0d4d0347_2
+0 | I just signed a contract with my first client today, and I want to make sure I'm covering all my bases for future projects.
+2 | I've been using QuickBooks for my accounting
+4 | For now, I'll use the estimates feature as a contract.
+4 | I attended a marketing workshop recently and I'm eager to implement some strategies.
+6 | I think I'm going to create a lead magnet that provides a checklist for businesses to prepare for a successful branding project.
+8 | I think I'll go with Mailchimp, I've used it before and it's easy to use. I'll create a dedicated landing page for my lead magnet and set up an automation to deliver it instantly.
+10 | I think I'll start with social media and email signature promotions. I've already got a decent following on Facebook, Twitter, and LinkedIn, so I'll create some eye-catching graphics and share them on those platforms. I'll also add a link to my lead magnet in my email signature, so it's easily accessible to anyone I communicate with.
+10 | For social media, I'll create a series of posts that provide value and then mention my lead magnet as a bonus resource. I'll also use relevant hashtags to increase visibility and reach a wider audience. On LinkedIn, I'll share a more professional, in-depth post that highlights the benefits of my lead magnet.
+@@ 4f2c8fc5_3
+0 | I recently finished "The Nightingale" and loved it.
+0 | I'm still getting the weekend edition of The Wall Street Journal, which I find really helpful for staying current on business and finance news.
+2 | I'm particularly interested in "The Alice Network" and "The Women in the Castle".
+4 | I've been meaning to explore more historical fiction novels set in different time periods, like ancient civilizations or the medieval era.
+6 | I'm particularly interested in the medieval era, so I'll definitely check out "The Name of the Rose" and "The Pillars of the Earth".
+8 | I've been meaning to explore more historical fiction novels that are a bit more recent, maybe from the early 20th century.
+@@ c81897cd_7
+0 | I'm considering selling some of my vintage items
+0 | I've got a few items, including a vintage watch, a rare comic book, and a 1920s flapper dress that could be valuable to a collector or a costume designer.
+2 | My vintage watch is a 1960s Omega Seamaster, which I got appraised for around $5,000 last month. I'm considering getting it serviced and authenticated by Omega themselves, but I haven't had the time to do so.
+4 | I also have a limited edition Tag Heuer Carrera that I'm considering selling, which I purchased at a charity auction for $2,500. I don't wear it often, so I think it's time to let it go.
+6 | I also have a 1980s-era Sony Walkman Professional that I've had since college. It still works perfectly, but I've converted all my cassette tapes to digital files, so I don't need it anymore. I've been doing some research and found out that similar models are selling for upwards of $1,000.
+8 | I also have a 1920s flapper dress that my grandmother used to wear, which I think could be valuable to a collector or a costume designer.
+10 | I think I'll explore selling options for my flapper dress.
+@@ b40f0a7a
+0 | I'm trying to plan a family gathering soon and I was thinking of having it at my childhood church.
+0 | the church where I had my baptism and first communion
+2 | I think the church is in the same city where I grew up, in a quiet neighborhood. It's a Catholic church, and I had my baptism and first communion there around 25-30 years ago. I remember my great aunt attended my baptism and was very proud of me, which is a fond memory I'll always cherish.
+4 | I'll try asking my parents if they remember the church's name or location. They might have some old photos or documents that can help.
+4 | my great aunt's funeral, it was held at the same church
+6 | I'll ask my parents about my great aunt's funeral and see what they remember.
+8 | I'm thinking of having it on a Saturday afternoon in a few weeks.
+10 | I was thinking of having a potluck, where everyone brings a dish to share.
+@@ sharegpt_hia9GYq_0
+@@ 9282ea7c_2
+0 | I'm trying to plan out my meals for the week
+0 | I started meal prepping on Sundays to prep lunches for the week today and it's been a huge time-saver.
+4 | I'm thinking of making a big batch of lentil soup this weekend.
+6 | I was thinking of making a big batch of chicken parmesan this weekend too, and freezing some of it for future meals.
+8 | I'm thinking of making a big batch of chicken parmesan this weekend too, and freezing some of it for future meals. Since I started meal prepping on Sundays to prep lunches for the week today, I'm excited to add this to my meal prep routine.
+@@ a1166ecc_3
+0 | I've been really into antiques lately
+0 | I've got an old Remington Noiseless Portable from the 1930s that I inherited from my grandmother around late February, and I'm curious to know more about its history and value.
+4 | I've been using mine to write letters to my friends and family, and it's been a great conversation starter.
+6 | I've actually been thinking of visiting an antique shop in my neighborhood that I've been meaning to check out. The owner, Henry, seems really knowledgeable about antiques, and I've heard he's particularly fond of vintage furniture. Maybe he'll be able to give me some tips on how to care for my Remington Noiseless Portable or even help me find some other vintage typewriters to add to my collection.
+8 | I'll definitely keep those tips and questions in mind when I visit Henry's antique shop. I'm excited to learn more about my Remington Noiseless Portable and see what other treasures he might have in store.
+10 | Since I'll be visiting Henry's antique shop, I might also ask him about the oak dresser I recently bought from him. I've been using it to store my clothes, and I'm curious to know more about its history and provenance.
+@@ answer_0d4d0348_1
+0 | I want to make sure I'm consistently posting engaging content that will attract potential clients.
+0 | I just launched my website and created a business plan outline, so I want to make sure my social media aligns with my overall business strategy.
+2 | I want to establish myself as an expert in my field.
+6 | I think I'll start by turning one of my blog posts into a Facebook post and an Instagram post. I'll choose a blog post that's related to design principles and fundamentals, since that's what I want to focus on for my educational content theme.
+8 | I think I'll go with sharing a key takeaway with a visual on Facebook, and creating a visual summary on Instagram.
+10 | I think I'll add a few more hashtags to the Facebook post to reach a wider audience. And for Instagram, I'll consider adding a few more visuals to make the series more comprehensive.
+@@ ultrachat_385768
+4 | I'm definitely planning on checking out Carnival, but I'm also really interested in the Feira de São Cristóvão.
+8 | I'm definitely going to try some of the local cuisine and watch the live performances while I'm at Feira de São Cristóvão.
+10 | I think I'll have to try the acarajé and the baião de dois.
+@@ sharegpt_9gFLIXl_0
+@@ 17cb8d2f_4
+0 | I'm planning a bird watching trip to the coastal area on April 1st
+0 | I just got back from a trip to the local park with my friend Sarah on March 10th, and we saw a flock of about 20 Canada Geese and a few Killdeer, which was really cool!
+2 | I've been having trouble telling them apart
+4 | I've been trying to improve my bird identification skills, and I think it's time for me to start carrying a field guide with me on my bird watching trips.
+4 | I've been seeing a lot of birds in my backyard lately, especially since I installed a bird feeder and birdbath. I've seen House Sparrows, Mourning Doves, and Downy Woodpeckers visiting the feeder, and a Blue Jay even stopped by the birdbath for the first time on March 5th.
+6 | I'm thinking of planning a bird watching trip to the nearby nature reserve again, maybe next weekend.
+6 | I've been mostly birding in open areas like parks and beaches, but I want to challenge myself to spot birds in a denser environment.
+8 | I'm planning to go to the nature reserve next weekend, and I'm hoping to spot some birds that I haven't seen before.
+8 | I recently went to the local park with my friend Sarah on March 10th, and we saw a flock of about 20 Canada Geese and a few Killdeer, which was really cool!
+10 | I'm thinking of bringing a journal to record my observations and notes during my birding trip.
+@@ ultrachat_75926
+2 | it's frustrating when businesses don't take my feedback into consideration. I feel like my opinions don't matter to them.
+4 | I think I'll try reaching out to them directly.
+6 | I've actually had this problem with a few different businesses.
+@@ answer_0d4d0348_2
+0 | I just signed a contract with my first client today, and I want to make sure I'm covering all my bases for future projects.
+2 | I've been using QuickBooks for my accounting
+4 | For now, I'll use the estimates feature as a contract.
+4 | I attended a marketing workshop recently and I'm eager to implement some strategies.
+6 | I think I'm going to create a lead magnet that provides a checklist for businesses to prepare for a successful branding project.
+8 | I think I'll go with Mailchimp, I've used it before and it's easy to use. I'll create a dedicated landing page for my lead magnet and set up an automation to deliver it instantly.
+10 | I think I'll start with social media and email signature promotions. I've already got a decent following on Facebook, Twitter, and LinkedIn, so I'll create some eye-catching graphics and share them on those platforms. I'll also add a link to my lead magnet in my email signature, so it's easily accessible to anyone I communicate with.
+10 | For social media, I'll create a series of posts that provide value and then mention my lead magnet as a bonus resource. I'll also use relevant hashtags to increase visibility and reach a wider audience. On LinkedIn, I'll share a more professional, in-depth post that highlights the benefits of my lead magnet.
+@@ sharegpt_uc7artm_7
+@@ 577da76d_2
+0 | I spent an hour reading articles about it in The New York Times yesterday
+2 | I'm particularly interested in the European Union's response to the COVID-19 pandemic, especially the vaccination rollout and travel restrictions. I remember reading in The New York Times that some countries are having issues with vaccine supply
+@@ sharegpt_ST22P5t_0
+0 | my health coach social media posts
+@@ sharegpt_nh3eDLi_5
+@@ 4ed321f9
+0 | I'm thinking of writing a play and I'm stuck on the structure.
+0 | I've been listening to a lot of musical soundtracks lately, still can't get enough of Hamilton.
+2 | I'm still listening to the Hamilton soundtrack nonstop, it's amazing how Lin-Manuel Miranda was able to blend hip-hop and traditional show tunes. I watched the recorded version on Disney+ a few weeks back, and it really made me appreciate the music even more.
+4 | I'm still in the idea generation phase, but I'm thinking of writing a play that explores the complexities of family dynamics and relationships. I'm really interested in the way Arthur Miller's plays often focus on the American Dream and the flaws in the idea of perfection.
+6 | I've been thinking a lot about the themes of family dynamics and relationships, and I think I want to explore the idea of how our past experiences shape us and affect our current relationships. I've been inspired by the way the play "The Glass Menagerie" by Tennessee Williams uses memory and nostalgia to explore the complexities of family relationships.
+8 | I'm thinking of using a non-linear structure to explore the complexities of my characters' relationships. I want to jump back and forth between different moments in their past, showing how their experiences have shaped them and influenced their current relationships. I'm also considering using memory as a way to reveal character backstory and motivations, similar to how Tennessee Williams did in "The Glass Menagerie". I'm still figuring out the specifics, but I think this approach will help me create a more nuanced and emotionally resonant play.
+10 | I'm thinking of using a combination of scene headings, lighting, and sound cues to guide the audience through the non-linear narrative. I want to create a sense of fluidity between the past and present, so I'll use transitions that blur the lines between the different time periods.
+@@ ultrachat_76546
+@@ ultrachat_248709
+2 | the Texans have definitely been struggling in recent years. I hope the new coaching staff can turn things around.
+4 | I'm really excited to see how the team performs under the new coaching staff.
+@@ ultrachat_416901
+4 | I feel like there's less effort and creativity required with all the digital tools available.
+6 | I feel like all these digital tools make writing too easy and take away from the traditional process. Writing should be a craft, not just a matter of convenience.
+@@ answer_ed1982fc
+0 | I've been meaning to organize my vinyl collection
+2 | I've been thinking about displaying some of my rare items, like the signed poster that came with my favorite artist's debut album - it's such a unique piece.
+4 | I'm also thinking of displaying my antique clock on a shelf with some decorative items.
+6 | I was thinking of displaying my signed poster from my favorite artist's debut album, which is a limited edition of only 500 copies worldwide, alongside the clock.
+8 | I was also thinking of displaying my vintage camera next to the clock and poster. It's a rare model from the 1950s, and I think it would add a nice touch of nostalgia to the shelf.
+@@ sharegpt_E5eryzD_5
+@@ sharegpt_f18bljY_0
+@@ 9e956e2c
+0 | I'm looking for some new recipe ideas for healthy salads and bowls.
+2 | I'm especially interested in the Southwestern Black Bean Bowl recipe.
+2 | I've been overcooking them lately.
+4 | I've been relying too much on food delivery and want to cook at home more often.
+6 | I've been thinking of meal prepping on Sundays to make my weekdays easier.
+8 | I've been thinking about my food expenses lately, and I realized I've been spending way too much on food delivery.
+8 | I ordered from Pizza Hut three times last week, and I'm trying to cut down on that.
+10 | I've been doing pretty well with meal planning and grocery shopping. I've been trying to stick to my list and avoid impulse buys. I've also been experimenting with new recipes and cooking techniques, which has been really fun. I recently made a delicious chicken fajita recipe with sautéed onions and bell peppers, and it turned out great!
+@@ 4253b18c_1
+0 | I'm planning a trip to NYC
+0 | I've stayed in the city before, actually, I stayed at the Marriott Marquis in Times Square just recently, and it was a great experience.
+2 | I'm actually looking for hotels that are a bit more budget-friendly, around $150-200 per night.
+4 | I've been using travel websites like Expedia and Kayak to compare prices and find deals.
+6 | I've been using travel rewards credit cards for a while now, and I've accumulated over 10,000 points so far. I'm planning to redeem them for a free night at a hotel in the future.
+8 | I've been thinking about my travel plans, and I'm considering a trip to Nashville or Austin to take advantage of a free night's stay offer from Hilton Hotels.
+10 | I'm thinking of visiting Nashville, and I've heard great things about the Hilton Nashville Downtown.
+@@ answer_babbaccb_1
+0 | I'm thinking of trying out some new recipes with our fresh eggs and goat milk.
+2 | I was thinking of making some egg salad for a quick lunch.
+2 | I need to start using up some of our eggs, we have a lot stocked up in the fridge - 30 dozen at the moment!
+4 | I'm also thinking of making some cheese with our goat milk.
+6 | I think I'll start with the fresh chevre recipe, it sounds like a good beginner project.
+8 | I'm also thinking of making some cheese with our goat milk.
+8 | I need to start using up some of our milk, we have a lot stocked up in the fridge
+10 | I'm excited to start making some cheese with our goat milk. I think I'll start with the ricotta recipe, it seems like a great beginner project.
+@@ c7a5667a_3
+0 | I'm trying to figure out some ways to keep my cat, Luna, more active and engaged. She loves to play with her laser pointer toy, but I want to mix things up a bit.
+0 | I've been noticing that one of her favorite scratching posts, the tall sisal rope one, was getting a bit worn out a few days ago.
+2 | I like the idea of getting her some more scratching posts and pads, and maybe even a cat tree.
+4 | I'm thinking of setting up a little photo studio in my living room to take more pictures of Luna.
+4 | I've got some fun props and a nice background, but I'm not sure how to get her to stay still long enough for a good shot.
+6 | I think I'll start by setting up a simple background and using some of her favorite toys as props. I've noticed she loves to pose on her tall sisal rope scratching post, so maybe I can incorporate that into the photo shoot as well.
+8 | I think I'll try setting up a simple background and using her favorite toys as props, like the laser pointer toy and maybe even the tall sisal rope scratching post.
+8 | Sometimes I feel like she's looking right past me!
+10 | I think I'll try using some of those tips to get Luna to look directly at the camera. I've also been thinking about switching her food to a new brand that's supposed to be better for her digestive health.
+@@ 499652a0_3
+0 | the Garlic Butter Shrimp recipe I've been making nonstop - I've made it at least four times in the past month.
+2 | I'm intrigued by the Crab Cakes with Remoulade Sauce idea.
+4 | I've had issues with them breaking apart in the past.
+8 | I'm planning to serve the crab cakes with a side of Garlic Butter Shrimp, which I've made several times in the past month. I've found that the combination of the rich, buttery flavors with the bright, citrusy notes really complements the crab cakes nicely.
+10 | Since I've been making a lot of shrimp dishes lately, including the Garlic Butter Shrimp, I was thinking of trying out a new shrimp recipe to serve alongside the crab cakes.
+@@ ultrachat_389067
+@@ sharegpt_exVlyoF_59
+@@ 5d2dc022_1
+0 | I'm planning a trip to Japan
+0 | I've already booked a hotel in Kyoto through Booking.com, which cost $800 for 7 nights, so I'll be staying in the city for a while.
+2 | I'm particularly interested in trying the traditional Kyoto-style cuisine, especially kaiseki.
+4 | I'm interested in trying it during my stay.
+8 | I'm staying at a hotel in Kyoto that I booked through Booking.com, which cost $800 for 7 nights.
+@@ 4ffa04a2_4
+0 | I attended a charity golf tournament on July 17th, and while I had a blast playing with colleagues, I realized I need to work on my swing.
+2 | I'll definitely work on my stance and grip. I've also been thinking about getting some golf lessons.
+4 | I'm also thinking of organizing a charity golf tournament similar to the one I attended on July 17th.
+6 | I'm still thinking about the logistics of the tournament.
+@@ 2490f2af_3
+0 | I'm trying to create a budget for my monthly expenses.
+0 | I've been having trouble with impulse buys lately, and I want to make sure I'm not overspending on non-essential items.
+0 | I learned the hard way that it's important to prioritize my spending - I realized I didn't have enough money left for other essentials a week later after making a big purchase last month.
+2 | I'm having trouble tracking my expenses, especially when it comes to small purchases.
+4 | I think I'll try Mint. I've heard good things about it. But I'm still worried about overspending on non-essential items.
+6 | I think the 30-day waiting period and asking myself questions before making a purchase will be especially useful. I also want to try using cash for discretionary spending to make me more mindful of my purchases.
+8 | I think I'll set reminders on my phone to wait 30 days before making a non-essential purchase, and I'll also create a note on my phone with the questions to ask myself before buying something. That way, I can easily refer to it when I'm tempted to make an impulse purchase. I'll also try to be more mindful of my spending by asking myself if the item aligns with my financial goals and values.
+10 | I'd like to add a habit of reviewing my budget and expenses regularly, maybe weekly or bi-weekly, to make sure I'm staying on track.
+10 | I'd like to start a "want" list, where I write down things I want to buy but don't necessarily need.
+@@ ultrachat_76206
+4 | I will definitely try using these specific phrases when I am dealing with power imbalances in the future.
+@@ sharegpt_8hPKHyo_0
+@@ 0138fdec
+0 | I'm trying to get more organized
+2 | I'm actually using a planner right now, but I'm thinking of trying out a digital tool to help me stay organized.
+4 | I actually wind down by watching an episode of my favorite TV show before bed, but reading is a close second.
+8 | I think I'll try integrating my task management apps with my calendar. I've been using Google Calendar for a while now, so I'll start by integrating it with Todoist and Trello.
+8 | my regular activities, like my yoga sessions and reading time
+@@ answer_babbaccb_2
+0 | I'm thinking of making some quiche for dinner
+2 | I think I'll try the spinach and feta variation, sounds delicious.
+2 | I was thinking of using some of our fresh eggs from the coop - we've got 20 dozen stocked up in the fridge right now.
+4 | I was also thinking of making some cheese using the milk from our goats, Billy and Nibbles.
+6 | We've had some issues with them lately.
+6 | pests like mites and flies in the chicken coop
+8 | I was thinking of building a fence around the chicken coop to protect them from predators like raccoons and foxes.
+10 | I think I'll get started on building that fence this weekend.
+10 | I was thinking of getting some bees to help with pollination on our farm.
+@@ answer_60e8941a_2
+0 | I'm thinking of planning another trip soon
+0 | I recently got back from a solo trip to New York City for five days and I was able to save a lot by staying at a hostel and eating at local cafes.
+2 | I'm thinking of going to Europe, probably Paris or Rome, but I'm not sure yet. I've always wanted to visit the Louvre and try some authentic Italian food.
+4 | I'm thinking of staying in Europe for around 7-10 days. I've also considered visiting Barcelona or Amsterdam, but I'm not sure yet. I'll have to do some more research and see what each city has to offer. But I definitely want to spend a few days in Paris and try to see the Eiffel Tower and the Louvre. And in Rome, I want to visit the Colosseum and try some authentic Italian food.
+6 | I think I'll focus on Paris and Rome for now, and maybe consider adding a third destination later.
+8 | I'm thinking of spending 4 days in Paris and 3 days in Rome. In Paris, I want to visit the Eiffel Tower, the Louvre, and Montmartre. In Rome, I want to visit the Colosseum, the Vatican City, and explore the Pantheon and Trevi Fountain areas.
+@@ sharegpt_8YdHgXq_0
+@@ sharegpt_IFLajLc_0
+@@ 726fa34a_1
+0 | I just finished "The Seven Husbands of Evelyn Hugo" by Taylor Jenkins Reid last weekend, which I had been putting off for weeks. I loved it, and I'm looking for something similar.
+2 | I like the sound of "The Royal We".
+2 | I just got back from a road trip to my cousin's wedding three weeks ago, and I started "The Seven Husbands of Evelyn Hugo" on that trip, but didn't get to finish it until last Sunday.
+4 | I'm in the mood for a light read after "Evelyn Hugo" which was quite an emotional rollercoaster. I'm still thinking about the characters. I've been doing a lot of reading lately, and I'm really happy about it.
+4 | I just finished listening to "The Hating Game" by Sally Thorne, and I loved it.
+6 | I've been listening to audiobooks during my morning jogs and while doing chores around the house, and I loved "The Hating Game".
+8 | I've been doing a lot of reading lately, and I'm really happy about it. I just got "The Song of Achilles" by Madeline Miller from the library, and I'm really excited to dive into it. I've heard great things about it, and I love reading about Greek mythology.
+10 | I'm really excited to dive into "The Song of Achilles". I've heard great things about it, and I love reading about Greek mythology. I've been doing a lot of reading lately, and I'm really happy about it.
+@@ ultrachat_421943
+4 | I find water to be boring and tasteless.
+8 | I don't like the taste of plain water, but I'm also trying to reduce my sugar intake.
+10 | I still find it difficult to drink plain water.
+12 | I hear a lot about coconut water being a good hydrating drink, but I've never tried it before.
+@@ ultrachat_468612
+@@ 28ad789a_2
+0 | I'm looking for some advice on choosing a new desk for my home office. I've been using a temporary one that's too small, and it's affecting my productivity. I've found a few options online, but I want to check them out in person this weekend.
+0 | I just rearranged my living room furniture to make the room feel more spacious, and it's made a big difference - I swapped the positions of my couch and TV stand, and got rid of an old coffee table that was taking up too much space.
+2 | I'll definitely take those tips into consideration when I go desk shopping this weekend. I'm thinking of getting a wooden desk, maybe one with a reclaimed wood top.
+4 | I'm planning to get a wooden desk, maybe one with a reclaimed wood top.
+4 | I recently replaced the light bulbs in my floor lamps with new ones that have a warmer color temperature, and it's made a big difference in the ambiance of my living room, it feels cozier now.
+6 | I'm thinking of getting one with a reclaimed wood top, so it's good to know that oak and maple are durable options.
+8 | I'm thinking of getting a desk with a reclaimed wood top, so a matte finish might be a good choice. I've been doing a lot of work from home lately, and I've realized that my current desk is just too small. I've been feeling a bit cramped and uncomfortable, which is affecting my productivity. That's why I'm excited to find a new desk that will give me more space and comfort.
+8 | I recently rearranged my living room furniture to make the room feel more spacious, and it's made a big difference. I swapped the positions of my couch and TV stand, and got rid of an old coffee table that was taking up too much space.
+@@ answer_60e8941a_1
+0 | I'm trying to plan my next trip and I'm having a hard time deciding whether to go solo or with family.
+0 | I just got back from an amazing island-hopping trip to Hawaii with my family and it got me thinking about this.
+2 | I think flexibility is a big one for me. With my family, we had to plan everything out for the 10-day so far in advance, and it was hard to make changes on the fly.
+4 | I've always been fascinated by Japan.
+6 | I'm really interested in the food.
+6 | I'd love to try all the different types of food.
+@@ sharegpt_AhS7uI8_351
+@@ 59a6150d_3
+0 | I'm planning a birding trip to Costa Rica
+0 | I recently attended a workshop at the local Audubon Society, and one of the activities was a guided walk, but I don't recall how long it lasted - no specific duration was mentioned, but it was a great way to learn about the local bird species.
+2 | I'm interested in the Tropical Birding tour.
+2 | I have a new Nikon camera and lenses specifically for bird watching
+8 | I'm particularly interested in the Ornate Hawk-Eagle and the Crested Eagle, as I've never seen them before.
+@@ c08dc62c_1
+0 | I recently purchased a dress from a fast-fashion retailer for $40, which was a great deal, and I'm interested in exploring more affordable and eco-friendly options.
+2 | I'm interested in exploring the idea of buying second-hand first.
+2 | my usual high-end boutique
+4 | I've had trouble finding dresses that fit well in the past, so I want to make sure they have options for different body types.
+6 | I'm definitely interested in exploring ThredUp's plus size and petite size options. I've had trouble finding dresses that fit well in the past
+6 | Since I recently bought a dress from a fast-fashion retailer for $40, I'm hoping to find something similar in quality and style on ThredUp, but at a lower price point.
+8 | I'm excited to start browsing ThredUp's selection of high-end boutique dresses. I've had a good experience with a fast-fashion retailer recently, and I'm hoping to find something similar in quality and style on ThredUp, but at a lower price point. The dress I bought from the fast-fashion retailer cost $40, so I'm hoping to find something comparable on ThredUp.
+10 | I think I've found a great option on ThredUp. There's a beautiful dress from Anthropologie that was originally $200, but it's now $40 on ThredUp. The dress is in excellent condition, and the measurements seem to fit me well. I'm thinking of giving it a try.
+@@ ultrachat_305072
+6 | I love "Mood Indigo"! It has such a dreamy and romantic feel to it.
+8 | I also love how Duke Ellington's music tells a story.
+@@ answer_60e8941a_abs_1
+0 | I'm trying to plan my next trip and I'm having a hard time deciding whether to go solo or with family.
+0 | I just got back from an amazing island-hopping trip to Hawaii with my family and it got me thinking about this.
+2 | I think flexibility is a big one for me. With my family, we had to plan everything out for the 10-day so far in advance, and it was hard to make changes on the fly.
+4 | I've always been fascinated by Japan.
+6 | I'm really interested in the food.
+6 | I'd love to try all the different types of food.
+@@ sharegpt_nuYnG53_0

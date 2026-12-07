@@ -1,0 +1,309 @@
+@@ answer_39900a0a_3
+0 | I've been dealing with this lingering cough for weeks, and I'm getting a bit frustrated.
+0 | I recently had a follow-up appointment with my orthopedic surgeon, Dr. Thompson, on March 20th, and it was a relief to hear that my knee is healing well.
+2 | I've been taking some over-the-counter medications, but they don't seem to be working as well as I'd like.
+4 | I've been taking guaifenesin, but I'm not sure if it's doing much for me.
+4 | I might need to talk to my doctor about other options.
+4 | I'm also experiencing some occasional heartburn and acid reflux symptoms.
+6 | I'm considering scheduling an appointment with my gastroenterologist, Dr. Patel, to discuss further treatment options for my heartburn and acid reflux.
+8 | I'll definitely ask Dr. Patel about trying some natural remedies
+10 | I think I'll ask Dr. Patel about stress management techniques that can help alleviate my heartburn and acid reflux symptoms.
+10 | Maybe I can start with some relaxation exercises and see if that makes a difference.
+@@ ultrachat_145200
+@@ sharegpt_2PapmAb_0
+@@ answer_39900a0a_2
+0 | I've been dealing with a lingering cough for weeks, and I'm still trying to figure out what's going on.
+0 | I had an appointment with my primary care physician, but the antibiotic didn't fully clear it up.
+0 | I'm also dealing with some weird numbness in my left hand, which is why I have an EMG test scheduled with my neurologist, Dr. Johnson, on April 1st.
+2 | I'm also experiencing some heartburn and acid reflux symptoms, which started around late January.
+2 | I've been trying to adjust my diet and taking antacids as needed.
+6 | I'm scheduled to have an EMG test with Dr. Johnson on April 1st to rule out any nerve damage, so I'm a bit anxious about what to expect.
+8 | I'm still a bit worried about my upcoming EMG test
+10 | I'm scheduled to start physical therapy sessions twice a week since March 25th to strengthen my leg muscles after my orthopedic surgeon, Dr. Thompson, cleared me to do so.
+10 | I'm hoping it will help me recover from my torn ACL.
+@@ ultrachat_351540
+2 | I hardly ever buy a physical newspaper anymore. I just check the news on my phone.
+4 | it's just so much more convenient to check the news on my phone.
+4 | I do sometimes miss the feeling of flipping through a physical newspaper.
+6 | I also like that with digital media, I can easily share articles with friends and family without having to physically pass around a newspaper.
+8 | I also appreciate how I can customize my news feeds to show me the topics and sources that interest me the most.
+@@ ultrachat_350801
+@@ ultrachat_113678
+8 | I want to be the best ally I can be for the Gender Non-Conforming community.
+10 | I'll make sure to share them with my friends and family as well.
+@@ ultrachat_330715
+@@ ultrachat_378773
+6 | I'm really grateful for all the scientists and healthcare workers who have been working hard during this pandemic.
+@@ 10857212_2
+0 | I'm planning a 4-day trip to Rome and I want to pack light.
+0 | I've been trying to improve my packing habits, and I realized that on my last 5-day trip to Paris, I only ended up wearing half of the clothes I packed.
+2 | On my last trip to Paris, I packed a lot of clothes, but I only ended up wearing half of them. It was a 5-day trip, and I wore 2 shirts, 2 pairs of pants, and 1 dress the entire trip.
+4 | I tend to pack clothes that I haven't worn in months
+6 | I tend to overpack
+8 | I've heard that packing cubes can be really helpful, and I've actually started using them since my last trip to Paris. They really do make a huge difference in keeping my clothes organized and easy to find.
+@@ answer_39900a0a_1
+0 | I've been dealing with a lingering cough for six weeks now
+0 | I finally went to see my primary care physician, Dr. Smith, on March 3rd, and he diagnosed me with bronchitis.
+2 | I've been doing some of those remedies already, especially the steam inhalation and honey. But I'm still experiencing some discomfort at night
+4 | I've been trying some of those tips, but I still wake up with a pretty bad cough. I've been thinking about getting a chest x-ray to rule out any other issues.
+6 | I'm also concerned about the numbness in my left hand, which I noticed around March 15th.
+8 | I'll schedule an appointment with Dr. Smith and Dr. Johnson to discuss the numbness in my left hand. I'll also make sure to keep a symptom journal to track the numbness and any other symptoms I'm experiencing.
+@@ sharegpt_rKxzzvF_0
+0 | I work in the international exchange department of the university.
+@@ 4bd257c0
+0 | I'm looking for some advice on what to wear for my upcoming 10K run.
+6 | I've been looking for a good fabric refresher for my workout clothes.
+@@ 169cd54f
+0 | I'm planning to attend another industry conference next quarter
+4 | I'm particularly interested in the chatbot and virtual assistant solutions. Since we have a large client base, I'm worried about the complexity of implementation and maintenance.
+8 | As a Senior Business Analyst at XYZ Corporation, I've had experience with implementing and customizing CRM solutions. I'm interested in exploring Conversica's chatbot solution further, especially their Conversica Success Services.
+@@ sharegpt_oeW6OUk_59
+@@ c629cbe4
+2 | I'm in the mood for something action-packed, maybe with a strong multiplayer component. I've been playing a lot of Overwatch and Apex Legends lately, so something similar would be great. PC is my preferred platform.
+4 | I've heard of Rainbow Six Siege, but never really got into it.
+8 | I've been playing Overwatch for a while now, and I've got a good feel for team-based FPS games.
+10 | I've been watching a lot of shroud's streams and I'm really impressed by his gameplay.
+@@ ultrachat_257693
+@@ sharegpt_KwbJJ66_13
+@@ 86935301_1
+0 | I just watched Evita, which I had been meaning to see for years, and I loved it. Now I'm in the mood for more.
+2 | I actually ended up watching Chicago and Moulin Rouge already, and I loved them! Catherine Zeta-Jones' dancing in Chicago was particularly impressive.
+4 | I've been meaning to see the 1996 film adaptation of Evita starring Madonna for years, and I finally got around to watching it a few weeks ago. I'm now hooked on movie musicals.
+8 | I'm glad you mentioned Rocketman! I've been wanting to watch it for a while now.
+10 | I've been meaning to see the 1996 film adaptation of Evita starring Madonna for years, and I finally got around to watching it a few weeks ago. I was particularly moved by the music and performances, and it made me want to explore more movie musicals.
+10 | I finally got around to listening to the Hamilton soundtrack, which a friend had recommended to me months ago. I have to admit, it took me a few listens to get into it, but now I'm hooked - I've been listening to it nonstop on my daily commute for the past two weeks.
+@@ ultrachat_331344
+6 | It's always tough to make ends meet as a student.
+6 | I'm studying in Farnham
+@@ sharegpt_2LrB18X_13
+@@ sharegpt_VXdtXlg_0
+@@ ca8286f2
+0 | I'm thinking of setting up a music room in my garage
+2 | I'm planning to sell my old Fender Deluxe 90 guitar amp, but I'm not sure how much I should ask for it.
+4 | I'm thinking of selling my old keyboard, a Yamaha PSR-E263, too.
+6 | I've been playing my ukulele a lot lately, and I'm thinking of recording some videos to share online.
+8 | I think I'll start by recording a video of me playing my ukulele in my new music room. I'll make sure to use my new Kala KA-CE15S ukulele and record it with my phone's camera.
+@@ answer_8748f791_abs_1
+0 | I'm planning a team outing for my engineers
+4 | I'm planning to invite my manager Rachel to join us, so we'll be a group of 5 engineers and a manager.
+6 | I'll reach out to Samantha and ask about the Corporate Team Building Package for 6 people.
+10 | I lead a team of 4 engineers in my new role as Senior Software Engineer. So, we'll have 4 engineers, plus my manager Rachel, making it a total of 5 people from our team attending the outing.
+@@ answer_8748f791_abs_2
+0 | I'm planning a team outing
+2 | I think I'll go with the group hike option.
+2 | I've been enjoying my role as Senior Software Engineer for a while, especially the part where I now lead a team of five engineers - it's been a great experience so far, and I'm excited to see how they'll grow under my guidance.
+4 | I'm based in the San Francisco Bay Area. I'd prefer a park or nature reserve within a 30-45 minute drive from the city center. We're a relatively active group, so a moderate trail with some scenic views would be perfect.
+6 | Mount Tamalpais State Park sounds great. I'll check the trail conditions and plan the hike accordingly.
+6 | I've been thinking about our team's workload and I think I need to delegate some tasks more effectively to ensure we're meeting our project deadlines.
+8 | I think I need to work on setting realistic deadlines and expectations, as well as providing necessary resources and support to my team members.
+8 | I'm looking forward to our team hike at Mount Tamalpais State Park, it'll be a great opportunity to bond with my team and get some exercise. I'm really proud of the progress we've made so far and we're all working well together.
+10 | I think I'll plan a scavenger hunt to keep things engaging and fun for the team.
+@@ sharegpt_nh3eDLi_9
+@@ ultrachat_247189
+@@ 932c7d0d_2
+0 | I just finished reading "Sapiens: A Brief History of Humankind" by Yuval Noah Harari today
+2 | I'm particularly interested in the history of language, so I'll definitely check out "The Story of Human Language" by John McWhorter.
+4 | I've been really interested in entrepreneurship lately, and I recently listened to an episode of "How I Built This" about the founder of Airbnb.
+6 | I'm actually reading "The 4-Hour Work Week" right now, and it's been really helpful in terms of thinking about productivity and time management.
+8 | I'm currently interested in exploring online business opportunities that align with my skills and interests. I've been learning a lot about marketing and entrepreneurship through podcasts like "How I Built This" and online courses on Coursera and edX.
+10 | I've been enjoying the process of learning and self-improvement, and I'm looking forward to applying my knowledge to a business venture.
+@@ a8179676
+2 | I've been taking online courses in data science and machine learning to upskill and reskill, which I think is essential in today's fast-paced business environment.
+4 | I'm particularly interested in the Certified Data Analyst (CDA) program from DASCA.
+4 | I recently updated my LinkedIn profile and realized it's been two years since I completed my Master's degree in Business Administration from the University of Michigan.
+8 | My professor mentioned a research project about the impact of AI on the job market, which sparked an interesting conversation about the role of education.
+10 | My professor mentioned a research project about the impact of AI on the job market, which sparked an interesting conversation about the role of education.
+@@ ultrachat_357044
+@@ sharegpt_2I1TxKW_0
+0 | I'm meeting with the head of a local bank tomorrow to discuss a partnership. We would like the bank to help our resellers by providing financing options for customers.
+2 | This bank is in a French speaking country in Africa
+@@ b209867b
+0 | I'm looking for some recommendations on jazz and blues musicians to listen to. I've been really into it lately and want to explore more artists.
+2 | I've been playing guitar for three weeks now and I'm really enjoying it.
+4 | One thing I've been struggling with is switching between chords smoothly, especially when I'm trying to play faster.
+6 | I've been thinking of investing in a new guitar
+8 | I think I'll focus on practicing my chord transitions and technique for now. I've been trying to practice for at least 20 minutes every day
+10 | I've been thinking about joining a local music group or band to meet other musicians and gain more experience playing with others.
+@@ answer_c6fd8ebd
+0 | I'm having some issues with my cat's digestive health
+2 | I've actually already started giving my cat a probiotic supplement, and it seems to be helping. The vet recommended it to me during a follow-up appointment we had on January 15th.
+2 | I just got a new litter box with low sides for my cat, and I'm looking to switch to a better litter.
+4 | I've been having some issues with my cat's litter box lately, it's been getting really stinky. I actually just washed all of her blankets and beds on January 25th because they were getting stinky too.
+6 | I'm thinking of getting my cat microchipped
+8 | I've been meaning to get my cat microchipped for a while now, especially since we've been having some issues with our front door not closing properly and I've been worried about her getting out.
+10 | my cat's name is Luna, and she's been such a sweetie throughout all the changes we've been making to her environment. I'm just glad I can provide her with a happy and healthy home.
+@@ ultrachat_382510
+@@ sharegpt_NCfYoAJ_0
+@@ sharegpt_WhKs0Le_0
+@@ 6a8f8453_2
+0 | I'm planning to visit the Brooklyn Museum soon
+0 | I just signed up for a museum membership there today, so I'm excited to explore more of their permanent collection.
+2 | I'm actually interested in the permanent collection, specifically the feminist art section.
+4 | I'm particularly interested in seeing more works by Frida Kahlo, I just saw a retrospective of her work at the MoMA last month.
+6 | I was also thinking of visiting the Impressionist exhibit at the Metropolitan Museum of Art
+8 | I actually attended the Impressionist exhibit at the Metropolitan Museum of Art on Saturday, March 12th, with my friend Sarah. We spent about three hours there, and I was particularly impressed by the Claude Monet collection.
+10 | I was thinking of visiting the American Museum of Natural History soon.
+@@ sharegpt_xLtmCeT_0
+2 | i'm just now starting to learn how to use all the tools, im at the very beginning.
+4 | i've really wanted to start creating children journals but i dont have any ideas.
+@@ ultrachat_210818
+@@ f238edb0_1
+0 | I'm still on cloud nine about it, especially since I made a $20 bet with a friend that they'd take the championship, and it paid off!
+2 | I'm still thrilled about that win, and I'm glad I made that $20 bet with my friend that the Kansas City Chiefs would win the Super Bowl.
+6 | I've been watching the Celtics games with my roommate, and we're both excited to see how far they can go.
+8 | I'm thinking of going to a minor league baseball game with my coworkers soon.
+10 | I'm thinking of inviting my dad to the game as well, since we both love baseball and had a great time watching the Masters together last month.
+@@ answer_c6fd8ebd_abs
+0 | I'm having some issues with my cat's digestive health
+2 | I've actually already started giving my cat a probiotic supplement, and it seems to be helping. The vet recommended it to me during a follow-up appointment we had on January 15th.
+2 | I just got a new litter box with low sides for my cat, and I'm looking to switch to a better litter.
+4 | I've been having some issues with my cat's litter box lately, it's been getting really stinky. I actually just washed all of her blankets and beds on January 25th because they were getting stinky too.
+6 | I'm thinking of getting my cat microchipped
+8 | I've been meaning to get my cat microchipped for a while now, especially since we've been having some issues with our front door not closing properly and I've been worried about her getting out.
+10 | my cat's name is Luna, and she's been such a sweetie throughout all the changes we've been making to her environment. I'm just glad I can provide her with a happy and healthy home.
+@@ ultrachat_438164
+8 | I'm always a bit hesitant to try new cuisines
+10 | I've actually never tried green curry before
+@@ ultrachat_556023
+@@ 539778d4_2
+0 | I'm planning to publish a blog post about my favorite skincare and makeup products next week, and I want to promote it on my social media channels.
+0 | I've been doing live streams on YouTube consistently three times a week, every Monday, Wednesday, and Friday, at 8 pm EST
+4 | I've been doing live streams on YouTube consistently three times a week, every Monday, Wednesday, and Friday, at 8 pm EST
+@@ sharegpt_8T6d65A_83
+@@ sharegpt_xzol7DQ_13
+@@ sharegpt_m2jtopG_0
+@@ 25b3e36c_1
+0 | I recently got one and I'm loving it, by the way, the original price of the smartwatch was $249.99, but I got a great deal on it.
+4 | I'm planning to start tracking my workouts more closely
+6 | I'm interested in tracking my nutrition as well.
+8 | I'm interested in getting more insights into my sleep patterns.
+10 | I've been thinking about getting a fitness tracker that can monitor my sleep patterns, and I came across the Fitbit Inspire HR.
+@@ a2fa5ba3
+0 | I'm looking for some advice on cleaning my Fjallraven backpack.
+4 | I'm thinking of getting a new purse for more formal occasions.
+6 | I'm thinking of organizing a trip to the beach soon
+8 | I'm actually looking for a bag that's similar to my trusty old beach bag, which has lots of pockets and is big enough to carry all my beach essentials.
+10 | I'm thinking of getting a new cross-body bag to carry my essentials during my daily commute.
+@@ answer_cdbe2250_1
+0 | I've been trying to get more into yoga
+0 | I've been using it to follow along with Adriene's videos, but I'm looking for something with more variety.
+2 | I've been using my Fitbit Charge 3 for 6 months now, and it's been helping me stay on track with my daily steps
+4 | I've been thinking about getting a new yoga mat
+6 | I've been using my yoga mat for a while now, and it's been great, but I think I need a new one. I've been having some issues with my knees, and I think a thicker mat would be helpful.
+8 | I've also been considering the Manduka eKO SuperLite.
+10 | I think I'll go with the Hugger Mugger ParaMat. I've been having some issues with my knees, and I think the extra cushioning and support would really help me feel more comfortable during my yoga practice.
+@@ 5ff94163_1
+0 | I recently went live on YouTube for the first time on March 1st, and it was a huge success - I got 20 new subscribers from that stream alone.
+2 | I'm also considering investing in a new microphone, since my current one is still pretty basic.
+6 | I'm thinking of doing a Q&A session on my next live stream
+8 | I've been thinking about my first YouTube live stream on March 1st, where I got 20 new subscribers, and I realized that I should've asked more questions and encouraged more engagement from my audience. I'm going to make sure to incorporate more Q&A sessions and interactive elements into my future live streams to increase engagement and build a stronger connection with my viewers.
+10 | I got 20 new subscribers from my first YouTube live stream on March 1st. That was a huge success for me, and I'm hoping to replicate that success by incorporating more interactive elements into my future live streams.
+@@ sharegpt_Mv0LPI8_67
+@@ ultrachat_354727
+@@ 0bd59f15_3
+0 | I'm planning a big grocery trip this weekend
+0 | I've accumulated a total of 2,500 points so far, and I'm hoping to earn even more this weekend.
+2 | I'm actually looking for canned goods and pasta, rice, and other grains.
+6 | I'll make sure to load the digital coupons and shop during sales to maximize my points earnings.
+10 | CVS Pharmacy, where I've earned $5 in extrabucks rewards over the past month
+@@ ultrachat_355976
+@@ a5808e7d_1
+0 | I'm looking to improve my skills in data analysis and digital marketing. I was told I was being considered for a promotion about three months ago, and now that I've taken on more responsibilities, I want to make sure I'm equipped to handle them.
+4 | I'm looking for some advice on how to lead a marketing campaign for our new product launch.
+4 | I've never led a campaign before, but I've been taking courses to improve my skills in data analysis and digital marketing. Since I was told I was being considered for a promotion about three months ago, I've been taking on more responsibilities, and I want to make sure I'm equipped to handle them.
+6 | Since I'm new to leading a campaign, I want to make sure I'm doing everything correctly.
+10 | I've been taking courses in data analysis and digital marketing
+@@ 385683f0_1
+0 | I've been getting into writing lately
+0 | I started keeping a daily journal again on February 10th, and it's been really helping me get my thoughts organized.
+2 | I'm actually thinking of writing a fantasy novel, and I've already outlined the first 5 chapters and written about 10,000 words. I've been reading a lot of fantasy novels lately, particularly the works of Neil Gaiman and Patrick Rothfuss, which has inspired me to start working on my own.
+4 | I'm still developing the plot, but it's a story about a character who discovers a hidden world within their reflection. I wrote a short story about this idea a few weeks ago for a writing prompt, and I've been thinking about expanding it into a longer piece. I'm really interested in exploring the theme of identity and how our reflections can reveal hidden aspects of ourselves.
+6 | I'm actually thinking of joining a local writing group to get feedback on my work and stay motivated.
+8 | I'm actually part of a writing accountability group at work, and it's been really helpful to have that level of support and encouragement. We meet every Thursday at lunch to discuss our progress and share our goals.
+10 | I've been keeping a daily journal since February 10th, and it's been a game-changer for my writing habits. I've found that writing every morning helps me clear my mind and get my thoughts organized. I've also been experimenting with freewriting, which has been really helpful in getting my creative juices flowing.
+10 | I've been thinking about trying my hand at writing poetry. I haven't written a proper poem in years, but I've been scribbling lines in my journal and I think it could be a fun challenge.
+@@ answer_cdbe2250_2
+0 | I've been having some issues with my sleep lately
+2 | I've already been working on establishing a consistent bedtime routine and creating a sleep-conducive environment, but I think I need to focus on limiting stimulating activities before bed. I've been watching TV shows before bed, and I think that might be affecting my sleep.
+2 | I just realized I've been using my Fitbit Charge 3 for 9 months now - it's crazy how time flies!
+4 | I think I'll try to replace TV time with reading a book before bed. I've always been a fan of reading, and it's a great way to wind down.
+4 | I've also been using my portable massage roller to help with relaxation. It's really helped with my muscle recovery after workouts, and it's also been great for relieving stress and tension.
+6 | I think I'll use my massage roller before reading to help me relax and unwind. Maybe I can even use it to loosen up my neck and shoulders before bed, since I tend to get a bit tense from looking at screens all day.
+8 | I'm a big fan of non-fiction books, especially those related to health and wellness. I find that reading about topics like nutrition, fitness, and mindfulness helps me relax and unwind, while also giving me new ideas and insights to improve my daily life.
+10 | I've come across several influential books that have really resonated with me, especially in the area of mindfulness and meditation. One of my favorite authors is Dan Harris, who wrote "10% Happier" - it's a great book that explores the benefits of meditation and mindfulness in a very relatable and accessible way.
+10 | I recently read a book about the benefits of intermittent fasting, and it inspired me to try it out and see how it affects my energy levels and overall health.
+@@ sharegpt_JN62GY0_0
+@@ fee68529_1
+0 | I'm planning to visit the Tokyo National Museum this weekend.
+0 | Shimokitazawa, where I live
+0 | I've been living in Tokyo, Japan for the past 8 months now, so I'm still getting used to navigating the city.
+2 | I've been meaning to visit the museum for a while now, and I'm excited to finally go.
+4 | I'll definitely check out the Honkan and the ukiyo-e woodblock prints. I've been trying to learn more about Japanese art and history since moving here, and this seems like a great opportunity.
+4 | I've been taking language classes and I'd love to practice my listening skills.
+8 | I've been using Tandem to practice with native speakers, but I'm always looking for more resources to supplement my learning.
+10 | I've been meaning to improve my kanji skills, so I might give Anki and WaniKani a try.
+@@ e295eb5f
+0 | I'm planning to start my own YouTube channel
+2 | I've been watching a lot of YouTube videos lately, especially educational ones like Crash Course, which I've been subscribed to for a while now.
+4 | I'm actually thinking of creating video essays on my favorite TV shows and movies.
+6 | I've been enjoying watching videos from "Every Frame a Painting" lately, which analyzes the cinematography and filmmaking techniques used in movies. Their attention to detail is impressive, and it's inspired me to pay closer attention to the filmmaking aspects of my favorite movies.
+8 | I've been meaning to analyze the cinematography in "Blade Runner 2049" - the use of lighting and composition in that movie is just stunning. I've been trying to pay closer attention to how Denis Villeneuve and Roger Deakins used color and shadow to create a sense of atmosphere and mood.
+10 | I'm actually interested in analyzing the scenes in the abandoned Las Vegas casino. The way the lighting and composition evoke a sense of decay and nostalgia is really fascinating to me.
+@@ 7a5c32b0_1
+0 | I'm planning to participate in another auto racing event soon
+0 | I've been practicing regularly at a local racing track about a month before the Midwest Auto Racking Championship, which really helped me prepare for the competition.
+@@ 2640c1b0
+2 | I tried a spicy BBQ sauce with a hint of honey at a friend's party recently and it was amazing.
+10 | I'm thinking of trying out this BBQ sauce on some chicken breasts this weekend.
+@@ sharegpt_b76JUGd_65
+@@ answer_6ea1541e_2
+0 | I'm planning to volunteer at a local soup kitchen this weekend
+0 | I just came from the Ash Wednesday service at the cathedral on February 1st, and it really made me reflect on the importance of giving back to the community.
+2 | I'd love to explore ways to get involved beyond just volunteering at the soup kitchen.
+4 | I was thinking of reaching out to my Bible study group to see if we could organize a food drive or fundraiser to support a local organization that helps the homeless.
+6 | I think I'll suggest to my Bible study group that we organize a food drive to support a local soup kitchen that I volunteered at recently. Since I attended the Ash Wednesday service at the cathedral on February 1st, I've been thinking a lot about the importance of giving back to the community, and this seems like a great way to put that into action.
+8 | since we're going through the Book of Psalms in our Bible study, maybe we could incorporate some of the psalms into our food drive.
+@@ a53fdd02_2
+0 | I'm considering trading in my Toyota Corolla for a newer model, but I want to get some quotes for insurance first.
+0 | I recently got a parking ticket because I misunderstood the parking rules - I was parked in a 2-hour spot, but it was only valid until 6 pm and I got there at 5:45 pm, so I ended up staying for 3 hours.
+6 | I've been doing some research and I'm interested in learning more about the process of buying a used bike.
+8 | I'd like to find some used motorcycles in my price range. My budget is around $5,000 to $7,000. I'm interested in a cruiser-style motorcycle, possibly a Harley-Davidson or a Yamaha.
+@@ ultrachat_292416
+@@ answer_6ea1541e_1
+0 | I'm thinking of volunteering at a local charity event soon.
+0 | I recently attended the Sunday mass at St. Mary's Church on January 2nd, and the sermon on forgiveness really resonated with me.
+2 | I'm interested in learning more about the Catholic Charities organization.
+4 | I've also been attending a Bible study group at my church, which has been really enlightening. We're currently going through the Book of Psalms.
+8 | I recently attended a spiritual retreat at a local Buddhist temple, which was a great experience. The meditation and yoga sessions really helped me relax and focus.
+@@ sharegpt_zIqltTq_0
+@@ a390c735_1
+0 | I've been trying to eat healthier and cut down on takeout, and quinoa is a great protein source.
+0 | I've been saving vegetable scraps to make a broth, it's been helping me reduce food waste and get creative with my cooking.
+2 | I've been trying to incorporate more protein into my meals, and I want to explore beyond chicken and beans.
+4 | I've been trying out different seasonings and marinades for my protein sources. One thing I've found helpful is using my homemade vegetable broth as a base for marinades. It adds so much flavor and helps the protein absorb the seasonings better.
+6 | I'm actually thinking of trying out some Korean-inspired recipes
+6 | I've been watching a lot of Korean cooking YouTube channels, and I'm really interested in exploring the use of gochujang and doenjang in my cooking.
+@@ sharegpt_wXqtiUe_0
+0 | I am planning a trip to Europe for 10 nights and 11 days. It starts in Paris and ends in Frankfurt. The places I want to travel well are Paris, Rome and Switzerland.
+@@ answer_96c743d0_abs_1
+0 | I'm planning a trip to Japan and need some help with my itinerary. I've booked a hotel in Tokyo
+2 | I was thinking of taking the train, but my friend told me it's not the only option.
+4 | I'm actually considering a taxi because I have a lot of luggage, but my friend told me it's pretty expensive.
+6 | I was told that taking a taxi from the airport to my hotel would cost around $60, which is a bit pricey for me.
+8 | I was thinking of asking my hotel if they have any recommendations for transportation from the airport.
+@@ ultrachat_341590
+@@ ultrachat_328896
+4 | Oh yeah, I remember Chucky! That movie scared the pants off of me when I was a kid.
+@@ ultrachat_492125
+@@ ultrachat_414541
+@@ 1d6744b5_1
+0 | I just arrived in the US a few weeks ago, and I'm trying to get settled. I actually just got here after fleeing Somalia and had a layover in Amsterdam on my way from Nairobi to New York.
+2 | I'm particularly interested in the New York State New Americans Hotline and the Queens Workforce1 Career Center.
+4 | I've been looking for jobs as a food handler or a janitor, but I'm open to other opportunities.
+6 | I had my first appointment with Dr. Ahmed on March 10th, and I want to make sure I can continue to get the care I need for my chronic back pain.
+10 | I'm currently living in an apartment provided by Catholic Charities, but I'll need to find my own place soon.
+@@ a50b0d73_2
+0 | I'm feeling a bit meh today. I spent the entire day holed up in my apartment, binge-watching Netflix and scrolling through social media yesterday, and it's got me thinking about how I've been struggling to connect with others lately.
+2 | I think I'll try joining a club or group that aligns with my interests.
+4 | I think I'll try searching online and asking friends or coworkers about groups they're part of. I'm really interested in photography and yoga, so I'll look for groups or clubs related to those topics.
+6 | I'm still a bit nervous about introducing myself, but I'll try to focus on being myself and showing genuine interest in the group.

@@ -1,0 +1,333 @@
+@@ stale-2006d545-18
+0 | I'm planning to start a new succulent arrangement
+0 | I'm a bit worried about my snake plant in the bedroom - I forget to water it today and I hope it'll be okay.
+2 | I think I'll start with a mix of aloe vera and echeveria.
+4 | I think I'll start by placing the aloe vera in the center and then arrange the echeveria around it.
+6 | I think I'll go with a mix of gray and beige rocks to complement the plants.
+6 | The basil and mint are doing well, but I want to make sure I'm giving them the best conditions.
+8 | I also need to prune the basil soon to encourage bushy growth.
+8 | I forgot to water the snake plant in the bedroom today, so I hope it'll be okay.
+10 | I'm also thinking of repotting the African Violet on the coffee table soon, as the soil is getting old and depleted.
+@@ stale-2006d545-23
+0 | I'm thinking of creating a routine to stay active
+0 | I aim to do this exercise routine three times a week.
+2 | I already have an exercise bike
+4 | I'm thinking of incorporating some strength training exercises into my routine
+6 | I'm thinking of incorporating them into my routine, possibly on the days I'm not using my exercise bike.
+8 | I'll make sure to incorporate strength training exercises into my routine on the days I'm not using my exercise bike.
+8 | I aim to do this exercise routine three times a week, so I'll make sure to stick to it and make adjustments as needed.
+10 | I'm thinking of tracking my progress and monitoring my heart rate during exercise.
+@@ stale-2006d545-32
+0 | I'm looking to improve my data analysis skills, specifically in marketing analytics.
+0 | I've already taken a couple of courses on Coursera, so I have a basic understanding of data analysis concepts.
+2 | I'm interested in learning more about Tableau Public.
+2 | I've already familiarized myself with data analysis concepts through my Coursera courses, so I'm ready to dive into visualization.
+4 | I'll try to create a simple dashboard with Tableau Public.
+6 | I'll try to add filters and parameters to my dashboard.
+8 | I'll make sure to link the filters and parameters to the views correctly and test the dashboard to ensure it's interactive and easy to use.
+@@ stale-2006d545-39
+0 | I’ve got a couple networking events coming up and I’m trying to make a better first impression
+6 | I finally printed a new batch of business cards for networking events, and I put my main line on them so people can reach me directly
+@@ stale-2006d545-40
+0 | I'm planning a road trip to the Grand Canyon with my friends over the winter holidays
+0 | I just got back from a solo drive to San Francisco last weekend to attend a music festival in Golden Gate Park, and I'm still buzzing from the experience.
+2 | I had to deal with heavy traffic on Highway 101 when I drove to San Francisco for the music festival, so I'm a bit concerned about the drive to Flagstaff.
+4 | I'm thinking of renting an RV for the trip
+6 | I think renting an RV could be a great idea.
+6 | I've heard that the scenic drive from Flagstaff to the Grand Canyon is really beautiful, and having an RV would allow us to take our time and enjoy the views. We could even camp overnight at the Grand Canyon and wake up to the sunrise.
+8 | I'll make sure to reserve a campsite with electric hookups as soon as possible.
+8 | we're planning to visit the Grand Canyon during the winter holidays
+10 | I'll make sure to winterize our RV and pack all the necessary gear for a safe and comfortable trip. I'm getting more excited about this trip by the minute!
+10 | we'll be driving from California to Arizona
+@@ stale-2006d545-48
+0 | I'm trying to plan a BBQ party for my friends and I was thinking of making my mom's signature BBQ ribs.
+0 | I just got back from our annual family reunion at my grandparents' lake house last weekend, and my mom's ribs were a huge hit, especially on the last day, which was Sunday.
+2 | I'm actually using a gas grill, and my mom's recipe is a secret, but I think it's a dry rub with some kind of sweet and spicy mix. I'm not too worried about the recipe itself, I just want to make sure I cook them right.
+2 | I was thinking of making some sides, like potato salad.
+4 | My aunt Susan brought her famous potato salad to the family reunion, and it was a big hit. I was thinking of asking her for the recipe, but I might just try out yours instead.
+6 | The family reunion at my grandparents' lake house was amazing, and I'm already thinking about the next one, which is planned for Thanksgiving this year. I'm sure we'll have plenty of delicious food, including my aunt Susan's potato salad and my mom's BBQ ribs.
+8 | I'm planning to ask my aunt Susan for her famous potato salad recipe, but I'm also considering making some other sides, like coleslaw or baked beans.
+@@ stale-212290a1-01
+0 | I'm almost due for a free coffee at that café near the train station, so I might grab one before work - I catch the train at 8:00 AM, by the way.
+2 | I'm almost done with my current one.
+4 | I'm really into fiction novels right now, and I don't have a preferred narrator or voice style. As for the length, something around 10-15 hours would be perfect for my daily commute. I've enjoyed authors like John Grisham and David Baldacci in the past, but I'm open to new suggestions.
+6 | I think I'll try The Silent Patient. I've been wanting to read more psychological thrillers lately.
+6 | I've never heard of him before.
+8 | I'm looking forward to diving into The Silent Patient.
+8 | I need to plan my carpool schedule with Rachel for the week.
+10 | I'll just send Rachel a quick message to confirm our carpool schedule for the week.
+@@ stale-212290a1-06
+6 | I’m holding off on any large purchases right now because I’m focused on hitting my savings target for a home.
+8 | I have $1,200/month of surplus after bills and minimum debt payments. I’ve got $6,000 on a credit card at 19% APR, $12,000 student loan at 5%, $800 in emergency savings, and I want to buy a home in ~3 years.
+@@ stale-212290a1-10
+0 | I'm looking for some advice on how to improve my endurance for obstacle course racing. I recently completed the Tough Mudder with some friends, and we finished the 10-mile course in about 2.5 hours, which was a great experience.
+2 | I'm actually more concerned about my upper body strength, especially when it comes to obstacles like rope climbs and walls. I felt like I struggled a bit with those during the Tough Mudder.
+4 | I'm also thinking about joining a recreational volleyball league, just to stay active and have some fun.
+6 | I actually have some experience with team sports, having played in my company's Flag Football Tournament last Saturday, where our team, "The Slammers," made it to the semifinals but lost to the eventual champions, "The Gridiron Gang." I played decently, catching 5 passes and making 2 tackles, but I was disappointed in my performance as I felt I could have done more to help my team win.
+8 | I was thinking about my experience with the Tough Mudder I completed with some friends about 6 weeks ago. We finished the 10-mile course in about 2.5 hours, and I was surprised by how well I handled the obstacles, especially the mud crawls and rope climbs.
+10 | I think I can improve on my overall endurance and pacing. While I was happy with my performance, I felt like I could have pushed myself harder and finished the course faster. I'd like to work on building my cardiovascular endurance and improving my pacing strategy to tackle longer courses and more challenging obstacles.
+@@ stale-212290a1-13
+0 | my fondness for Impressionism - I just attended the "Impressionist Masters" exhibition at the City Art Museum today and really loved the Water Lily painting.
+2 | I'm particularly drawn to Post-Impressionism, as I loved the section on Impressionist women artists at the exhibition, which highlighted the contributions of Mary Cassatt and Berthe Morisot.
+4 | I'm particularly interested in Eva Gonzalès' work, especially her "Une Loge aux Théâtre des Italiens".
+10 | I just got back from the "Impressionist Masters" exhibition at the City Art Museum today, and I really loved the WATER LILY painting.
+@@ stale-212290a1-25
+0 | I'm looking to create a schedule to stay organized with my startup.
+0 | I've been dedicating 3 hours a day to my online course on startup strategy and operations.
+2 | I'm concerned that I might not have enough time for networking and attending industry events.
+8 | I'd like to explore ways to optimize my website and online presence for NovaSpire.
+10 | I'd like to explore ways to optimize my online presence for NovaSpire, focusing on sustainable energy and startup strategy.
+@@ stale-212290a1-30
+0 | I'm considering pursuing a Ph.D. in the future
+0 | I just went through a series of comprehensive exams before my master's thesis defense, which was a pretty intense experience.
+2 | I'm interested in learning more about research opportunities in the field of Artificial Intelligence.
+4 | I'm interested in exploring the field of Natural Language Processing (NLP) further.
+@@ stale-212290a1-32
+0 | I’ve been thinking a lot about long-term travel lately
+2 | I just signed the contract for that year-long round-the-world program, so every extra dollar I’m saving now is going toward the full tuition and travel fees due before I leave.
+6 | Total due before I leave is $18,600, and my departure date is September 1, 2026. My take-home pay is $4,150/month. Fixed expenses are $2,320/month (rent + utilities $1,650, groceries $420, transit $110, phone $70, subscriptions $70).
+6 | For the warm-up destination, I’m deciding between Portugal (Lisbon/Porto), Mexico (CDMX), and Malaysia (Kuala Lumpur/Penang).
+8 | it’s March 17, 2026 today
+10 | my flex is only $1,830/mo
+@@ stale-212290a1-34
+0 | the message of forgiveness I heard on Easter Sunday at St. Mary's Church, where I received the Holy Communion for the first time in months. The sermon really resonated with me, and I want to make some changes in my life.
+2 | I like the idea of reflecting on my relationships, especially with my aunt who invited me to the Easter Sunday mass. It was really nice to spend time with her and I feel like we connected on a deeper level.
+4 | I'm thinking of organizing a family dinner and inviting my aunt to come.
+6 | I was thinking of making some traditional dishes that my aunt used to make for me when I was younger, like her famous lasagna and some Italian cookies.
+8 | I think she'll be really touched and happy to see that I've taken the time to make her favorite dishes. She's always been a very sentimental person, so I'm sure it'll bring back a lot of fond memories for her. I'm looking forward to sharing stories about how she used to make these dishes for me when I was younger and how they always made me feel loved and comforted. I also want to hear more about her own childhood and how she learned to cook from her mother and grandmother.
+10 | I think this experience will bring us even closer together and create a deeper sense of understanding and appreciation for each other. I'm looking forward to continuing to nurture our connection by spending quality time together, whether it's through cooking, sharing stories, or simply being present in each other's company. I'd also like to learn more about my family's history and cultural heritage, and I know my aunt is a wealth of knowledge on those topics.
+@@ stale-212290a1-42
+0 | I've been feeling more comfortable shopping in the men's section lately, but I'd love to find some places that are more inclusive.
+0 | I just had a pretty intense conversation with my parents about my gender identity last weekend, and it was really eye-opening for all of us.
+2 | I'm really interested in Agender and Kirrin Finch.
+2 | I've had some bad experiences with online shopping in the past, so I want to make sure I get it right this time.
+4 | I think I'll try out Agender first. I'm really interested in their oversized denim jacket, but I'm not sure if it'll fit me well.
+6 | I think I'll size up to be on the safe side.
+6 | I've been looking for some inspiration and community online.
+8 | I'm really interested in exploring these online communities and following some non-binary influencers and bloggers.
+8 | I'm also curious about their fashion styles and how they express themselves through clothing and beauty.
+@@ stale-212290a1-43
+0 | I'm looking to explore more machine learning resources. I recently completed a Coursera course on machine learning about a month ago, where I spent around 10 hours per week on the coursework.
+2 | I'm interested in exploring more resources on deep learning.
+4 | I'm interested in exploring more resources on computer vision, especially object detection and image segmentation.
+6 | I'm particularly interested in object detection and image segmentation.
+8 | I recently completed a Coursera course on machine learning about a month ago, where I spent around 10 hours per week on the coursework.
+10 | I'll continue working on object detection and image segmentation projects to apply my machine learning skills.
+@@ stale-212290a1-44
+0 | I'm trying to plan out my content for the next week
+0 | my first stream on Instagram Live was a disaster - my internet connection kept dropping, and I accidentally broadcasted to my entire followers list instead of just my close friends.
+2 | I'm really interested in doing a live Q&A session, but I'm not sure what kind of questions my audience would be interested in asking me.
+4 | I think a themed Q&A session would be a good idea, especially since I've been getting a lot of questions about my live streaming setup and workflow. I could do a Q&A on "Behind the Scenes of My Live Streams" and answer questions about my equipment, software, and editing process.
+6 | I think one thing that could also be interesting is if I shared some of the lessons I've learned from my past live streaming experiences, like my first Instagram Live disaster.
+10 | I'll make sure to cover all these topics and provide valuable insights and tips to my audience.
+@@ stale-212290a1-46
+0 | I'm planning to try out some new recipes this weekend
+0 | I just won a cookbook by Gordon Ramsay in a giveaway in the 'Foodie Frenzy' group today, so I'm excited to dive in!
+2 | I'm actually thinking of trying out his beef Wellington recipe this weekend.
+4 | I think I'll take your advice and start with a simpler recipe, maybe the roasted chicken one I saw in the cookbook.
+6 | I've also been thinking of sharing my cooking journey in the 'Foodie Frenzy' group, where I won the cookbook giveaway.
+8 | I'll start by posting a photo of the cookbook I won and share my excitement about trying out Gordon Ramsay's recipes. Then, I'll follow up with updates on my progress, including photos of the dishes I make and any challenges I face. I might even ask for feedback or advice from the group members to get their input and suggestions.
+10 | I'm planning to share a photo of the cookbook I won and write a caption like "Just won this amazing Gordon Ramsay cookbook in the 'Foodie Frenzy' giveaway and I'm so excited to start cooking! Anyone else a fan of Gordon Ramsay's recipes?"
+@@ stale-215ea8a4-05
+0 | I'm planning a family game night for next Friday and I need some game suggestions. My sister and I had a nice lunch together today after I took her to get her hair done, and I think it'd be great to have some games that she can enjoy too.
+2 | I think Ticket to Ride sounds like a great option, I've heard good things about it.
+2 | I was thinking of serving some snacks and finger foods during the game night
+4 | I think the veggie sticks with hummus and the fruit platter would be a great combo. My sister and I enjoyed our lunch together today, and I think these snacks would be a nice continuation of our quality time.
+6 | I think my sister will appreciate the effort I put into making something healthy and delicious.
+6 | I've been trying to be more supportive of her lately, especially with her health issues. I've been driving her to her doctor's appointments and helping her with errands.
+8 | I've been trying to be more supportive, and I think I can definitely do more to help her out. I'm glad I could take her to get her hair done and have lunch together today, it was a nice break from her doctor's appointments and errands.
+10 | I think I'll make sure to keep the atmosphere light and relaxing, and maybe even set up a cozy corner with some calming music and aromatherapy candles. I'll also make sure to involve her in the planning and ask for her input on the games and snacks. And, of course, I'll be flexible and adjust the game night schedule if she needs to take a break.
+@@ stale-215ea8a4-06
+0 | I'm thinking of adding some new plants to my garden, but I want to make sure I'm doing it right. I just attended a local gardening workshop and learned about companion planting and crop rotation, so I don't want to make any mistakes.
+2 | I'm interested in adding some carrots to my garden.
+4 | I'm thinking of adding some herbs as companion plants to my tomatoes.
+4 | I already have aphids on my tomato plants
+6 | I've been using neem oil to control the aphid infestation
+6 | I'll definitely consider adding some oregano plants around my tomatoes.
+8 | I have limited space in my garden. I'll definitely consider adding some oregano plants in containers around my tomatoes.
+10 | I'm thinking of adding some marigold to my tomato bed as well.
+@@ stale-215ea8a4-12
+0 | I need some outfit inspiration for a casual dinner with friends next weekend. I just got a new black off-the-shoulder top from Zara last Saturday when I went to the mall with my friends to check out their new collection, and I want to style it with something different.
+2 | I think I'll try the distressed denim option, since I just got a pair of high-waisted mom jeans from Zara last Saturday when I was at the mall with my friends checking out their new collection.
+4 | I think I'll go with the sneakers option, since I have a pair of white sneakers from Adidas that I've been wearing a lot lately.
+6 | I think I'll tie the denim jacket around my waist. That way, it will add a cute touch to the outfit without covering up the off-the-shoulder top.
+6 | I've been eyeing their new summer collection and I think I'll pick up a few pieces.
+8 | I've been eyeing their new summer collection, especially their tees and jeans. I've also been wanting to try out their personalized denim service where they embroider your name or initials on the jeans, which would make for a really cool and unique gift for my sister's birthday.
+10 | I think it would be really cool if I could customize it to her personal style.
+@@ stale-215ea8a4-14
+2 | I can usually manage the schedule part for a few days, but I fall off on weekends and then everything feels ruined.
+6 | I’ve been struggling with chronic insomnia for a few years, so my nights are rarely restful.
+@@ stale-215ea8a4-22
+0 | I'm trying to get a sense of the costs involved in renovating my family's ancestral property in the countryside. I inspected the property on January 25th and was shocked by how much work needs to be done.
+2 | The property is located in the countryside, about 2 hours from the city. It's an old family home, around 2,500 square feet. From what I saw on January 25th, the roof needs repair, the electrical system needs updating, and the foundation work is a must. The walls and floors need repair, and the whole place needs a new coat of paint. I'm thinking of using mid-range materials and finishes. I'm planning to hire a contractor to oversee the project, and I've already gotten quotes from a few of them.
+6 | we recently inherited the property
+8 | we've been discussing the possibility of using the adjacent plot of land for a small agricultural project
+8 | I'd like to explore this option further.
+10 | I'd like to explore the possibility of selling the adjacent plot of land.
+@@ stale-215ea8a4-26
+0 | I'm thinking of buying some new games for my PlayStation 5, which I got for $50 off the original price at GameStop, by the way.
+2 | I'm interested in the storyline and gameplay.
+6 | I'm really interested in the Spider-Verse Suit and the Into the Spider-Verse Suit.
+8 | I'm thinking of getting a few more games for my PlayStation 5, which I got for $50 off the original price at GameStop, by the way.
+@@ stale-215ea8a4-27
+0 | I'm looking to find some new dance workout playlists to try at home. I've recently started taking dance classes on Friday evenings in early March and I love the energy of the class, so I want to replicate that at home.
+2 | I've been enjoying the dance classes so much, and I think it's because it's a great way for me to unwind after a long week of work and commuting.
+4 | I like the idea of listening to audiobooks or podcasts during my commute.
+6 | I'm particularly interested in the self-improvement and productivity ones.
+6 | I've been thinking about my daily routine and I realized that I've been spending a lot of time commuting, but I've also been trying to prioritize my physical and mental health. I started taking yoga classes in mid-February, and now I've started taking dance classes on Friday evenings in early March.
+8 | I think I'll start by scheduling my classes in my calendar and treating them as non-negotiable appointments. I'll also try to track my progress and celebrate small wins to stay motivated. Additionally, I'll remind myself why I started taking these classes in the first place - to prioritize my physical and mental health - and focus on enjoying the activities rather than seeing them as a chore.
+10 | Sometimes I find my mind wandering or feeling self-conscious about my moves, which can be distracting and affect my performance.
+@@ stale-215ea8a4-30
+0 | I'm preparing for my performance review
+2 | I've been preparing for this review for months, and I'm hoping to discuss a promotion to a senior data analytics role. Given my 5 years of experience at the company and recent completion of a data analytics course, I believe I'm well-positioned for the role.
+4 | I want to make sure I can demonstrate the impact of my work on the company.
+6 | I'll make sure to prepare some specific examples of my achievements and how they've positively impacted the company.
+6 | I want to make sure I'm aligning my goals with the company's goals and showing that I'm committed to growing with the organization.
+10 | I've been with my current company for 5 years now, and I'm excited to continue growing and developing my skills in data analytics. I'm particularly interested in machine learning and AI, as I believe these areas have huge potential for driving business growth and improving decision-making. I've been taking courses and attending conferences to stay up-to-date with the latest developments in these fields. I'm excited to apply my skills and knowledge to drive more value for my company and contribute to its success.
+@@ stale-215ea8a4-32
+2 | Since I started that sleep program a while back, I’ve been getting a solid seven to eight hours most nights and waking up feeling pretty refreshed.
+@@ stale-215ea8a4-39
+0 | I'm trying to plan my next movie night
+0 | I recently re-watched "The Matrix" during a movie marathon at home, it's still so mind-blowing.
+2 | I've seen some of these, but I'll definitely check out the ones I haven't. I'm especially interested in "eXistenZ" since it was released the same year as "The Matrix". I started with "The Matrix" during the movie marathon, and then moved on to "Inception", which I've seen multiple times but still love.
+4 | I think it's the way both movies make you question reality and what's real or not. They both have this layer of complexity that keeps me engaged and curious, and I love how they challenge my mind. Plus, the visuals and action scenes are just amazing.
+6 | I think the simulated reality idea in "The Matrix" really resonates with me.
+8 | I've actually been meaning to check out the novel "Simulacron-3" by Daniel F. Galouye. I've heard it's a classic sci-fi novel that explores the simulated reality concept in a really interesting way. I've also been playing this video game called "Portal" that has some similar themes, where the main character is trapped in a simulated reality created by an AI.
+10 | I've been meaning to check out some books that explore the simulated reality concept, like "Simulacron-3" and "Ready Player One".
+@@ stale-215ea8a4-44
+0 | I'm having some issues with the lighting in my home office. The ceiling light has been flickering on and off, and I'm not sure what's causing it.
+2 | I've already tried replacing the bulb, and it didn't make a difference. The light is not dimmable, so that's not the issue. I'm not comfortable checking the connections or electrical panel myself, so I think I'll need to hire an electrician.
+4 | I've been doing some work on my lighting setup at home, and I've been pretty happy with the results. For example, I replaced the LED bulb in my bedside lamp a few weeks ago, and it's made a big difference.
+6 | I was actually thinking of getting some floor lamps for my bedroom to create a cozy reading nook. I've been browsing online and found a few options I really like. Maybe I'll treat myself to one this weekend.
+8 | I'm thinking of getting a modern-looking lamp with a sleek design. I've seen some options with a chrome or silver finish that I really like.
+10 | I'm still having issues with the ceiling light in my home office, and I'm not sure what's causing it. I mentioned it earlier, but I haven't had a chance to follow up with an electrician yet.
+10 | the smart light switch I installed a month ago
+@@ stale-215ea8a4-47
+0 | I'm planning a road trip with my friends to the Pacific Coast Highway in California
+0 | I just got back from a family trip to Hawaii with my parents and younger brother, and we did a similar road trip to Hana in Maui, which was amazing!
+2 | My family and I had some amazing seafood dinners during our trip to Hawaii, and I'd love to continue that on this trip.
+4 | We stayed at a beautiful resort in Maui during our family trip to Hawaii, and I'd love to find something similar.
+6 | During our family trip to Hawaii, we were lucky to have great weather, and I want to make sure we're prepared for any conditions on this trip.
+8 | I'll make sure to check the road conditions and weather forecasts before we head out.
+8 | We had some amazing scenic stops during our road trip to Hana in Maui, and I'd love to find similar spots along the PCH.
+@@ stale-21e80966-06
+0 | I'm planning to read the Book of Job
+0 | I recently participated in a weekly Bible study group where we discussed the Book of Job and its themes of perseverance and faith on February 16th.
+2 | I think I'll start with the ESV Study Bible and John Walton's Job commentary.
+8 | I've been thinking about starting a regular meditation practice to help me focus on God's character and sovereignty, especially during difficult times.
+10 | I think I'll start with a 5-minute meditation session each day, using a guided meditation app to help me get started. I'll choose a verse from Scripture to reflect on, such as Psalm 23, and ask God to help me understand and apply its truth in my life. I'll also try to listen for His whispers and guidance during my meditation time.
+@@ stale-21e80966-12
+0 | I'm thinking of getting more into outdoor activities, especially since I've been enjoying my solo walks lately.
+0 | last week I walked about 5 miles in one go, which was a personal record for me.
+2 | I'm located in the San Francisco Bay Area, and I'm comfortable with flat to moderate hills. I'm looking for trails that are around 3-5 miles long, and having restrooms and scenic views would be a plus.
+4 | I think I'll start with Wilder Ranch State Park.
+6 | I'm really looking forward to trying out Wilder Ranch State Park. I think I'll start with the Old Landing Cove Trail you mentioned. Since I've been doing solo walks around my neighborhood, I'm hoping to translate that to a more natural setting.
+6 | I'm not super experienced
+8 | I'll definitely make sure to let someone know my plans and stay on marked trails. Since I've been doing solo walks around my neighborhood, I'm comfortable with being alone, but it's good to take extra precautions when hiking in a more natural setting.
+10 | I think I'm all set for my hike at Wilder Ranch State Park!
+10 | I'll make sure to let someone know my plans, stay on marked trails, and pay attention to my surroundings. Since I've been doing solo walks around my neighborhood, I'm comfortable with being alone, but it's good to take extra precautions when hiking in a more natural setting. I'll also keep in mind to take regular breaks, stay hydrated, and enjoy the scenic views of the Pacific Ocean!
+@@ stale-21e80966-13
+0 | I’ll have to head out a bit earlier than usual on Sunday because I’m helping coordinate the choir practice at the parish before the morning service begins.
+2 | I can only hang until about 9:15
+@@ stale-21e80966-17
+0 | I've been doing a lot of online shopping lately and want to make sure I'm getting the best prices.
+0 | I used a 20% off coupon on one of my orders in mid-May, which saved me around $15.
+2 | I'm actually looking for deals on kitchen utensils and gadgets. I recently bought a set of silicone spatulas and a cooking thermometer from Williams-Sonoma, but I'm still in the market for a new stand mixer.
+2 | I've been eyeing one for a while now.
+4 | I've been checking out Williams-Sonoma's website and I saw that they have a 20% off sale on some of their kitchen utensils. I'm thinking of buying a pastry brush or a silicone baking mat.
+6 | I'm also considering buying a few kitchen knives from Williams-Sonoma.
+8 | I'm considering buying a few kitchen knives from Williams-Sonoma, especially the Shun DM0706 Classic 8-Inch Chef's Knife. I've heard great things about their quality and sharpness.
+10 | I think I'll go with the Shun DM0706 Classic 8-Inch Chef's Knife. I've heard great things about its quality and sharpness, and I'm willing to invest in a premium knife that will last for years to come.
+@@ stale-21e80966-23
+0 | I'm planning a photo walk with my friend Emily next Saturday to capture the city's street art scene.
+2 | I'm planning to explore the street art scene in my hometown, Louisville. I'm open to capturing any type of street art, but I've heard our city has some amazing murals.
+2 | I'm really excited to try out my new camera, I just upgraded from my old Canon point-and-shoot to a Nikon Z6 and I'm loving the improved image quality.
+4 | I'm thinking of doing a nighttime photo walk with Rachel, the professional photographer I met at the workshop, and I want to try out some of the techniques I learned from my recent course on night photography.
+6 | I'm planning to meet Rachel at the Waterfront Park, and we're going to explore the area around the Ohio River.
+8 | I'd love to learn from her experience and get some insider knowledge.
+10 | I'll ask Rachel about her favorite way to handle noise and grain in nighttime photos. I've been struggling with that a bit, and I'm curious to hear her approach.
+@@ stale-21e80966-24
+0 | I'm trying to get a better handle on my grocery budget
+0 | I've been meaning to write down some recent trips - last Sunday, I spent around $70 at Whole Foods, and earlier in the week, I spent around $60 at Trader Joe's.
+2 | I remember I got some organic veggies at Whole Foods and frozen berries at Trader Joe's
+4 | I think I'll keep tracking for a bit. I just wanted to mention that I've been trying to reduce my plastic usage, so I've been bringing my reusable bags with me on every grocery trip, which is working out well.
+10 | I spent around $70 at Whole Foods on Sunday and around $60 at Trader Joe's earlier in the week, but I also spent some money at other grocery stores recently.
+@@ stale-21e80966-30
+0 | I've been listening to a mix of true crime, entrepreneurship, and history podcasts.
+2 | I've been listening to podcasts regularly for about 3 months now, and I've noticed that it's helped me stay engaged during my daily commutes and even motivated me to increase my running distance by 2 miles over the past month. I'm particularly interested in podcasts that explore the intersection of history and entrepreneurship, so any recommendations that combine those topics would be great.
+4 | I'm particularly interested in the "How It Began" podcast.
+6 | I'm definitely going to check out "How It Began". I'm also curious about "The History of Entrepreneurship" podcast.
+8 | I'm excited to check out "The History of Entrepreneurship" podcast. I've always been fascinated by the stories of innovators and entrepreneurs who have shaped the business world.
+10 | I think it's really important to highlight the achievements of female entrepreneurs and entrepreneurs from underrepresented groups.
+10 | I'm definitely going to check out some of these episodes.
+@@ stale-21e80966-31
+0 | I've been using high-end brands like La Mer and Drunk Elephant, but I'm concerned about the packaging waste. I've been considering switching to more affordable and eco-friendly alternatives like Lush or The Ordinary.
+0 | I started doing some budget-friendly shopping at thrift stores and online marketplaces like eBay and Poshmark today, and it's been a great way to reduce waste and save money.
+2 | I've been splurging on luxury hotels and resorts, but I recently stayed in a cozy eco-lodge in Costa Rica for $30 a night, which was a great experience.
+4 | I've also been trying to cut back on luxury spending in other areas of my life, like fashion. I used to splurge on high-end designer brands, but recently, I've started shopping at thrift stores and online marketplaces like eBay and Poshmark. I found an amazing pair of barely-used designer jeans on Poshmark for $40, which is a steal compared to the original price of $200.
+6 | I've been splurging on high-end brands, but I've been considering switching to more affordable alternatives.
+10 | I've been trying to adopt a more sustainable lifestyle
+@@ stale-21e80966-35
+0 | I’ve been traveling a lot lately and trying to keep a steady daily prayer routine while I’m on the move.
+4 | sometimes I’m in a hotel room and I’m not totally sure which way to face, and other times my phone’s notifications don’t match the local prayer times right away after I land.
+6 | I really love this new app I downloaded; it gives a gentle chime for all five daily prayers and makes finding the Qibla effortless whenever I unroll my mat in a new hotel room.
+6 | I’m switching countries and time zones a lot
+@@ stale-21e80966-36
+0 | I've noticed that many people around me speak different languages at home. In fact, out of the total population, 15,000 people speak a language other than English at home.
+2 | I'd love to practice my Arabic, French, and Spanish with native speakers.
+4 | I've also been thinking about attending language meetups and cultural events in my community.
+6 | I'll definitely check out these resources to find language meetups and cultural events in my community. Since I mentioned earlier that 15,000 people in my community speak a language other than English at home, I'm hoping to find events that cater to this diverse population.
+8 | I'd love to find events that celebrate the diversity of languages spoken in my community.
+@@ stale-21e80966-39
+0 | I'm trying to find a good gaming headset to complement my new Razer DeathAdder Elite mouse. I've been playing a lot of games lately, including The Witcher 3, which I started playing again about two weeks ago to finish the DLCs I never got around to.
+2 | I play Overwatch on it as well.
+4 | I'm actually pretty interested in the SteelSeries Arctis 7, but I've heard some mixed reviews about its microphone quality.
+6 | I've been watching some streams on Twitch, particularly shroud's streams, and I've noticed how important good mic quality is for streaming.
+8 | I'm actually thinking about getting a new gaming desk as well, since I've been playing a lot of games lately.
+10 | I think I'm leaning towards the Arozzi Verona Pro. I like the idea of a large surface area and a built-in cable management system to keep my workspace organized. Plus, it looks really sleek and modern.
+@@ stale-21e80966-42
+0 | I'm trying to restock on my favorite brand of watercolor paper.
+0 | I've been taking an online art class and just got an assignment to create a piece using a specific color constraint, which has been a fun challenge.
+2 | I'm looking for a specific brand called "Arches", specifically their 140 lb cold press paper. I've been using it for months now, and I love the texture and how it handles watercolors.
+4 | I've been wanting to try out some new techniques and experiment with different brushstrokes in my current online art class assignment, which involves creating a portrait using charcoal.
+6 | I'm still trying to get the hang of blending and shading with charcoal, but I'm excited to try out some of these tips.
+8 | I'm still working on my charcoal portrait assignment, but I'm excited to try out these techniques.
+8 | I was thinking about my art class and how much I'm enjoying it. I just got an assignment to create a piece using a specific color constraint, which has been a fun challenge.
+@@ stale-2262fbca-06
+0 | I'm planning a trip to Europe with my family
+4 | I've been tracking my travel expenses, and I've spent a total of $5,432 on flights alone in the past three months, which averages out to around $773 per flight. I've taken seven domestic flights during that time, so I'm hoping to get better deals on my international flights.
+6 | I'm also thinking of getting a TSA Precheck membership to speed up my security checks, especially since I've been flying so frequently.
+10 | I've been flying so much lately, and I'm thinking of applying for TSA Precheck to speed up my security checks. Since I've taken 7 domestic flights in the past three months, I think it would be a good investment.
+@@ stale-2262fbca-07
+0 | I’ve been trying to get more intentional about budgeting and cash flow—especially figuring out how to time bills, savings, and “fun money” without feeling stressed.
+2 | My paycheck has been consistent for years, so I don't have to worry about fluctuating funds.
+6 | I get paid $3,000 twice a month. My fixed monthly bills are: rent $1,800, utilities $250, car/insurance $400, phone/internet $150. I want to save $600/month, and set aside $120/month for annual subscriptions.
+@@ stale-2262fbca-10
+0 | I'm planning to grab some new socks from H&M this weekend, perfect timing since I just wore out my old ones.
+2 | I like the idea of a scarf organizer, I'll have to check that out.
+2 | I think I've been getting good deals on my recent purchases, like the black boots from Zara, which were originally $150 but I got them on sale for $80.
+4 | I think I'll go for a mid-range option, around $30-$40. That seems like a good balance between quality and price.
+4 | I'm planning to grab those socks from H&M this weekend, I always get a 3-pack for $10, it's such a great deal.
+6 | I usually check out their sale section first, you can find some amazing deals on trendy pieces. Then, I head to the basics section for things like socks, underwear, and t-shirts. They have a great selection of affordable, high-quality basics.
+8 | I love experimenting with different combinations of basics to create new outfits. Lately, I've been really into pairing my dark wash jeans from Levi's with a graphic tee and my new black boots from Zara. It's such a simple yet chic combo that's perfect for everyday wear.
+10 | I'm actually thinking of treating myself to a new handbag from Coach or Kate Spade soon. I got a gift card to Nordstrom for my birthday, and I've been eyeing their bags for ages. It'll be a nice splurge, and I'm sure I'll get a lot of use out of it.
+@@ stale-2262fbca-16
+0 | I'm looking for some yoga classes in my area, preferably ones that focus on stress relief.
+0 | I've been involved in some charity yoga events in the past, like the one I helped organize last January, which raised over $1,000 through ticket sales and donations, and was attended by over 50 people.
+2 | I'm also interested in learning more about yoga and its benefits.
+6 | I've noticed that I feel more relaxed and centered after practicing yoga. I think it's because it helps me focus on the present moment and let go of worries about the past or future.
+6 | I've been involved in various charity events, like the charity yoga event I helped organize last January, which raised over $1,000 through ticket sales and donations, and was attended by over 50 people.
+@@ stale-2262fbca-17
+0 | I recently received a beautiful ceramic vase from my aunt, who's an avid art collector, and it got me thinking about exploring more local art scenes. The vase is stunning, by the way - it was created by a local artist in her hometown and has these intricate patterns and colors that match my kitchen decor perfectly.
+2 | I'm in the city
+2 | I'm particularly interested in emerging artists
+4 | I've been taking classes at a local studio on Tuesday evenings, but I'm always open to trying new things.
+6 | I've been experimenting with digital art lately, using an app on my iPad. It's been a lot of fun, and I'm thinking of selling my digital art online soon.
+8 | I think I'll start by setting up a portfolio and choosing a platform to sell my digital art.
+10 | I think I'll start by setting up a portfolio on Society6 and Redbubble, as they seem to be popular platforms for emerging artists. I'll also look into Etsy for selling digital downloads.
+@@ stale-2262fbca-27
+0 | I'm planning a trip to Europe in June and I'm trying to pack lightly.
+0 | I started using packing apps, specifically PackPoint, to help me stay organized today.
+4 | I'm thinking of packing a few multipurpose items like a sarong and a portable power bank, but I'm not sure about clothing with built-in UPF protection.
+6 | I was thinking of packing a few dresses that can be easily mixed and matched with my other clothes.
+10 | I'm planning to pack a few dresses that can be easily mixed and matched with my other clothes.

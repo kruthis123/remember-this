@@ -1,0 +1,280 @@
+@@ sharegpt_jUUvPID_0
+@@ sharegpt_4dxAHri_25
+@@ b37a44e4_2
+0 | I'm considering starting a blog about my antique collection
+0 | I recently went to an antique fair with my friend Emma, where we found an incredible vintage diamond necklace from the 1950s - it's one of my favorite pieces now.
+2 | I was thinking of featuring a "piece of the month" section, like you suggested, and my vintage diamond necklace would be a great first feature. It's really a showstopper, with intricate details and a beautiful craftsmanship that still amazes me.
+4 | I think I'll also include some information about the antique fair where I found it, since that's a big part of the story.
+6 | I think I'll also include some information about my friend Emma, who accompanied me to the antique fair. She's an expert in antique jewelry and was instrumental in helping me find the necklace. Her knowledge and expertise really added to the experience, and I think my readers would appreciate hearing about her insights as well.
+8 | I'm thinking of including a section on my blog where I feature other collectors and their stories.
+10 | I was thinking of asking Emma to be one of the first collectors to be featured in this section. She has such a wealth of knowledge about antique jewelry, and her story about how she got into collecting would be really inspiring to my readers.
+@@ b928c6df
+0 | I'm planning a trip to Japan
+4 | I'm interested in visiting Nikko
+6 | I'm interested in visiting the Futarasan Shrine
+@@ 1961100c_1
+0 | I'm trying to learn more about my new Omega Seamaster watch.
+0 | the one I found has a case made of a metal material.
+@@ sharegpt_vWO8y7i_35
+@@ 7374d5b5_1
+0 | I'm thinking of redoing my living room
+0 | I recently checked out Target's new home decor section and picked up a few throw pillows and a vase last week, and I was impressed by their new collection.
+2 | I'm thinking of a modern minimalist look, and I'm planning to use a neutral color palette. My living room is fairly small, around 12x15 feet, and it's a rectangular shape. One of the walls has a large window, and there's a fireplace on another wall.
+4 | I was thinking of getting a sectional sofa, but I'm not sure if it would fit in the room.
+6 | I was thinking of checking out the selection at West Elm or Crate & Barrel. I've heard great things about their furniture and interior design styles.
+6 | I recently checked out Target's new home decor section and picked up a few throw pillows and a vase last week, and I was impressed by their new collection.
+8 | I'm thinking of something sleek and low-profile with a neutral color palette. I want the focus to be on the clean lines and minimalist design.
+10 | I've seen some reclining sectionals that look really comfortable, but I'm not sure if they'd be too bulky for my space.
+@@ sharegpt_BFu6CEC_0
+@@ ultrachat_439188
+@@ e809f0c8_1
+0 | I recently tried a Restorative yoga class, and it was amazing - during the final relaxation pose, the instructor even gave us all a gentle neck and shoulder massage.
+2 | I'm actually thinking of starting a yoga journal to track my progress and reflect on my practice.
+4 | I think I'll definitely include a section for gratitude and reflection in my journal.
+4 | I've been thinking about my experience in that Restorative yoga class, and how the gentle neck and shoulder massage during the final relaxation pose really made a huge difference for me.
+6 | I really like the idea of having a morning routine to start my day on a relaxing note. I think I'll try incorporating some gentle stretches and deep breathing exercises, and maybe even some journaling.
+8 | I think I'll try using lavender oil in my diffuser during my morning routine.
+10 | I was thinking about that Restorative yoga class again, and how the gentle neck and shoulder massage during the final relaxation pose really helped me unwind.
+@@ sharegpt_OLc5cYf_653
+@@ answer_e3892371_1
+0 | I need help setting up automatic backups for my working files.
+2 | I think I'll go with a cloud backup service, probably Google Drive since I already use it for other things.
+4 | I think I'll go ahead with the 100 GB plan, that should be enough for my working files.
+4 | I've been meaning to open up my laptop to upgrade the RAM, but I realized I misplaced the small screwdriver I use for that. I'll need to pick one up next time I'm out.
+6 | I'll probably check out the electronics store near my place, they usually have a variety of tools and accessories.
+8 | I think I've got everything set up for my Google Drive backup.
+10 | I think I've got everything set up for my Google Drive backup now.
+@@ answer_e3892371_2
+0 | I need help setting up automatic backups for my working files.
+2 | I'm leaning towards Backblaze
+2 | I also need to organize my computer bag
+4 | I think I'll go with Backblaze
+4 | I need to open up my laptop to clean the fans soon
+6 | I actually have a spare screwdriver that I picked up when I organized my computer desk a while back, so I'm all set there.
+6 | I think I'll go with the Anker one, it seems like it'll fit nicely in my bag.
+8 | my wireless mouse's freezing issue
+10 | Let me try to reset the mouse using the manufacturer's instructions. If that doesn't work, I'll update the drivers and see if that resolves the issue.
+@@ b45291a9
+0 | I'm planning to paint a new piece inspired by a beach sunset I captured last month.
+2 | I've been meaning to explore more techniques
+4 | I've been following Emily Lyons' work, and I love her use of bold colors and textures.
+6 | I've been taking painting classes at the local art studio for three months now, and I've really been enjoying experimenting with different techniques and styles. I've been trying to dedicate at least 2 hours every weekend to practicing, and I've completed five pieces so far.
+8 | I've been thinking about trying to recreate a scene from my trip to the beach last month, and I think I want to focus on capturing the colors of the sunset. I took some amazing photos of the sunset, and I think that would make for a great painting.
+10 | I think I'll start by sketching out the composition of my painting and deciding on the colors I want to use. I'll probably use a mix of warm and cool colors to capture the mood of the sunset.
+@@ ef69c258
+0 | I'm trying to get more organized with my online activities.
+2 | I think I'll try out Hootsuite Insights.
+2 | I commented on a friend's post about their new puppy last Wednesday morning
+4 | that daily writing prompt account I've been following
+6 | I've been meaning to explore the Content Library feature in Hootsuite.
+6 | the short poems I've been writing in response to the daily prompts
+8 | I think I'll start organizing my poems in the Content Library and see how it goes.
+8 | I remember I commented on a friend's post about their new puppy on Instagram last Wednesday morning.
+10 | I'm going to start using the Content Library to organize my poems and see how it goes.
+@@ sharegpt_e3npOdq_0
+@@ answer_07664d43_1
+0 | I'm thinking of trying out some new recipes this weekend.
+0 | I've been loving Emma's recipes on her channel, I've already tried out two of them.
+2 | The vegan cheesecake sounds interesting, but I've actually already tried that one out. I think I'll give the Chocolate Chia Pudding a shot.
+6 | The Google Pixel 6 looks like a great option, I've been considering it myself after watching Unbox Therapy's review.
+8 | I've been watching a lot of tech review videos lately. I've checked out Unbox Therapy, as I mentioned, and I also enjoy watching reviews from JerryRigEverything and Marques Brownlee.
+10 | I'm excited about the advancements in artificial intelligence and machine learning.
+10 | I've also been following the development of electric vehicles and sustainable energy solutions, which I believe are crucial for the future of our planet.
+10 | I've recently discovered some great channels on history, travel, and ASMR that I've been enjoying in my free time.
+@@ ultrachat_169242
+6 | I'll definitely check those services out and relive some of the most iconic moments in Monday Night Football history.
+10 | I love a good underdog story.
+@@ eb34144a_2
+0 | I've been grilling a lot lately and I want to try something new.
+0 | I had an amazing burger recently with caramelized onions and cheddar cheese - it was definitely my favorite out of the three burgers and two hot dogs I had that day.
+2 | I'm actually thinking of trying out some brisket recipes, I had an amazing one at a BBQ festival a few weeks ago.
+4 | I think I'll start with the basic recipe you provided.
+4 | I've had some experience with grilling burgers and hot dogs, and I've found that caramelized onions really make a big difference in terms of flavor.
+6 | I've been thinking of trying out some new BBQ sauces
+8 | I'm thinking of trying out a BBQ sauce with a honey-brown sugar flavor profile. I've had a similar flavor combination before, like the honey-brown sugar glaze on my cousin's ribs, and it was amazing.
+10 | I had an amazing burger at my uncle's backyard BBQ party a few weeks ago. The burger had caramelized onions and cheddar cheese, and it was definitely my favorite out of the three burgers and two hot dogs I had that day.
+@@ 5934b91f
+0 | I'm trying to plan a trip to Ireland
+0 | I just learned that 3/4 of my ancestry is Irish, which is really cool!
+4 | I'm also interested in learning more about the history of Irish immigration to the US.
+6 | I've been reading a book about the experiences of Irish immigrants during the potato famine, and it's really opened my eyes to the struggles that my ancestors must have faced. I'm planning to visit the Irish American Museum when I'm in New York City next month.
+8 | I'm really looking forward to visiting the Ellis Island Immigration Museum.
+8 | I'm also planning to take a walk across the Brooklyn Bridge for some great city views.
+10 | I'm actually thinking of hosting a traditional Irish dinner party soon
+@@ 5754046b
+0 | I'm thinking of planning a family trip to the beach house this summer.
+2 | I'm thinking of going to the Outer Banks in North Carolina. We usually go there during the summer, and my niece is really excited since she's finally old enough to appreciate the beach. She just turned 5, and I think it'll be a blast to have her running around with her cousins.
+4 | I'm thinking of staying in Nags Head. We need a house with 3-4 bedrooms and 2-3 bathrooms. We want a private pool and a game room would be great. We're open to oceanfront or sound-side locations, but we'd prefer something within walking distance to the beach.
+8 | I think we'd be happy with a semi-oceanfront property, as long as it's still within walking distance to the beach.
+10 | I think we'd be really happy with the Coastal Cottage.
+@@ 0060e708
+0 | I'm thinking of adding some live plants to my 20-gallon tank
+0 | a community tank with neon tetras, rasboras, and corydoras catfish
+2 | I'm also considering getting a fertilizer for my plants.
+10 | I've been thinking about getting a CO2 system for my tank, but I'm not sure if it's worth the investment.
+@@ ultrachat_467365
+4 | I'm considering relocating my own business to the area.
+@@ answer_07664d43_2
+0 | I've been thinking of planning a trip abroad soon.
+2 | I'm actually thinking of visiting Europe, maybe Spain or Italy.
+2 | I've been trying out some new recipes lately
+2 | I've tried out 3 of Emma's recipes so far, and they're all amazing!
+4 | I'm really interested in trying out more vegan restaurants.
+6 | I think I'll look into the cooking classes in Barcelona and Rome.
+6 | I'd like to stay in a central location to make it easy to get to the cooking classes and explore the cities.
+8 | I'm planning to spend around 5-7 days in Barcelona and Rome, so I think I'll book accommodations for that duration.
+10 | I think I'll take a taxi or ride-hailing service if I have a lot of ingredients and equipment to carry.
+@@ sharegpt_mMdyu3t_0
+@@ 0a1a7fbd_2
+0 | I've been doing a lot more biking lately, especially on the weekends, and my old ones are getting worn out. I've been thinking about getting some new biking gloves, but I haven't made a purchase yet.
+2 | I'm interested in the Pearl Izumi Select Gloves.
+6 | I've been doing a lot more biking lately, especially on the weekends. I've been thinking about getting some new biking gloves, but I haven't made a purchase yet. I'm also concerned about the sizing.
+8 | I think I'll try to find a local bike shop that carries the Pearl Izumi Select Gloves so I can try them on before buying.
+10 | I'm actually thinking of getting a pair of gloves that match my bike's color scheme, which is a dark blue and silver combo.
+@@ sharegpt_3xwFUFc_9
+@@ answer_c65042d7_3
+0 | I've got an anacharis and a java moss, but I'm interested in adding some more variety.
+2 | I'm interested in the Amazon Swords and the Water Wisteria for my community tank.
+4 | I've been using API CO2 booster, but I'm not sure if it's suitable for them.
+6 | I've been reading about iron deficiency in aquatic plants and I'm not sure if I'm providing enough iron for my plants.
+8 | my Amazon Swords and Water Wisteria
+10 | I've also been taking care of a small 1-gallon tank that I set up for a friend's kid, which has a few guppies and some plants.
+@@ sharegpt_HJPJneT_14
+8 | I am a solicitor and construction lawyer with more than 10 years of experience specialising in construction law. I regularly advise homeowners and builders regarding their contractual and legal rights. I represent homeowners and builders in NSW, Australia as well as all courts of competent jurisdiction.
+@@ sharegpt_yBVQLaX_15
+@@ 09f2c6c5
+0 | I'm looking for some inspiration for a volunteer opportunity.
+0 | I just got back from a lovely Easter Sunday service at my church, which reminded me of the importance of helping others.
+2 | I'm particularly drawn to the idea of volunteering at a food bank or pantry.
+2 | I was thinking about the Lenten reflection series I attended at my church, where we explored the themes of sacrifice and gratitude - it really made me reflect on my own values and priorities.
+4 | I think I'll start by contacting a local food bank to see what their needs are and get a better understanding of how I can help. I've also been thinking about my church's Easter egg hunt for kids, which was a lot of fun - maybe I could organize a food drive around that event next year.
+6 | I'll ask the food bank about their needs and see if they have any specific guidelines for organizing a food drive. And I'll definitely consider making the food drive an annual part of our church's Easter celebration.
+6 | our Easter Sunday service was on April 17th, and it was a beautiful service with a lot of hymns and prayers. It really felt like a special day of renewal and forgiveness.
+8 | I'd like to ask the food bank about their storage capacity and logistics for handling large donations.
+10 | I think I'll also ask if they have any specific goals or targets they're trying to reach
+@@ answer_c65042d7_2
+0 | I'm having some issues with high nitrite levels in my tank. I've been doing partial water changes, but I'm not sure if I'm doing it correctly.
+0 | I've had some experience with aquariums - I have a 5-gallon tank with a solitary betta fish named Finley, which I got from my cousin.
+4 | I've been learning about aquarium keeping for about 6 months now, and I've had some experience with cycling a tank. My old tank was a 5-gallon one that I got from my cousin, and I kept a solitary betta fish named Finley. I've since set up a new 20-gallon community tank, and I want to make sure I'm doing everything right.
+8 | I've been thinking about the nitrogen cycle and how it affects my tank. Since I've had experience with a 5-gallon tank and now have a 20-gallon community tank, I'm wondering if I can use some of the beneficial bacteria from my old tank to seed the new one.
+10 | I'm thinking about setting up a separate quarantine tank for my new fish before introducing them to my main tank.
+@@ a95bedca
+0 | I'm planning a birthday party for my niece and I'm thinking of hosting it at a museum.
+4 | I'm in New York City.
+6 | I'm actually thinking of hosting the party at the Children's Museum on the Upper West Side.
+6 | my niece's birthday, which is in late March
+8 | I was at the Natural History Museum just last weekend, and I saw the new T-Rex skeleton display. It was so impressive!
+10 | I'm thinking of having the party on a Saturday, and I want to make sure we have enough time for all the activities.
+@@ sharegpt_J1Y5jCn_0
+@@ answer_c65042d7_1
+0 | I'm having some issues with the nitrite levels in my tank. I've been doing partial water changes, but I'm not sure if I'm doing it correctly.
+0 | I've finally set up my 20-gallon freshwater community tank, which I've named "Amazonia", and it's been doing well so far.
+2 | I've been experimenting with different fish foods
+2 | Amazonia, which has neon tetras, harlequin rasboras, and platies.
+4 | I've been noticing some algae growth on the glass walls of Amazonia.
+6 | I've been thinking of adding some more plants to Amazonia
+8 | I'm thinking of getting some driftwood for Amazonia to create some hiding places and visual interest.
+10 | my java moss in Amazonia
+@@ a5ccea48_1
+0 | I've been trying to switch to more sustainable products, and I just discovered a brand that offers facial creams and serums in recyclable glass jars and has a "return and recycle" program for their packaging. I'm hoping to find a sunscreen brand with similar values.
+4 | I'll definitely look out for those certifications when shopping for skincare products.
+4 | I've been trying to find a good exfoliating scrub that's eco-friendly and gentle on my skin.
+6 | I've been wanting to try a konjac sponge exfoliant, so I'll definitely look into that.
+8 | I've been really impressed with the brand I recently discovered that offers facial creams and serums in recyclable glass jars and has a "return and recycle" program for their packaging.
+10 | I've been really focused on reducing my waste and carbon footprint lately
+@@ c37d1365_1
+0 | I'm trying to get more organized with my social media usage.
+0 | I remember engaging with Emma Chamberlain's post on Instagram around 9 pm on a Tuesday evening, right before I went to bed.
+2 | I remember spending some time on Facebook on a Sunday afternoon, around 3 pm, engaging in a discussion about Stranger Things in a fan group.
+4 | I also responded to a post from an old high school friend, Rachel, who had just announced her engagement on Facebook, around lunchtime on a Thursday.
+6 | I also got into a debate with someone on Reddit about a week ago, regarding a post about climate change. I had commented on the original post, sharing some statistics about carbon emissions, and someone responded with a skeptical remark. We went back and forth for a bit, but eventually, I decided to just agree to disagree and move on. That was on a Wednesday evening, around 8 pm, when I was taking a break from studying.
+8 | I also remember responding to a thread from a CNN reporter about the recent protests in Hong Kong on Twitter, sharing my thoughts on the situation. That was on a Saturday morning, around 10 am, when I was sipping coffee and catching up on the news.
+10 | I also remember commenting on a beautiful photo from a nature photography account, @wildflowerwanderer, on Instagram about two weeks ago. The photo was of a stunning sunset over a mountain range, and I just had to express my admiration for the shot. That was on a Friday evening, around 7 pm, when I was unwinding after a long week.
+@@ fa0fa74d_2
+0 | I'm considering applying to the annual craft fair at the convention center, but I'm not sure if I'm ready for that level of commitment.
+0 | I've had some experience with smaller events, like the seasonal artisan fair at the community center, where I made around $150 in sales and got some great feedback from customers.
+2 | I've had some experience with smaller events like the seasonal artisan fair, where I shared a booth with a friend and we each made around $150 in sales.
+4 | I think I need to focus on refining my products and pricing strategy before applying to the convention center event. I've been getting good feedback from customers at the smaller events, but I want to make sure I'm offering the right products at the right prices to appeal to a broader audience.
+6 | I've been thinking about my pricing strategy and I want to make sure I'm competitive in the market. At the seasonal artisan fair, I sold around $150 worth of products and got some great feedback from customers. I'm considering offering discounts or promotions to attract more customers, but I'm not sure if that's the right approach.
+8 | I think I need to focus on calculating my costs and understanding my target market better. I want to make sure I'm pricing my products competitively while also ensuring I'm making a profit.
+10 | I think I need to focus on tracking my expenses and staying organized. I've been using a spreadsheet to track my sales and expenses, but I think I need to break it down further to get a more accurate picture of my costs.
+@@ ultrachat_30883
+2 | I've never used essential oils before.
+@@ ultrachat_186558
+@@ sharegpt_bTA2i3p_0
+@@ ultrachat_463810
+@@ f81461b5
+0 | I'm planning a trip to the Pacific Northwest
+4 | I actually posted a review of "The Nightingale" in a Facebook group, and it sparked a lively debate about the historical accuracy of the novel.
+4 | I recently shared an article about it in a LinkedIn group and it got a lot of attention.
+6 | I recently won a giveaway for a Gordon Ramsay cookbook and I'm excited to try out some new recipes.
+8 | I'm actually part of a Facebook group called "Foodie Frenzy" where we share recipes and cooking tips. I've been sharing some of my own recipes, and I even got featured on the group's page for my chicken parmesan recipe!
+10 | I'm actually part of several Facebook groups, including "Book Lovers" where I posted a review of "The Nightingale" by Kristin Hannah.
+@@ answer_6efce493_1
+0 | I'm trying to fuel my body better for my sports activities, especially after that 5K charity run I did on February 20th. I carb-loaded with spaghetti the day before, which seemed to help.
+2 | I'm also playing in a recreational indoor soccer league, and I've scored 3 goals so far.
+4 | I've also been working on my passing game in soccer, which has improved significantly over the past few weeks.
+6 | I've also been playing tennis with my neighbor every Sunday morning, and I've been working on my backhand, which has always been a weak spot for me.
+8 | I'm thinking of trying out some new sports drinks to help with my hydration and electrolyte balance during my soccer and tennis games.
+10 | I'm also considering trying out some sports bars as a convenient snack during my soccer and tennis games.
+@@ ultrachat_233996
+2 | I love how Björk incorporates her Icelandic heritage into her music and fashion. It adds a unique and captivating aspect to everything she does.
+4 | I think it's a great example of how she incorporates her Icelandic influence into her music in a unique and beautiful way.
+@@ sharegpt_Eq2mGe9_0
+@@ answer_6efce493_2
+0 | I'm looking to find a new pair of running shoes. I've been doing a lot of running lately, especially with the 5K charity run I participated in last month.
+0 | someone who's been doing 3 runs a week with increasing distances
+0 | I've also been playing indoor soccer with some colleagues from work, and I've had several goals in the league so far.
+2 | I think I'll try out the Brooks Ghost, I've heard great things about them.
+2 | I've had some issues with them in the past, especially when I increased my running distance.
+6 | I'll definitely start incorporating those exercises into my routine.
+6 | I've been playing indoor soccer with my colleagues from work and I've had two assists in the league so far.
+8 | I'll definitely work on my passing game and try to incorporate some of those exercises into my practice.
+10 | I think I'll try to incorporate some of these stretches into my routine, especially after my soccer games.
+10 | I've been using a fitness app to track my workouts and progress, but I'm always looking for new ways to stay motivated and engaged.
+@@ 29e283f4_1
+0 | I'm planning a 10K run this weekend
+0 | I've been using my new Asics running shoes that I bought on February 10th, and they've been feeling great so far.
+2 | I've been tracking my runs with my Garmin Forerunner 245, and it's been helpful in monitoring my pace and distance.
+4 | I've been using my Garmin Forerunner 245 to track my runs, and it's been helpful in monitoring my pace and distance. I've had it for about 6 months now, and the battery life has been surprisingly good - I only need to charge it every 5-7 days.
+6 | I've been impressed with the moisture-wicking socks I bought from Dicks Sporting Goods around the same time I got my Asics running shoes. They've held up really well to repeated washing and have been comfortable during my runs.
+8 | I've been thinking about getting back into swimming laps, and I recently picked up a new pair of goggles from Speedo (but that's a different story).
+8 | I've had some issues with them in the past, and I want to make sure I'm prepared for my upcoming 10K.
+10 | I'm planning to do some hill repeats to improve my running efficiency and endurance.
+@@ 723ecbb4_1
+0 | I'm looking for some deals on TVs. I was thinking of getting a soundbar to go with my new 40-inch TV, which I got for a steal - the original price was $400 at Best Buy
+2 | I'm interested in the Yamaha YAS-209.
+6 | I'm still interested in soundbars, but I also want to explore some TV deals.
+@@ ultrachat_157934
+6 | I had actually heard of Jerusalem and Mecca
+@@ answer_766ab8da_1
+0 | I'm trying to find some new TV shows to watch on Netflix.
+2 | I've got a pretty long to-watch list right now, with 20 titles waiting to be checked off.
+4 | I think I'll give "The Haunting of Hill House" a shot. I've been in the mood for a horror series lately, and it sounds like it's more focused on storytelling than just jump scares. I'll try to fit it in around my other watches, maybe watch an episode or two a week.
+6 | I think I'll have to check out "The OA" sometime, but for now, I'll focus on "The Haunting of Hill House". I do enjoy complex, atmospheric shows, but I also appreciate a good balance between character development and plot progression.
+8 | I'm thinking of exploring more historical dramas like "The Crown".
+8 | I've heard good things about "Victoria" and "The Last Kingdom"
+10 | I think I'll start with "Victoria" and "The Last Kingdom", since I've already heard good things about them. I'll add the others to my watchlist for later.
+@@ ultrachat_40253
+6 | none of those activities really sound appealing to me.
+8 | I really don't have the time or energy for any of these activities.
+10 | I still don't think I have the motivation to make any changes to my routine.
+12 | I really don't care about improving my fitness right now.
+@@ ultrachat_105306
+@@ 40d74f35_2
+0 | I'm trying to figure out why my tomatoes are growing so well. I've been watering and fertilizing them regularly, but I think it's also because of the soil. In addition to the nutrient-rich soil, I also added a natural substance that helps to improve the soil's structure and fertility.
+2 | I'm also considering adding some companion plants to my tomatoes to help with pest control and growth.
+4 | I'll definitely consider adding some of those companion plants to my garden.
+8 | I've also been thinking about building a cold frame to extend the growing season and get a head start on spring planting.
+10 | I'm thinking of building a cold frame with a sloping top and a hinged lid, similar to the New England cold frame design. I want to use recycled materials whenever possible, so I'll look for reclaimed wood or repurposed materials for the frame.
+@@ ultrachat_411499
+6 | I've been wanting to explore more of Nigeria's music scene
+@@ sharegpt_xLjgprT_0
+@@ answer_766ab8da_2
+0 | I just finished binge-watching "The Crown" and loved it.
+2 | I've been meaning to watch "Victoria" anyway.
+2 | I've got a lot of titles on my to-watch list, currently 25, and I'm always looking to add more.
+6 | I'm particularly interested in "Schindler's List" and "12 Years a Slave" because they deal with such important and disturbing periods in history.
+8 | I'm definitely going to add "Amistad" and "Hotel Rwanda" to my to-watch list.
+8 | I'm interested in learning more about these topics and staying informed about current issues.
+10 | I've got 25 titles on it right now, and it's getting a bit hard to keep track of.

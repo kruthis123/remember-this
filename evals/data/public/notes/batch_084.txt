@@ -1,0 +1,256 @@
+@@ 3929e6cc_1
+0 | I've been selling my homemade jam and candles at local markets, and I'm not sure if I should adjust my prices for a bigger event.
+0 | I recently attended the Local Artisan Market at the park and was impressed by the variety of vendors selling everything from handmade jewelry to artisanal cheeses.
+2 | I've been thinking about offering a bundle deal for my jam and candles, like a "Sweet and Bright" package.
+4 | I'm thinking of promoting my bundle deal through social media before the event.
+6 | I'm also thinking of sharing some behind-the-scenes content on my Instagram story, like sneak peeks of my products and booth setup.
+8 | I'm thinking of sharing some tips and tricks I learned from the Local Artisan Market at the park, where I met some other vendors who shared valuable advice on marketing and pricing strategies.
+10 | I think I'll share a post on my Instagram feed about the tips and tricks I learned from the Local Artisan Market, and then create a series of Instagram Stories that dive deeper into each topic. I'll use relevant hashtags and tag some of the vendors I met at the market to encourage engagement and reach a wider audience.
+@@ cad5dca8_2
+0 | I'm planning to get a gift for my sister again
+0 | She loves to read
+2 | Her favorite author is actually the same one I got a book from for my mom's birthday, I also got her a book by her favorite author from a bookstore, which cost around $20. I think my sister would love something similar. She mostly reads romance novels.
+6 | I can tell you that it's a romance novel by her favorite author, and I got it from a bookstore, which cost around $20.
+@@ 09d021e7_2
+0 | I'm trying to decide on a new TV. I've been doing some research and narrowed it down to the Samsung QN90A or the LG OLED C1.
+0 | I've been really enjoying my new laptop, a Lenovo Yoga 7i that I bought for $800 to replace my old desktop computer. It's been great to have more flexibility to work from different rooms in the house.
+2 | I've been having some issues with my Ring doorbell camera lately. It's been malfunctioning and not sending notifications to my phone when someone presses the doorbell or when it detects motion. I've tried restarting it and checking the settings, but the problem persists.
+4 | I've also been having some issues with my internet connection lately, especially when I'm using my laptop in different rooms of the house. I recently upgraded my router to a TP-Link Archer AX50, which has improved the internet speed and coverage. But I'm still experiencing some occasional drops in connectivity.
+6 | I've also been thinking about upgrading my TV to a 4K model, and I'm considering the Samsung QN90A or the LG OLED C1.
+6 | I'm an avid gamer.
+8 | I've been thinking about getting a password manager to generate and store unique, strong passwords for all of my online accounts.
+@@ acbc1954
+0 | I've been experimenting with Neapolitan-style pizza and want to try some traditional combinations.
+4 | I've been experimenting with different types of curry paste and coconut milk brands.
+6 | I've been meaning to try making Massaman curry with beef and vegetables for my next dinner party.
+10 | I'm thinking of trying out a new Indian recipe, maybe a chana masala or a saag paneer.
+@@ sharegpt_a4rfTHu_11
+@@ answer_8c64ce26_1
+0 | I'm looking for some new running shoes. I just finished a 5K run with a personal best time of 27 minutes and 42 seconds at the Midsummer 5K Run, and I think it's time to upgrade my gear.
+4 | I tend to land midfoot when I run, so I think the Vaporfly might be a good fit for me.
+8 | I'm planning to use the Vaporfly Next% for my speed workouts and shorter races, but I'll need a more durable shoe for my regular training runs.
+8 | my weekly mileage of around 60-70 miles
+10 | I'm thinking of getting the Brooks Ghost
+@@ ultrachat_442096
+6 | I'd love to try it out next time I visit the museum.
+@@ sharegpt_i33zh1e_15
+@@ answer_8c64ce26_3
+0 | I will participate in the company's annual charity soccer tournament today, and I want to make sure I'm taking care of myself.
+@@ 9dac9e37_1
+0 | I'm trying to organize a social event
+0 | I'm thinking of having a mix of group activities and one-on-one conversations.
+0 | I've noticed that I tend to have more female friends online - I have around 500 friends on Facebook, and I'm pretty active on the platform.
+2 | I think it would be great if I could have a mix of both male and female instructors to lead the sessions.
+4 | Since I'm pretty active on Facebook, I was thinking of also creating an event page and posting about the need for instructors or facilitators.
+6 | I'll create the event page and post about the need for instructors or facilitators. I'll also make sure to include all the necessary details and use relevant hashtags to reach a wider audience. Since I have around 500 friends on Facebook, I'm hoping to get some good responses.
+8 | I'll create the event page and post about the need for instructors or facilitators, and make sure to include all the necessary details and incentives. I'll also encourage my friends to share the post and reach out to their networks. Since I have a strong online presence, I'm hoping to get some good responses. With 500 friends on Facebook, I'm confident that I can find the right instructors or facilitators for my event.
+@@ ultrachat_546836
+6 | I'm still not convinced that getting an MBA is worth the cost. I feel like I could learn everything I need to know on the job and work my way up just fine. Plus, I really don't want to take on all that debt.
+8 | I'm not sure if I want to commit to a full MBA program, but I still want to gain some specific skills and knowledge to help me in my professional life.
+10 | I like the idea of online courses, but I'm worried that taking an online course won't be as valuable or respected as a full MBA degree.
+@@ sharegpt_cUXo8S0_0
+@@ sharegpt_wI25YHq_5
+@@ ultrachat_339274
+@@ 85d6d348
+6 | I've been doing a lot of running lately, so I think I need a shoe that provides good support and cushioning.
+8 | I'm thinking about getting a new tennis racket.
+10 | I'm looking for a racket that provides more power and spin. I've been playing with Coach Thompson for a few weeks now, and I think I'm ready for a racket that can help me take my game to the next level.
+@@ ultrachat_509114
+@@ sharegpt_VbIxRWJ_33
+@@ ultrachat_423979
+2 | I'm especially interested in building a community around my brand.
+6 | I think I'll start with a webinar to share some insights into my industry.
+10 | I'm definitely going to try incorporating visuals in my webinar.
+@@ answer_c19bd2bf_1
+0 | I'm trying to plan my next grocery trip
+0 | I've just downloaded Ibotta, a cashback app that gives you rebates on certain grocery items, and I want to make sure I get the most out of it.
+2 | I don't have any dietary restrictions or preferences, and I'm the only one in my household. I usually buy a mix of everything, like fresh produce, meat, dairy, canned goods, and snacks. I don't have a preferred store, but I do try to shop at places that offer cashback through Ibotta. I've been eyeing that rebate on eggs, so I'll probably prioritize that.
+4 | I'm also thinking of trying to reduce my plastic usage
+6 | I've been carrying reusable bags with me whenever I go shopping, and it's become a habit now. I feel good about not contributing to the plastic waste.
+8 | I was thinking of trying out a new grocery delivery service, something similar to FreshToDoor, which I tried a few weeks ago.
+10 | I'm thinking of trying out Thrive Market, as I've been trying to incorporate more organic and natural products into my diet.
+@@ ultrachat_380489
+6 | I've always been curious about meditation and spirituality.
+@@ 20dbd145_1
+0 | I'm attending a birthday party for my friend's kid today, and I want to bring something sweet.
+2 | I think I'll go with the Rainbow Cupcakes.
+4 | I think I'll use gel food coloring to make the colors more vibrant.
+6 | I think the birthday kid is around 5 years old, and the party theme is just a general kids' party with games and fun activities. There isn't a specific theme or character, but I know the party colors are bright and cheerful.
+8 | I think I'll go with the Rainbow Swirl design.
+@@ d4a1d883_3
+0 | I'm looking for some inspiration for my own one-act play I'm writing. I was just helping out backstage at a children's theater production of The Jungle Book last weekend and saw how much work goes into costume changes, so I'm thinking of incorporating some fun and quick costume changes into my script.
+2 | I'm thinking of incorporating some technical aspects I learned from helping out backstage at The Jungle Book into my play, like using lighting or sound effects to enhance the mood and atmosphere.
+4 | I'm thinking of setting my play in a high school and I want to use lighting to create a sense of unease or tension in certain scenes.
+6 | I'm thinking of incorporating some of the technical aspects I learned from helping out backstage at The Jungle Book into my play, like using lighting to create a sense of unease or tension. I also want to explore the idea of characters changing personas or identities
+8 | I'm thinking of incorporating some of the technical aspects I learned from helping out backstage at The Jungle Book into my play, like using lighting and costume design to create a sense of unease or tension. I also want to explore the idea of characters changing personas or identities
+10 | I'm thinking of setting my play in a high school and I want to use sound design to create a sense of unease or tension in certain scenes.
+@@ sharegpt_hV2NEYj_2
+@@ answer_e28c1f0d_1
+0 | I'm thinking of planning a longer bike ride this weekend, maybe around 60 miles or so.
+0 | I finally got around to fixing that flat tire on my mountain bike today - replaced the inner tube, cleaned the chain, and it's been running smoothly.
+2 | I think I'll try out MapMyRide to find a route that suits my needs.
+2 | I've been meaning to take my road bike in for a maintenance check, the brakes have been feeling a bit spongy lately and I don't want to risk any accidents.
+4 | I'm thinking of upgrading my road bike's pedals to clipless pedals.
+6 | I've been doing some research and think I've found a good option - the Shimano Ultegra pedals seem to get great reviews. I'll need to order them online and install them myself, which might be a bit of a challenge, but I'm up for the task.
+8 | I think I'll be able to handle the installation myself
+@@ 642d1256
+0 | I'm planning a surprise party for my brother's birthday
+0 | He loves sports
+2 | I like the Sports Stadium Party idea.
+4 | I'm thinking of inviting my sister-in-law and her baby boy to the party.
+6 | Since baby Ethan is 7 weeks old, I think it's a good time for them to attend. My sister-in-law has been doing well and I'm sure she'd love to get out of the house and socialize. Plus, it'll be great for my brother to spend some quality time with his family on his birthday.
+8 | I was thinking of having a small gift table with some sports-themed gifts for my brother, but I also want to have something for my sister-in-law and baby Ethan.
+10 | I think I'll go with a personalized gift for my sister-in-law, like a customized necklace with baby Ethan's name or initials. And for baby Ethan, I'll choose a soft and cuddly plush toy or a set of adorable baby clothes. That way, they both feel special and included in the celebration.
+@@ d4439279_2
+0 | I recently inherited a piece of land in the countryside and I'm not sure where to start with the upkeep. I also needed to evaluate the state of the surrounding land, including the overgrown gardens, to determine the necessary repairs and maintenance.
+4 | I'm thinking of selling the adjacent plot of land that's been lying vacant for years.
+6 | I'm thinking of getting a professional appraiser to evaluate the land, but I'm not sure how to find one.
+10 | I think I'll start by gathering all the necessary documents and information about the property, including the deed, survey map, and any existing infrastructure. I'll also research the local market and gather data on recent sales of similar properties in the area. Additionally, I'll make a list of questions to ask the appraiser, such as their experience with land valuation and their methodology for determining value. Finally, I'll ask them about their timeline and fees for the appraisal.
+@@ a459d477
+0 | I've been thinking about getting a new coffee table for my living room.
+2 | I'm also considering getting a rug for my dining room.
+4 | I've been rearranging some furniture lately and I recently assembled a bookshelf that took me about 4 hours to put together.
+6 | I'm actually thinking of tackling that wobbly kitchen island this weekend.
+8 | I've also been using my exercise bike regularly, trying to ride it for at least 30 minutes, three times a week.
+10 | I've been thinking about organizing my garage since I got rid of my old sofa bed.
+@@ 76e56e2c_1
+0 | I'm looking to replace a table lamp in my bedroom with a floor lamp. I've already picked one out from IKEA
+0 | I think it was around mid-June when I first started noticing that the light was too harsh and was disrupting my sleep, so I'm looking for something that'll be gentler on my eyes.
+2 | I think I'll go with the IKEA LEDARE LED bulb. I've heard good things about their products.
+2 | I've been using a table lamp with a wonky switch, and I'd like to replace it with something better.
+4 | I'm thinking of getting a floor lamp with a USB port so I can charge my phone or tablet while I'm reading.
+6 | I've been thinking about getting smart light bulbs for my home office
+8 | I'm looking into smart bulbs for my home office, but I've been experimenting with different light bulbs in my living room lately. I had switched to some warmer-toned bulbs that I picked up at Home Depot, and I think they make the room feel cozier.
+10 | I'm thinking of getting a smart plug to control my floor lamp in my bedroom, so I can turn it on and off remotely.
+@@ ultrachat_470452
+@@ ultrachat_84872
+6 | I'm also concerned about my smartphone being vulnerable to cyber-attacks.
+@@ ultrachat_479415
+@@ sharegpt_CdnyHep_0
+@@ aee32463_1
+0 | I'm planning to plant some warm-season crops soon
+0 | I spent 4 hours on Saturday tilling the soil and preparing the beds for the warmer weather, adding a 2-inch layer of compost to the entire garden.
+2 | I didn't think about checking the soil pH, I'll definitely do that.
+4 | Since I've already added compost to the entire garden, I'm thinking of interspersing some marigolds and nasturtiums among my vegetables to deter pests.
+6 | I was thinking of planting my zucchini and eggplants near each other since they're both warm-season crops, but I'm worried about overcrowding.
+6 | I spent 4 hours on Saturday tilling the soil and preparing the beds for the warmer weather, and I added a 2-inch layer of compost to the entire garden.
+8 | I think I'll plant the zucchini and eggplants together, but I'll make sure to provide enough space between them and use a trellis to support the eggplants.
+10 | I've been thinking about using a cold frame to harden off my seedlings before transplanting them outside.
+10 | on Saturday, I spent 4 hours tilling the soil and preparing the beds for the warmer weather, and I added a 2-inch layer of compost to the entire garden.
+@@ answer_e28c1f0d_2
+0 | I'm thinking of scheduling a maintenance check for my road bike at the local bike shop, but I'm also considering upgrading my pedals to clipless pedals first.
+0 | I decided to upgrade my road bike's pedals to clipless pedals today, specifically the Shimano Ultegra pedals.
+2 | I'm also concerned about the brakes on my road bike feeling a bit spongy lately
+6 | I've been noticing some skipping and hesitation when shifting gears lately.
+8 | I want to make sure my tires are properly inflated for the new clipless pedals.
+10 | I'd like to ask the mechanic to also check the quick releases and bolts on my bike to make sure they're tightened properly.
+@@ c12d5181_3
+0 | I'm planning to make a dessert for a family dinner tonight, something special to celebrate a big milestone. We have a big family dinner to celebrate Lily's official adoption day today, so I want it to be extra special.
+2 | I think I'll go with the ice cream sundae bar
+4 | I think I'll have about 15-20 people at the dinner, so I'll make sure to have plenty of ice cream and toppings.
+6 | I think I'll use a combination of these tips to keep the ice cream from melting.
+8 | I think I'll go with the slideshow idea, it's a great way to showcase her journey and growth since she joined our family. I'll make sure to include pictures from the day she arrived, special milestones, and fun moments we've shared together. I'll also add some heartfelt captions to make it extra special.
+10 | I'm so excited to create a slideshow for Lily's adoption day celebration!
+@@ sharegpt_snBuhsf_0
+@@ ultrachat_55159
+@@ ultrachat_502328
+@@ ultrachat_136119
+6 | I'm in the mood for a morally ambiguous story.
+8 | I love morally ambiguous stories.
+@@ ultrachat_150948
+@@ 50904946_2
+0 | I'm planning a fishing trip to Wisconsin
+0 | I just got back from a trip there with my buddies Tom and Alex on August 15th and we had a blast, caught 12 fish including some nice bass and walleye.
+2 | I've had some success with a silver spinnerbait recently, but I'm looking to expand my arsenal.
+4 | I've had some success with silver spinnerbaits
+4 | the Milwaukee Harbor area, where I caught some nice bass with Tom and Alex last month
+6 | I'll definitely give jigs a try in the Milwaukee Harbor area.
+8 | I've been thinking about trying out a fly rod for bass fishing. I've had some experience with fly fishing for trout, but I'm not sure if the same techniques would work for bass.
+10 | I've been thinking about trying out a fly rod for bass fishing. I've had some experience with fly fishing for trout, but I'm not sure if the same techniques would work for bass.
+@@ ultrachat_473867
+4 | I want to decorate my living room with succulents
+@@ sharegpt_HFak2gI_0
+@@ answer_e28c1f0e_1
+0 | I'm thinking of planning a longer bike ride this weekend, maybe around 60 miles or so.
+0 | I finally got around to fixing that flat tire on my mountain bike today - replaced the inner tube, cleaned the chain, and it's been running smoothly.
+2 | I think I'll try out MapMyRide to find a route that suits my needs.
+2 | I've been meaning to take my road bike in for a maintenance check, the brakes have been feeling a bit spongy lately and I don't want to risk any accidents.
+4 | I'm thinking of upgrading my road bike's pedals to clipless pedals.
+6 | I've been doing some research and think I've found a good option - the Shimano Ultegra pedals seem to get great reviews. I'll need to order them online and install them myself, which might be a bit of a challenge, but I'm up for the task.
+8 | I think I'll be able to handle the installation myself
+8 | I just fixed the flat tire on my mountain bike a few weeks ago. Replaced the inner tube, cleaned the chain, and it's been running smoothly ever since.
+@@ answer_e28c1f0e_2
+0 | I'm thinking of scheduling a maintenance check for my road bike at the local bike shop, but I'm also considering upgrading my pedals to clipless pedals first.
+0 | I decided to upgrade my road bike's pedals to clipless pedals today, specifically the Shimano Ultegra pedals.
+2 | I'm also concerned about the brakes on my road bike feeling a bit spongy lately
+6 | I've been noticing some skipping and hesitation when shifting gears lately.
+8 | I want to make sure my tires are properly inflated for the new clipless pedals.
+10 | I'd like to ask the mechanic to also check the quick releases and bolts on my bike to make sure they're tightened properly.
+@@ 068ba24d
+0 | I'm trying to plan a workout playlist for my spin class on Thursday.
+2 | I've been doing a 30-minute yoga session at home before heading to the gym.
+4 | I've been doing yoga since the beginning of the year, and it's been really helpful in preparing me for my gym routine.
+6 | I've been doing vinyasa flow yoga, which I find really helps with my flexibility and balance. I enjoy the physical challenge of it, as well as the mental calm it brings me. I've noticed that it's helped me with my overall endurance, especially during my spin classes.
+8 | I actually started doing yoga on January 2nd, and it's been a game-changer for my fitness routine. I've been doing it consistently for about 4 weeks now, and I can already see the improvements it's made in my overall fitness and endurance.
+10 | I've definitely noticed improvements in my overall strength and endurance, especially in my upper body. I've been doing a lot of bicep curls and tricep dips, and I can now lift 15-pound dumbbells with ease. Additionally, I've seen improvements in my spin class performance, and I'm able to sustain a high intensity for longer periods.
+@@ sharegpt_YblmreD_53
+@@ answer_e3aa84c4_2
+0 | I'm planning a trip to Japan in May
+0 | I just got back from a bus ride to attend a friend's wedding today, so I'm a bit tired but excited to start planning my next trip!
+2 | I'm planning to take the train to Narita airport for my Japan trip.
+4 | I've taken a lot of buses lately for shorter distances, and I've noticed it's a more eco-friendly option.
+6 | I've been trying to reduce my carbon footprint, and it's good to know that my upcoming trip to Japan will have a lower impact on the environment.
+8 | I'll definitely make sure to add some of these to my itinerary.
+8 | I'll be taking the train to Narita Airport
+@@ b76006cb_3
+0 | I'm planning a trip to Japan in March
+0 | I'm really excited for this trip, it's been a while since I had a break from the city, my last one was a quick 3-day getaway to San Diego with some friends in January, and I'm ready for another adventure!
+2 | I loved the beach in La Jolla, it was so relaxing! We also had a great time exploring the Gaslamp Quarter, there were so many cool bars and restaurants.
+2 | I'm really interested in trying some traditional Japanese BBQ
+4 | I think I'll look into other options for yakiniku, I don't want to break the bank.
+6 | I'm thinking of trying Totto Ramen in Meguro, I've heard great things about it.
+8 | I might want to try Ramen Nagi in Shinjuku instead.
+10 | I'm thinking of purchasing a Japan Rail Pass for my trip to Japan in March.
+@@ b76a71b9_2
+0 | I'm planning a trip to Atlanta for Easter
+2 | I'm actually flying into Atlanta on April 10th, and I'm looking forward to trying out some of these restaurants.
+2 | I opted to pay an extra $30 to choose my seat for the flight, which is 14A on the way there and 17C on the way back.
+4 | I'm also considering using my United miles to book a flight to Hawaii later this year.
+6 | I've been considering upgrading to a higher tier on United's loyalty program, Premier Gold, which would give me more perks like extra baggage allowance and priority check-in.
+6 | I've got the credit card that gives me 50,000 miles when I spend $3,000 within the first 3 months
+8 | I'm thinking of using my $200 credit from Citi Prestige card to book a flight to New York City in June for a friend's birthday party.
+8 | I'm not sure about my return travel plans yet
+10 | I think I'll book a one-way flight to NYC for now, and then decide on my return plans later.
+@@ a16b31f2
+0 | I've been trying to switch to more sustainable products and I'm not sure where to start with laundry detergent.
+2 | I've been trying to switch to more sustainable products for a while now, about three months, and I've managed to make some changes in my daily routine. I've replaced my plastic toothbrush with a bamboo one and started using reusable bags, beeswax wraps, and stainless steel straws. I'm now looking to make a change in my laundry detergent, but I'm not sure which one to choose.
+4 | I think I'll try the Seventh Generation detergent. I've seen it at my local co-op and I like that it's plant-based and biodegradable.
+6 | I've already made some changes to my daily routine, like switching to a bamboo toothbrush and using reusable bags and beeswax wraps, so this feels like a natural next step. Plus, I like that it's a brand that's committed to sustainability.
+8 | I've been thinking about switching to a refillable water bottle. I've seen some cute ones made of stainless steel, and I like the idea of reducing my plastic waste.
+10 | I think I'll go with a stainless steel bottle, probably from S'well or Hydro Flask. I like that they're insulated and can keep drinks hot or cold for hours. Plus, they're durable and easy to clean. I've seen some cute designs from S'well, so I might check those out.
+@@ ultrachat_401609
+@@ sharegpt_Sg0ctDe_14
+@@ ultrachat_222818
+6 | I think I'll try out The Beach Hut for lunch before heading to Adventure Island.
+@@ sharegpt_9upOSlE_54
+@@ ultrachat_29858
+2 | I'll make sure to talk to my doctor before starting any new exercise program.
+10 | I think I'll try incorporating lunges and squats into my cleaning routine. And maybe I'll put on some upbeat music to get me moving faster.
+@@ sharegpt_V4wmBxs_0
+@@ answer_e3aa84c4_1
+0 | I'm planning a trip to the mountains on April 15th and I'm considering taking a detour to visit my family in the countryside again.
+0 | I took a train ride to visit them today, and it was a nice 2-hour journey.
+2 | I'm planning to visit the mountains in the north, and my family's place is actually on the way, so it's quite convenient. My starting point will be from the city where I live, and I'm flexible with the route, as long as it's not too far out of the way.
+4 | I have been tracking my travel expenses and modes of transport, and I've noticed that I've reduced my carbon emissions by around 20% in the past quarter. I've been trying to reduce my carbon footprint, so I've been taking more trains and buses instead of driving or taking taxis.
+6 | I'm actually planning a trip to Japan in May, which will be my 7th international trip this year. I've already booked my flights and accommodation, and I'm excited to explore Tokyo and Osaka.
+8 | I've been averaging around 2 flights per month since November last year, with most of them being work-related. In fact, I've been to Singapore 3 times in the past 4 months, with the last trip being on January 20th.
+10 | I've actually been taking a lot of trains lately, especially for shorter distances. In fact, I took a train ride to visit my family in the countryside just recently, on March 3rd, and it was a nice 2-hour journey.
+@@ 0984a772
+0 | I'm planning a trip to visit my family for the holidays and I need to get my passport renewed.
+0 | I've been loving my new apartment and the shorter commute has given me so much extra time in the morning.
+2 | I'll make sure to apply early.
+2 | I've been getting into a regular exercise routine since I rejoined my old gym last month.
+4 | I've been trying to incorporate more walking into my daily routine, and I've discovered some lovely parks and hidden cafes that I never knew existed. Since I moved into my new apartment three weeks ago, I've been enjoying the shorter commute, which has given me an extra 30 minutes each morning to grab a coffee and catch up on the news.
+6 | I've been thinking about taking a road trip next spring to visit some national parks in the western US. I've always wanted to see the Grand Canyon and Yellowstone, and I think it would be an amazing adventure.
+8 | I've already started thinking about the route I want to take and the accommodations I'll need to book. Since I've been enjoying the shorter commute to my new apartment, I've been thinking about how I can make the most of my time on the road trip.
+10 | I've been thinking about what I want to do before I leave for my trip to visit my family for the holidays. I need to get my passport renewed, pick up some gifts, and schedule a few appointments to take care of some errands before I head out.

@@ -1,0 +1,331 @@
+@@ dd345e24_1
+0 | I'm trying to increase my social media presence
+0 | I've been experimenting with posting more frequently and it seems to be working - my most popular post, a photo of my morning coffee routine, got 127 likes!
+4 | I've also been experimenting with posting more frequently on Twitter, and I've been participating in weekly chats and trending conversations.
+6 | I've been trying to increase my engagement on Twitter by participating in weekly chats and trending conversations. I've also been using relevant hashtags more consistently, and I think that's helping me reach a wider audience. My tweet about the latest Apple event got a lot of engagement, but I'm still trying to figure out what works best for my content.
+8 | I'll definitely try to incorporate more open-ended questions, humor, and visuals into my tweets. I've also been thinking about creating a Twitter thread to share my thoughts on the latest Apple event.
+@@ fb410a0b
+0 | I'm looking for some vegan Indian recipes.
+2 | I'd like to try making vegan naan bread.
+4 | I've tried soy yogurt before, but I'm open to other options.
+6 | I've heard of oat milk, but I've never tried oat yogurt before.
+8 | I'm excited to try oat yogurt in my naan bread recipe.
+8 | the garlic-herb marinade I've been experimenting with
+@@ 5f558dee_1
+0 | I'm thinking of buying a music stand and metronome combo.
+0 | I haven't had my piano tuned in about 6 months.
+2 | I'm thinking of selling my old electric guitar, a Fender Squier, on Craigslist or Facebook Marketplace.
+6 | I've been thinking of selling my old electric guitar, a Fender Squier, on Craigslist or Facebook Marketplace. I'm also considering selling some of my other musical instruments, like my piano, which I haven't had tuned in about 6 months.
+8 | I think I'll try selling them separately first and see how it goes. I'll start by listing my Fender Squier guitar on Craigslist and Facebook Marketplace, and then focus on getting my piano tuned and ready to sell.
+10 | I think I'll start by asking friends and family for recommendations, and then check online directories like the Piano Technicians Guild and Yelp.
+@@ sharegpt_hRba933_47
+@@ ultrachat_470692
+6 | I still don't trust these socialist and communist ideologies. I think they are too risky and could lead to disastrous consequences.
+8 | I still don't see the benefit of socialism or communism over capitalism. I think it's better to let individuals pursue their own interests and let the free market determine what goods and services are provided. Plus, I don't want the government having too much control over my life.
+10 | I'd rather stick with what works - capitalism.
+@@ sharegpt_wyaZNL4_9
+@@ 48cb1be9
+0 | I'm looking for some inspiration for my reading nook.
+4 | I'm thinking of getting a new dining table, the one we have now is really small and it's hard to fit more than 4 people around it.
+8 | I'm still deciding between a rectangular and an oval table.
+10 | I'm thinking of getting a new mattress, and I've been considering a few options.
+@@ ultrachat_460868
+10 | I'm curious to experiment with different flavors and see what I like.
+12 | I can't wait to try making the Mango Tango Blend and the Citrus Twist Blend.
+@@ b4f28f96_1
+0 | I'm moving to Edinburgh soon for my master's program in Computer Science at the University of Edinburgh
+0 | I found a flat share in the Marchmont area, by the way.
+2 | I think I'll go with the Airlink 100 Bus.
+6 | I'll take the Airlink 100 Bus all the way to Haymarket Station then.
+10 | I'll look into Lebara and Giffgaff for my mobile needs.
+@@ answer_5126c02d_1
+0 | I'm looking to optimize my Instagram content strategy
+2 | I've been doing some of these already, like posting regularly and using a consistent aesthetic.
+2 | I've got 1250 followers on Instagram now
+6 | I'm actually thinking of trying out Instagram Live more often.
+8 | I'm thinking of doing a Q&A session on my next live stream.
+@@ fc9d19f7_2
+0 | I'm planning another camping trip soon and I was thinking of finding some new hiking trails to explore.
+0 | I was inspired to get outdoors more after reading "Wild" by Cheryl Strayed in February, which was an amazing book.
+2 | I'm really interested in hiking in the Sierra Nevada Mountains.
+4 | I think the High Sierra Trail sounds amazing, but I'm not sure if I'm ready for 72 miles.
+6 | I think I'll go with Option 1: Giant Forest to Hamilton Lakes.
+8 | I'm planning to bring my Kindle with me on the hike
+10 | I'm planning to bring my Kindle with me on the hike
+10 | Since I already read "Wild" by Cheryl Strayed in February, I'm looking for something new.
+@@ answer_5126c02d_2
+0 | I'm looking to create a new Instagram post about a recent industry event I attended.
+0 | my audience is mostly from the US, UK, and Australia
+0 | I've been meaning to check my current follower count - I think I'm close to 1300 now.
+2 | my niche, like #contentcreation or #digitalmarketing
+6 | I think I'll start with micro-influencers and see how it goes.
+8 | I'll reach out to Ashley Gaida and propose a guest blog post collaboration.
+@@ 98c6946f_1
+0 | I've been doing well with my model building, spending around 2-3 hours every Saturday and Sunday on it, and I want to improve my skills on figure models.
+2 | I've been focusing on model building for a while now, and I'm excited to apply these tips to my next project, a 1/16 scale figure of a WWII German soldier.
+6 | I'm planning to use Vallejo paints for my 1/16 scale WWII German soldier figure
+6 | I've been spending around 2-3 hours every Saturday and Sunday on model building, and I'm excited to apply these tips to my next project.
+8 | I'm excited to try out these weathering techniques on my 1/16 scale WWII German soldier figure. Since I've been spending around 2-3 hours every Saturday and Sunday on model building, I'm confident that I can achieve a realistic and battle-worn appearance.
+10 | I'm excited to start working on my diorama or base for my 1/16 scale WWII German soldier figure. Since I've been spending around 2-3 hours every Saturday and Sunday on model building, I'm confident that I can create a realistic and immersive environment.
+@@ 104055de
+0 | I'm thinking of getting a new bike for my daily commute.
+2 | I'm also considering selling my old motorcycle, a 2005 Yamaha FZ6, which has been sitting in my garage for over a year.
+4 | I'm also considering getting a bike for my daily commute to work. I test-rode a few models at the local bike shop on February 12th. I'm still undecided between the Trek FX 2 and the Specialized Sirrus, both of which are priced around $800.
+4 | I got my car serviced on February 2nd, including an oil change, tire rotation, and brake pad replacement, which totaled $350. And, I replaced my car's floor mats on January 10th, which cost me $120 from the dealership.
+6 | I think I prefer the more upright riding position of the Sirrus. And yeah, suspension is important to me since I'd be riding on rough city roads. But, I'm still not sure about the price difference between the two models.
+8 | I think I'm starting to lean towards the Sirrus, but I want to make sure I'm making a smart investment.
+10 | I remembered that I lent it to my sister for a week in mid-January. She got a parking ticket in downtown San Francisco, which I had to pay $65 to settle. That was a bummer.
+@@ sharegpt_TOKZBGW_7
+@@ a135a911
+4 | I've been using a can of compressed air to clean out the vents on my laptop
+6 | I've had some issues with dust building up in my desktop computer's fans too, and I recently cleaned them out using compressed air and a small brush. It made a big difference in the noise level and temperature.
+6 | I recently replaced mine, but I want to make sure to keep them clean to extend their lifespan.
+8 | I've been meaning to organize my computer files and folders better.
+10 | I think I'll create a "Work" folder with subfolders for each project I'm working on, and a "Personal" folder with subfolders for things like finance, hobbies, and documents. I'll also create a "Someday" folder for files that don't have a specific deadline or category. And I'll make sure to backup my files regularly to an external hard drive.
+@@ sharegpt_qqD89KE_35
+@@ ultrachat_380838
+@@ sharegpt_gvFtSPH_0
+@@ ultrachat_209723
+@@ ultrachat_420966
+@@ baf6d8d4_1
+0 | I'm thinking of trying to carpool with a coworker to reduce my transportation costs.
+0 | I have a meeting at the office every Friday at 8:30 AM, so I'd need to make sure we can arrive on time.
+2 | I think I spend around $250 on fuel and train tickets per month. My daily commute is about 20 miles one way. My car gets around 25 miles per gallon. I'm not sure about tolls and parking yet, but I'll look into that.
+6 | I'm also thinking of trying out the new bike-sharing program in my city.
+10 | I'd like to explore the option of purchasing a bike further.
+@@ sharegpt_YpPCfzH_0
+@@ 661e2cf8_2
+0 | I'm planning a trip to visit my friends soon
+0 | I'm thinking of using my duffel bag for this trip, which I just got back from my brother who borrowed it a few weeks ago.
+2 | I'm thinking of packing my new backpack as well, in case I need to bring more stuff.
+4 | I think I'll leave the portable stove behind, it's not that essential for this trip.
+4 | I'm also planning to bring my new messenger bag to carry my laptop and documents
+6 | I think I'll try packing the messenger bag in the duffel bag first and see how it fits. If it's too bulky, I can always carry it separately.
+8 | I'm also thinking of bringing some nice clothes for dinner or special events.
+10 | I think I'll use garment bags to pack my nicer outfits and roll them to prevent wrinkles. I'll also make sure to pack them in a separate compartment to keep them away from bulkier items.
+@@ 3009ba66_2
+0 | I just restocked on essentials like all-purpose cleaners and paper towels, and I want to make sure I'm storing them efficiently.
+0 | I've recently increased my daily cleaning routine to 30 minutes and added a task list, which has been really helping me stay on top of things.
+2 | I think I'll designate a cleaning station in my laundry room closet and use some stackable bins to store my supplies. On Wednesdays, I focus on cleaning the kitchen
+4 | On Wednesdays, I usually focus on cleaning the kitchen, so these oven cleaning tips will definitely come in handy.
+4 | I've been trying to incorporate a "one-touch rule" into my daily routine, where I try to put things away in their designated place as soon as I'm done using them.
+6 | I've also been trying to make my bed as soon as I get up, and do a quick wipe-down of the kitchen counters after dinner. These small habits have been making a big difference in the overall cleanliness and tidiness of my home.
+6 | I've been setting reminders on my phone, but I'm still working on making it a consistent habit.
+8 | I'm thinking of reorganizing my closet this weekend.
+10 | I'm thinking of implementing a weekly review of my cleaning tasks to make sure I'm staying on top of everything.
+@@ answer_787e6a6d
+0 | I'm thinking of building a gaming PC
+2 | I'm still deciding on my budget, but I think I'll aim for the higher end of that range.
+2 | I finally beat that last boss in the Dark Souls 3 DLC last weekend, after weeks of trying.
+4 | I think what I love most about Dark Souls 3 is the sense of accomplishment when you finally defeat a tough boss or overcome a difficult section.
+8 | I'm thinking of upgrading my Overwatch gameplay by improving my aim.
+10 | I main Mercy and I'm currently using a sensitivity of 6 and a DPI of 1600. I've been trying to improve my aim by practicing my flicks and circle jumps in the training mode, but I still struggle with tracking fast-moving heroes like Reaper and Genji.
+@@ ultrachat_365808
+4 | I thought the use of the spacesuit and potatoes really added depth to the character's experience.
+6 | I especially love the symbolism in "Inception."
+@@ 3489fa38_1
+0 | I'm considering building a small cabin on a plot of land I inherited from my grandfather's estate in Illinois
+4 | my plot of land is located in a rural area
+6 | Since my plot of land is located in Illinois, I assume I'll need to comply with the state's regulations.
+6 | I'll need to make sure my cabin's water and sewage systems meet the state's standards.
+8 | Since my plot of land inherited from my grandfather's estate is located in Illinois, I'll make sure to comply with the state's regulations.
+@@ sharegpt_quVKffw_0
+@@ sharegpt_F5ZBqrY_53
+@@ a195ae17
+0 | I just moved into my new house and the backyard is a bit overgrown.
+2 | I'll start by mowing the lawn this weekend.
+4 | I think I'll start with a hose and spray nozzle for now, since my lawn is relatively small.
+6 | I think I'll go with a granular fertilizer for now.
+8 | I'll start by manually removing the weeds in my lawn, especially since it's a small area.
+10 | I think I'll start with a string trimmer to edge my lawn, especially since it's a small area.
+@@ ec8d10c7_2
+0 | I'm trying to track my gas expenses for my Honda Civic. I remember I filled up gas in January 2023, but I didn't keep the receipt. I know I spent $28 on an unknown amount of gas, but I do remember the mileage wasn't 14,890 miles at that time, so it must have been before February 22nd, 2023.
+2 | I only filled up once that month and spent $28
+4 | I remember I washed my Honda Civic at the car wash near my house on January 15th, 2023, and spent $20 on the wash and wax.
+8 | I remember that I got my Toyota Camry serviced at the Toyota dealership on January 10th, 2023, and they replaced the air filter, changed the oil, and rotated the tires. The total cost of the service was $250. I also filled up gas on January 18th, 2023, at the Shell gas station near my office, and I spent $35.50 on 15 gallons of gas.
+@@ answer_cc021f81_2
+0 | I'm looking into getting a new tire for my commuter bike. I've been having some issues with the front tire, and I think it is time to replace it this month, before April comes.
+2 | My commuter bike is just a regular hybrid bike, and I usually ride on paved roads and bike paths. I don't carry heavy loads, just my usual commute to work and back. The issue I'm experiencing is that the tire is showing signs of wear, and I got a flat tire on my way to work on February 20th, so I think it's time to replace it.
+4 | I've been researching different options and think I'll go with a Continental Gatorskin, which has good reviews for durability and puncture resistance.
+6 | I'm also planning to get a new bike lock soon, as my current one is looking a bit worn out. I've been doing some research and think I'll go with a U-lock from Kryptonite, which has good reviews for security and durability.
+8 | I'm also thinking about getting some new bike accessories, such as a bike computer and a set of bike lights, which would be useful for my early morning rides.
+10 | I'm thinking of getting a Garmin Edge bike computer.
+@@ e10dfffb_1
+0 | I recently made a vegan quinoa bowl with roasted vegetables that turned out great, and I'm looking to try something similar.
+0 | I've been using my Instant Pot a lot lately, and I just figured out how to use the yogurt-making function - it's been a game-changer for me!
+2 | I'm especially interested in the Southwestern Quinoa Bowl with cashew-based sour cream.
+4 | I've been meaning to try making my own nut-based cheese and yogurt alternatives, so this is perfect. I've also been experimenting with different spices and seasonings in my cooking lately.
+6 | I've been wanting to try out some new spices and flavor combinations in my cooking. I've also been experimenting with different cooking techniques, like pressure cooking with my Instant Pot, which has been a game-changer for me.
+6 | I finally figured out how to use the yogurt-making function on my Instant Pot and started making my own yogurt today, which is super exciting!
+8 | I was inspired to start making my own yogurt because I wanted to have more control over the ingredients and the sugar content. I've been trying to reduce my sugar intake, and most store-bought yogurts have way too much added sugar for my taste. Plus, I love the idea of being able to customize the flavor and texture to my liking.
+8 | So far, I've been enjoying my homemade yogurt plain, but I'm excited to start experimenting with different flavorings and sweeteners. I've been thinking of trying out some vanilla extract or cinnamon, and maybe even some honey or maple syrup for a touch of sweetness.
+8 | As for other features on my Instant Pot, I've been using the pressure cooking function a lot for cooking grains, beans, and soups. I've also used the sauté function to brown meat and vegetables before pressure cooking, which has been really helpful. I haven't tried the slow cooking function yet, but I'm interested in exploring that feature more.
+10 | I've been wanting to try out some non-dairy yogurt options, especially since I've been hearing so much about the benefits of plant-based diets.
+10 | I've also been curious about oat milk and cashew milk.
+10 | I'm willing to give it a shot.
+10 | I've been wanting to experiment with some vegan cheese recipes, but I'm not sure where to start.
+@@ answer_cc021f81_3
+0 | I'm looking to plan a longer ride this weekend
+0 | my road bike has been running great since I cleaned and lubricated the chain on March 2nd - it's been shifting smoothly and quietly!
+2 | I'm in the San Francisco Bay Area, and I'm looking for a 40-60 mile route with some hills, but not too steep. I prefer paved roads and scenic routes with a mix of coastal and rural views.
+4 | I think Route 1: Marin Headlands and Highway 1 sounds great. I've always wanted to ride across the Golden Gate Bridge.
+6 | Since I've been taking good care of my road bike, it should be able to handle the hills and terrain. Speaking of which, I remember cleaning and lubricating my bike chain on March 22nd, which has made a big difference in its performance.
+10 | I'll make sure to check out those bike shops along the route in case I need any assistance.
+@@ ultrachat_539849
+@@ 949d51ef
+0 | I'm trying to get more into reading
+0 | I love how the new furniture arrangement in the living room has been helping me unwind in the evenings - it's been a big change since I swapped the sofa and armchair three weeks ago.
+2 | I'm specifically looking for more historical fiction novels like "The Nightingale".
+2 | I'm thinking of getting a new coffee table book
+4 | My living room has a cozy and modern vibe, with a smaller coffee table from IKEA. I'm interested in travel, art, and nature, and I prefer books with a lot of images.
+8 | I think I'll get both books.
+8 | I've been meaning to get some plants to brighten up the space
+10 | I think I'll get a few succulents to start with, they seem really easy to care for. Also, I was thinking of setting up a small reading nook in the corner of my living room with a floor lamp.
+@@ f5cf8815_1
+0 | I just got my first camera, a 1960s-era Canon rangefinder, from an antique shop in downtown Seattle about three weeks ago, and I want to make sure I'm taking good care of it.
+2 | I'm also interested in learning more about the history of photography and the development of camera technology.
+4 | I've recently been experimenting with developing my own film at home, and I'm curious about the different types of developing chemicals and techniques.
+6 | I've been exploring different film stocks and developers
+8 | I'm actually considering trying out some of the Ilford films, particularly the HP5 Plus 400.
+10 | I'm excited to try out the Ilford HP5 Plus 400 and experiment with different techniques. I've also been thinking about trying out some different developers, like Rodinal, to see how they affect the final result.
+@@ answer_cc021f81_1
+0 | I'm planning a long ride this weekend
+0 | I'm really looking forward to the ride after getting my road bike serviced at Pedal Power on March 10th - it's been running so smoothly since then!
+2 | I'm also planning to bring my new water bottle cage on the ride, which I got for my mountain bike a few weeks ago. It's been working great so far, and I'm looking forward to staying hydrated on the long ride.
+4 | I really enjoy my mountain bike, and I usually ride on bumpy trails. The new water bottle cage has been a great addition, it holds my 27 oz water bottle securely even on rough terrain.
+6 | I usually ride on trails with a mix of rocks and smooth sections. I like the challenge of navigating through technical sections, but I also enjoy the flowy parts where I can pick up speed. As for my favorite trail, I have a few that I like to ride regularly, but I'm always looking to explore new ones.
+6 | I'm glad I got my road bike serviced at Pedal Power on March 10th, they replaced the worn-out brake pads and cables, and it's made a big difference in my rides.
+8 | I was thinking of getting a new bike lock soon, my current one is looking a bit worn out.
+10 | I was actually thinking of getting a U-lock from Kryptonite, they seem to have good reviews for security and durability.
+@@ 1126be1e_1
+0 | I'm planning a week-long vacation to Hawaii in December with my family.
+0 | my 7-year-old is super excited about the trip!
+2 | One thing I'm a bit concerned about is the long flight to Hawaii.
+4 | Another thing I'm worried about is the accommodation we've booked. We opted for a hotel suite with separate bedrooms and a living area, but I'm not sure if it's the best choice for us.
+6 | I think I'll look into some of those kid-friendly resorts and vacation rentals to see if they have any availability. My 7-year-old would love a water park or kids' club.
+8 | I think I'll definitely look into some of those resorts and vacation rentals that offer kids' clubs and water parks. My 7-year-old would have so much fun at a place like that.
+10 | I think my 7-year-old would love a character breakfast or dinner. I'll definitely look into booking one of those events.
+@@ 6351589f_1
+0 | I'm looking for some advice on decluttering my desk and workspace. I've been meaning to get to it for a while now, but it keeps getting put off.
+0 | I've found that setting aside specific times for tasks really helps - like on Wednesdays, I always take 15 minutes to quickly vacuum and mop the high-traffic areas of the house.
+2 | I think I'll set aside a few hours this weekend to tackle it.
+4 | I'll make sure to set reminders for my daily, weekly, and bi-weekly tasks. I'm also thinking of implementing a similar schedule for my living room and kitchen, since I've been doing a quick 10-minute tidy every morning.
+6 | I think I'll start by creating a daily routine that includes time blocks for cleaning, cooking, and laundry. I'll also try to batch similar tasks together to optimize my time.
+8 | I think I'll try a combination of the buffer zone and task list approach. That way, I can allocate a specific time each day to tackle tasks that don't have a set time block, and also keep track of what needs to be done. I'll also try to implement the 2-minute rule and sneak tasks in whenever possible.
+10 | on Wednesdays, I always take 15 minutes to quickly vacuum and mop the high-traffic areas of the house. It's not a deep clean, but it helps keep the floors looking decent and prevents dirt and dust from building up. I find that it makes a big difference in the overall cleanliness of the space.
+@@ answer_8c0712af_1
+0 | I've been enjoying mythology-inspired books lately
+2 | I'm glad I picked up "The Song of Achilles" based on the staff recommendation; now I'm even more excited to dive into these new titles.
+2 | I've been meaning to get back to "The Nightingale" by Kristin Hannah, which I put down temporarily because it was getting too emotional
+2 | our next book club discussion
+4 | I think I'll stick to my original plan to pick up "The Poppy War" next
+4 | I've been using my phone's Notes app, but I'd love a physical one.
+6 | I think I'll head to the new bookstore on Main St to see if they have any of those options. Maybe I'll even get some staff recommendations while I'm there!
+8 | I'll ask the staff about their favorite mythology-inspired books, too.
+@@ 639cec58
+0 | I'm looking for some new TV shows to watch.
+2 | I've been meaning to check out "The Haunting of Hill House" since I finished "Stranger Things".
+2 | I really enjoy listening to true crime stories during my daily commute.
+4 | I've been listening to "My Favorite Murder" for over a year now, and I'm always looking for new true crime podcasts to listen to. I think I'll check out "Crime Junkie" and "Last Podcast on the Left" first, since they sound like they have a similar tone to "My Favorite Murder".
+4 | I've been really into TV shows lately, and I just realized I've been watching a lot of Netflix originals.
+6 | I've been meaning to check out "The Sandman" since I'm a big fan of the comic book series.
+6 | I realized I've been watching a lot of Netflix originals lately, and I think it's because I finally got my new Netflix subscription around the 15th of March.
+6 | "Brooklyn Nine-Nine", which is one of my favorite comedies
+8 | I'm really enjoying the variety of shows and movies on Netflix. I've been binge-watching a lot of TV shows lately, especially since I got my new subscription.
+8 | I loved the wild ride that documentary took me on!
+10 | I think it's the combination of the characters, the stories, and the sheer absurdity of the situations that makes documentaries like "Tiger King" so captivating.
+@@ sharegpt_mbVZBHe_0
+@@ sharegpt_zMUpvkc_57
+@@ 9aa07e25
+0 | I'm trying to plan a road trip to Philly
+2 | I'm actually going to a concert at the Wells Fargo Center soon
+4 | I've been to Austin City Limits before, and it was an amazing experience! I'm actually a big fan of rock and indie music.
+6 | I've actually seen The 1975 before, they were amazing live! I'm really excited for my upcoming concert at the Wells Fargo Center, I've been listening to the band's new album nonstop. Speaking of which, I met the lead singer of Imagine Dragons backstage at their show at the Wells Fargo Center last year, it was such a surreal experience!
+8 | I was with my friends Rachel and Mike, and we were all super stoked to meet him. We got to chat with him for a bit, and he was really down-to-earth and nice. We talked about the new album and how much we loved the energy of the show. He even signed our merch and took a photo with us!
+8 | As for how I got into Imagine Dragons, I think it was their album "Smoke + Mirrors" that really drew me in. The song "Demons" is still one of my favorites to this day. But I've been listening to their new album nonstop, and I'm loving the new direction they're taking their sound in.
+8 | no tips or advice from Dan on how to rock out, but he did tell us to "keep being loud and proud"!
+10 | I'm actually thinking of planning a trip to Austin, Texas soon.
+@@ sharegpt_KnprCCS_0
+@@ 36f96326_1
+0 | I've been attending coin shows regularly for the past six months and I've accumulated a decent amount of error coins, including a rare 1943 Lincoln Wheat Cent with a copper planchet error.
+8 | I've been thinking about expanding my collection to include more international error coins.
+@@ ultrachat_482799
+@@ 1dac88da_1
+0 | I'm planning a trip to Europe
+0 | I decided to take the plunge and started the process of changing my name today, so I want to make sure I get everything in order for my trip.
+2 | I'm also considering opening a new bank account in my new name
+4 | I'm also thinking of updating my credit cards with my new name.
+6 | I'm also planning to update my email accounts and online profiles with my new name.
+8 | I also need to update my social media profiles, especially my LinkedIn profile, since it's connected to my professional life.
+10 | I also need to update my Facebook profile with my new name.
+@@ ultrachat_207469
+8 | I think I'll start by reducing my plastic waste and supporting sustainable businesses.
+@@ sharegpt_c4mdU44_0
+@@ answer_8c0712af_2
+0 | I've been into historical fiction lately, and I just finished reading "The Seven Husbands of Evelyn Hugo". I also recently finished "The Nightingale" by Kristin Hannah, which was amazing, by the way.
+2 | I'm particularly interested in "The Alice Network" and "The Women in the Castle".
+2 | I've been enjoying listening to books during my morning runs lately.
+4 | I think I'll start with "The Alice Network" since I've been meaning to read more about female spies during World War I.
+4 | I've been using the Notes app on my phone, but it's not ideal.
+6 | I think I'll try out Goodreads and the Book Lover's Journal.
+6 | I've been enjoying discussing books with my coworker, Rachel, and I'd love to connect with more readers who share my interests.
+8 | I was thinking about "The Nightingale" by Kristin Hannah, which I finished reading recently. It was such a powerful and emotional read.
+10 | I loved "The Nightingale"! Yes, the ending was emotional, but it was also a perfect conclusion to the story. I think what resonated with me the most was the sisterly bond between Vianne and Isabelle.
+10 | I also appreciated how the novel didn't shy away from the harsh realities of war, but still managed to convey a sense of hope and resilience. It's a truly unforgettable read.
+@@ e831a29f_1
+0 | today I sold homemade baked goods like muffins, scones, and cookies at the Farmers' Market, and I'm thinking of increasing my prices slightly for the next event.
+2 | I'm thinking of increasing my prices slightly for the next event because I'm planning to offer some seasonal flavors and decorations, which will increase my costs.
+4 | I'm thinking of offering a "Spring Fling" bundle that includes a few of my seasonal baked goods, like lemon poppyseed muffins, strawberry scones, and decorated sugar cookies.
+8 | I think I'll offer a "Spring Morning" bundle, which includes a lemon poppyseed muffin and a strawberry scone. I'll price it at $5.25, which is a 12.5% discount compared to buying each item individually.
+10 | I'm thinking of expanding my product line to include some savory items, like quiches and savory scones.
+@@ 8e9425ef_1
+0 | I'm trying to organize and research the rare items I've acquired or inherited recently.
+2 | I've got a bunch of rare items, including antiques, collectibles, and coins. Let's start with the 1967 vintage Rolex watch I inherited from my grandfather last month. It's still in great condition and could be worth up to $1,000.
+4 | The model is a Datejust, and it's made of stainless steel. My grandfather told me it was his favorite accessory, and I remember him wearing it on special occasions. There's a small engraving on the back with his initials.
+6 | I think I'll hold onto it for now. It's too sentimental to let go of.
+6 | my vinyl record of The Beatles' "Please Please Me"? I got it for $20 at a thrift store, but I think it might be worth more.
+8 | I'll hold onto it for now. I've been enjoying playing it on my record player, and it's a great addition to my collection. Speaking of collections, I've also inherited my great-aunt's vintage brooch collection, which includes a rare 1920s Art Deco piece featuring a large emerald. I've been learning about the history of brooches and their various styles, and I'm considering getting it appraised to determine its value.
+10 | I'd like to learn more about the brooch and its history before making a decision.
+10 | I realized that it's not the only valuable item I've inherited from my grandfather. He also left me a few rare coins
+@@ 233605cc_1
+0 | I've been listening to a lot of indie-rock lately, and I just got back from an amazing music festival at the Merriweather Post Pavilion in Columbia, Maryland, where I saw The 1975 perform live today.
+2 | I'm particularly curious about Pale Waves and The Japanese House.
+2 | I've been meaning to explore more of Vampire Weekend's discography.
+2 | I recently saw him perform at the Kennedy Center and was blown away by his skill.
+4 | I've heard of Chick Corea and Robert Glasper before, but I've never really delved into their music. I'm curious about Brad Mehldau's introspective style, and I've been meaning to explore more of Kamasi Washington's work. By the way, I was thinking of attending another concert soon
+6 | I'm interested in attending the All Things Go Fall Classic music festival on October 12-13. I've already seen The 1975 perform live at the Merriweather Post Pavilion, but I wouldn't mind seeing them again, and Billie Eilish is one of my favorite artists.
+8 | I'm thinking of attending the festival on both days, so I'll probably go for the 2-Day General Admission ticket. I'm really excited to see Billie Eilish and The 1975 perform live again.
+@@ b597222e_1
+0 | I'm trying to plan my fitness routine for the next month.
+0 | I've been doing a lot of charity events lately, including a spin class at the local gym where I biked for 45 minutes straight, and just completed the "Run for Hunger" 5K charity event where I ran for 32 minutes.
+4 | I'm also thinking of doing more charity events in the future.
+6 | I've already participated in a few charity events, including the "Run for Hunger" 5K charity event, where I ran for 32 minutes, and a charity spin class at the local gym, where I biked for 45 minutes straight. I'm looking for more opportunities to get involved and make a difference.
+8 | I'm particularly interested in the animal welfare organizations.
+10 | I'm interested in learning more about the Strut Your Mutt charity event.
+@@ ae00973d_4
+0 | I recently acquired a really rare 2-euro coin from Slovenia that I've been searching for
+2 | The design on the national side of the coin is a depiction of the Prince's Stone, a medieval stone throne. The year of issue is 2007. I'm not sure about the mintage, but the coin is in near-mint condition.
+10 | I've been thinking about expanding my coin collection to include coins from other European countries.
+@@ ultrachat_457992
+@@ 94bc18df_1
+0 | I'm trying to find some new music to listen to. I've been listening to Billie Eilish nonstop since I saw her concert at the Los Angeles Forum with my best friend, Rachel - her energy on stage was insane!
+2 | I'm really into dark, edgy vibes, so I think I'll start with Lana Del Rey and Tove Lo.
+2 | I'm already planning my next concert, the Taylor Swift one at Levi's Stadium on August 20th, but I'm always down for more live music.
+4 | I've been to that venue before when I saw Khalid with my sister, Sophia, and it's such a great spot for a concert.
+4 | I had a blast at the Governors Ball Music Festival in New York City with my friends Alex and Emma, and I'd love to attend another one soon.
+6 | I'll definitely consider checking out some of those festivals, especially Outside Lands since it's in San Francisco.
+8 | I'm thinking of checking out the single-day passes for Outside Lands, but I want to make sure I don't conflict with the Taylor Swift concert at Levi's Stadium on August 20th.
+10 | I'm thinking of checking out the single-day passes for Outside Lands, but I want to make sure I don't conflict with the Taylor Swift concert at Levi's Stadium on August 20th. Since I've already seen Billie Eilish at the Los Angeles Forum with my best friend, Rachel, I'm not too concerned about missing her set at Outside Lands. But I do want to catch some other artists that I haven't seen live before.
+@@ 918c4788_1
+0 | I've been listening to a lot of indie-rock lately, and I recently saw The 1975 live at the Hollywood Bowl. I'm also a fan of Billie Eilish, whom I saw at a music festival in San Bernardino on July 2nd, featuring a diverse lineup of artists including Khalid and Tove Lo.
+2 | I'm actually thinking of attending another music festival soon.
+4 | I'm particularly interested in Outside Lands Music and Arts Festival in San Francisco.
+6 | my interest in The 1975, Billie Eilish, and the diverse lineup of the San Bernardino festival I attended on July 2nd
+8 | I'm thinking of checking out Anderson .Paak & The Free Nationals and Tove Lo, since they seem to have a similar vibe to Billie Eilish.
+10 | I'm thinking of checking out some of the food options at the GastroMagic area.
+@@ fe1e4351_1
+0 | I started writing short stories again about three weeks ago, and I've been focusing on building my characters and world.
+2 | I'm particularly interested in the "What If" game and the Character's Diary or Journal.
+6 | I think I'll try to combine some of these prompts to create a more complex scenario.
+8 | I think I'll try to explore this scenario further and see where it takes me. I'll start by writing a scene where my character receives the cryptic message and decides to investigate.
+10 | I started writing short stories again about three weeks ago. I didn't mention why I started writing again, but it was because I saw a writing prompt on social media that asked users to write a story using only 50 words. It really sparked my creativity and got me going again.

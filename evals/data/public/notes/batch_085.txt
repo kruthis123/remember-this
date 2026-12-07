@@ -1,0 +1,282 @@
+@@ answer_55a6940c_3
+0 | I'm having some issues with my nasal spray prescription from Dr. Patel.
+0 | I just got back from a follow-up appointment with my dermatologist, Dr. Lee, to get a biopsy on a suspicious mole on my back, and thankfully it was benign.
+2 | I've been experiencing a lot of congestion and fatigue lately, and I'm trying to figure out ways to feel better.
+4 | I've been thinking about getting a colonoscopy, which I've been putting off for a while.
+6 | I recently had to take care of some other health issues, like the follow-up with Dr. Lee for the biopsy on that suspicious mole on my back.
+8 | I think I'll also ask about any specific dietary restrictions or changes I need to make after the procedure.
+@@ answer_55a6940c_1
+0 | I've been feeling really exhausted lately
+0 | I recently had a UTI and was prescribed antibiotics by my primary care physician, Dr. Smith, so I'm not sure if that's still affecting me.
+2 | I've been trying to stay hydrated and get enough sleep, but I'm still feeling really sluggish.
+4 | I've recently been diagnosed with it by an ENT specialist, but I haven't really had a chance to research it yet.
+4 | my primary care physician, Dr. Smith, had diagnosed me with a UTI and prescribed antibiotics a few weeks ago, and I'm still recovering from that.
+6 | I'm still trying to wrap my head around managing my chronic sinusitis.
+10 | I'm feeling a bit overwhelmed with all the information about nasal saline irrigation.
+@@ sharegpt_BWMyoNr_0
+@@ answer_55a6940c_2
+0 | I'm feeling a bit congested and was hoping to learn more about managing chronic sinusitis.
+2 | I just got diagnosed with chronic sinusitis by an ENT specialist, Dr. Patel, and she prescribed a nasal spray. I'm trying to learn more about managing my symptoms
+4 | I've been experiencing fatigue and joint pain lately, and I'm not sure if it's related to my chronic sinusitis or not.
+6 | I recently had a urinary tract infection and was prescribed antibiotics, so I'm wondering if that could be contributing to my fatigue and joint pain. I've also been dealing with some nagging sinus issues, which is why I saw Dr. Patel, the ENT specialist, who diagnosed me with chronic sinusitis.
+8 | I think I'll follow up with Dr. Patel to discuss how my UTI and antibiotic use might be impacting my chronic sinusitis. I'll also schedule a follow-up appointment with my primary care physician to discuss my fatigue and joint pain symptoms and rule out any other underlying conditions.
+10 | I'll schedule a follow-up appointment with Dr. Patel to discuss how my UTI and antibiotic use might be impacting my chronic sinusitis. I'll also schedule a follow-up appointment with my primary care physician to discuss my fatigue and joint pain symptoms and rule out any other underlying conditions.
+@@ 765339aa
+0 | I'm trying to keep track of my loyalty programs.
+2 | Here's the info for my loyalty programs: BrewCo - coffee shop - 150 points - 2 free drinks - none; Starbucks Rewards - coffee shop - 50 points - none - none; ShopRite Price Plus - grocery - $15 rewards - none - none; Amazon Prime Rewards - online shopping - 500 points - $5 cashback - none; Ulta Beauty Ultamate Rewards - beauty - 200 points - $10 rewards - none; FitZone - gym - 0 points - none - none.
+@@ sharegpt_Z622Ill_0
+0 | (나는 중학생이야)
+@@ 5fb3b5ac
+0 | I've just finished the latest season of Stranger Things and I'm in the mood for something similar.
+2 | I've heard of some of these shows, but I haven't had a chance to watch them yet. I've been pretty busy binge-watching movies lately, and I just finished watching all the Marvel movies in one sitting.
+2 | someone who loves sci-fi and adventure
+4 | I've started watching it, but I'm still on episode 5.
+6 | I'm liking the show so far, though I'm not as invested in it as I was with Stranger Things. I think the world-building is really interesting, and I love the monsters and the magic system. I'm also enjoying Cavill's performance as Geralt. However, I'm still getting used to the non-linear storytelling, and sometimes it feels a bit confusing.
+8 | I'm still getting to know the supporting characters, but I think Ciri is really interesting. I love her spirit and determination, and I'm curious to see how her storyline unfolds. Yennefer is also fascinating, and I appreciate her complexity and moral ambiguity.
+8 | I've been watching a lot of movies lately, and I just rewatched The Shawshank Redemption. It's still one of my favorite films, and I think it's because of the characters.
+10 | The quote that stands out to me is "Get busy living or get busy dying." It's a simple yet profound message that really resonates with me.
+@@ sharegpt_08yEIdZ_0
+2 | I am a web developer and I would like to make a CFP Management System SaaS that any CFP business can use to manage their business.
+@@ bb54ea78_2
+0 | I recently inherited a few rare items, including an antique emerald and diamond necklace that's been in my family for generations, which a gemologist valued at $12,000.
+2 | I'm also considering insuring some of my other rare items, like a vintage 1960s Omega Speedmaster watch I purchased online for $3,200. It's one of only 100 pieces made with a rare "tropical" dial.
+4 | I'm also thinking of insuring my rare first edition of F. Scott Fitzgerald's "The Great Gatsby" that I recently purchased at a used bookstore in the East Village. The owner told me it was one of only 300 copies printed with a misprinted title page, and I managed to negotiate the price down to $2,500.
+6 | I'm also planning to insure my antique emerald and diamond necklace that's been in my family for generations, which a gemologist valued at $12,000.
+8 | my vintage 1920s Cartier pocket watch, which I inherited from my grandfather. It's one of only 50 pieces made with a unique enamel dial, and I had it appraised by a professional who valued it at $15,000. I'd like to display it in a glass case in my study, but I'm not sure how to do it safely and securely.
+10 | my rare 1913 Liberty Head nickel, which I recently purchased from a reputable dealer for $10,000. I'd like to insure it, but I'm not sure how to determine its value for insurance purposes.
+@@ sharegpt_9eug43q_0
+@@ sharegpt_ab6IEma_0
+@@ e647efe8_2
+0 | I've been practicing yoga regularly, including at home about two to three times a week with YouTube videos, and I'd love to try some new classes that can help me further improve in those areas.
+2 | I'm interested in trying out Yin Yoga.
+4 | I've been doing yoga regularly for a while now, and I'm looking to incorporate more Yin Yoga into my practice.
+6 | I've been practicing yoga regularly, including at home about two to three times a week with YouTube videos, and I'm interested in incorporating more Yin Yoga into my practice.
+@@ sharegpt_UUFCRmF_13
+@@ answer_d8a1af6c_1
+0 | I'm planning a trip to Miami and I want to redeem my Delta SkyMiles for a free trip.
+0 | I just got back from a red-eye flight on JetBlue from San Francisco to Boston and managed to sleep for almost the entire flight, which was a nice surprise.
+2 | I'm flexible with my travel dates, but I'd prefer to travel sometime in the summer. My current SkyMiles balance is 10,000 miles, and I'm looking to redeem for a round-trip economy ticket. I'd prefer to fly out of Boston, and a non-stop flight would be great.
+4 | I was thinking of applying for the Citi AAdvantage Executive credit card to earn more miles for my future trips.
+6 | I think I'll apply for the card and try to meet the spend requirements.
+6 | I had a terrible experience with American Airlines' in-flight entertainment system on my flight from New York to Los Angeles on February 10th, but the flight attendant was really apologetic and offered me a voucher for a free drink on my next flight.
+8 | I'm also planning a spring break trip to Fort Lauderdale in March and I'm flying Spirit Airlines.
+10 | I'll make sure to double-check their website and pack accordingly to avoid any extra fees.
+10 | I'm still thinking about my Miami trip
+@@ 534716de
+0 | I'm planning a summer vacation
+2 | I'm thinking of a beach destination.
+4 | I've been following some great travel influencers on Instagram, and their photos have really inspired me to plan this trip.
+4 | I've been commenting a lot on posts from friends and influencers, and it's been great to stay connected with them. I actually just commented on a post from a fashion influencer about summer dresses, and we started a conversation about prices and availability.
+6 | I was actually looking for some affordable and trendy dresses for a summer evening out. The influencer had posted a beautiful collection, and I was curious about the prices. We ended up discussing some of the brands she collaborates with and how they're offering discounts for summer.
+6 | I've been following a few who specialize in beach destinations, and I'll definitely ask them for some insider tips on Hawaii and Cancun.
+8 | I'll definitely reach out to some travel influencers and ask them about their insider tips and recommendations. I've been following a few authors and thought leaders in the self-improvement space, and I've been actively engaging with their content by asking questions and sharing my own experiences. One of them, Brené Brown, even responded to my comment on her post about vulnerability, thanking me for sharing my story.
+8 | I've been noticing that I tend to engage more on Instagram, where the visual content makes it easier for me to quickly scan and respond to posts. On Twitter, I tend to engage more in discussions and debates, often using hashtags to join larger conversations.
+@@ ad361482_1
+0 | I'm looking for some new workout outfit ideas. I've been obsessed with the new Athleta store that opened up at the outdoor mall near my house about two months ago. I've been there at least five times since it opened, and I've bought something every single time.
+2 | I'm more into neutral tones, and I've been loving the Salutation collection. I usually do yoga and strength training, and I like clothes that are both functional and fashionable.
+4 | I love the Salutation collection, and I appreciate the outfit ideas. I think I'll try to mix and match some of the pieces.
+4 | My friend Rachel, who's a sales associate at the store, always gives me a heads up about their promotions.
+8 | I've been meaning to get a new yoga mat, and the Athleta x Manduka eKO SuperLite Yoga Mat sounds like a great option. I'll definitely check it out.
+8 | I've been wanting to try out that new indie bookshop that opened up in the arts district.
+@@ answer_d8a1af6c_2
+0 | I'm planning a trip to Miami later this year and I'm considering redeeming my Delta SkyMiles. I just earned 10,000 miles on my Delta SkyMiles card after taking a round-trip flight from Boston to Atlanta today
+2 | I'm pretty flexible with my travel dates, so I'll definitely check out the award calendar tool on Delta's website.
+2 | I've had some experience with them recently, like that terrible in-flight entertainment system on my flight from New York to Los Angeles on February 10th
+4 | I recently got approved for the Citi AAdvantage Executive credit card, which comes with a 50,000-mile bonus after spending $5,000 in the first 3 months.
+6 | I'm considering applying for the Chase Sapphire Preferred card, as it seems like a great option for diversifying my miles.
+8 | I'm considering applying for the Chase Sapphire Preferred card, as it seems like a great option for diversifying my miles.
+@@ d882b2a7_1
+0 | I'm looking to improve my social media presence for my startup.
+0 | I recently participated in a virtual webinar organized by the Digital Marketing Association on February 15, where I learned about the latest trends in social media marketing.
+4 | I'll definitely need to set up some analytics tools to track my social media performance.
+6 | I've been struggling to come up with ideas that drive engagement.
+8 | I've been thinking about running a social media contest to increase engagement and attract new followers.
+10 | I've been considering partnering with influencers in my niche to reach a wider audience, but I'm not sure if it's worth the investment.
+@@ 9c46fb6a
+2 | I've already started reading "The Song of Achilles" for my book club, but I'm interested in "All the Light We Cannot See".
+4 | I've been keeping track of my reading habits, and I realized I need to increase my reading speed.
+6 | I've been listening to audiobooks during my daily commute, which has increased my reading speed.
+8 | I'm currently using the reading tracking app to keep track of my reading habits.
+10 | I'm interested in trying out Goodreads.
+@@ sharegpt_Kt5DCot_0
+@@ answer_d8a1af6c_5
+0 | I'm looking to book a new flight from Boston to Miami
+0 | I'm still recovering from my American Airlines flight from LAX to JFK, which was delayed by 2 hours due to bad weather conditions.
+2 | I'm looking to travel on a weekday, preferably in the morning, and I'm open to any airline. I've got a Delta SkyMiles card, but I'm not sure if it's the best option for this route. Also, I'm not opposed to considering Fort Lauderdale airport instead of Miami.
+4 | I'm leaning towards the JetBlue option from BOS to FLL, but I'm a bit worried about the lack of seat selection and limited amenities.
+4 | I had a bad experience with American Airlines' in-flight entertainment system on my previous flight from New York to Los Angeles
+6 | I think I'll take the JetBlue option from BOS to FLL.
+6 | my return flight from FLL to BOS, which I haven't booked yet
+8 | I think I'll book the return flight on Delta and hope to upgrade using my SkyMiles.
+@@ answer_d8a1af6c_4
+0 | I'm planning a trip to Miami and I'm considering flying with American Airlines.
+0 | I had a terrible experience with it on my flight from New York to Los Angeles today.
+2 | I'm still unsure about flying with American Airlines after my terrible experience today.
+4 | I'm still concerned about their customer service, especially since I experienced a terrible in-flight entertainment system on my flight from New York to Los Angeles today, and the flight attendant was really apologetic and offered me a voucher for a free drink on my next flight.
+6 | I'm still thinking about booking a flight to Miami with American Airlines, but I'm not sure if I should trust their customer service.
+8 | I'm still concerned about the checked bag fees. I'm planning a week-long trip to Miami and I'll likely need to check a bag.
+10 | I'm still concerned about the baggage fees and the potential risks of delayed or lost luggage. I'm planning to pack light, but I'll likely need to check a bag for my week-long trip to Miami.
+@@ answer_d8a1af6c_3
+0 | I'm planning a trip to Miami and I'm considering flying with American Airlines or Delta.
+0 | I recently had a terrible experience with American Airlines' entertainment system on my flight from New York to Los Angeles, but I'm willing to give them another chance. Also, I had a 1-hour delay on my United Airlines flight from Boston to Chicago due to air traffic control issues, but that's a different story.
+2 | I'm also considering booking a hotel near the Miami airport for my trip
+4 | I want to make sure I'm prepared for my upcoming trip to Fort Lauderdale.
+6 | I had a 1-hour delay on my United Airlines flight from Boston to Chicago due to air traffic control issues, but thankfully, the pilot kept us well-informed throughout the delay.
+6 | I'm planning to book a round-trip ticket from Boston to Fort Lauderdale for my spring break trip in March, and I need to double-check my luggage dimensions before the trip.
+8 | I'm thinking of booking a hotel near the Miami airport for my trip
+8 | I'm planning to take a cruise after my trip to Miami.
+10 | I'm considering booking a room at the Hyatt Regency Miami Airport
+@@ ultrachat_364937
+@@ sharegpt_vonEwUo_17
+@@ 1a29bf1f
+0 | I'm thinking of building a gaming PC
+0 | I've been doing some research, but I'm still unsure which one would be better for gaming.
+2 | I've been playing games almost daily for three months now, and I've noticed I'm more into RPGs lately.
+4 | I've been thinking about getting my younger brother into gaming, so I've been lending him my PS4 and some games to try out. He seems to be enjoying Spider-Man and Uncharted 4, and I'm thinking of getting him his own console for his birthday next month.
+8 | I think I'll consider getting him the Xbox Series S. It seems like a great option for a beginner-friendly console, and the next-gen features will future-proof his gaming experience. Since he's already played games on my PS4, I think he'll appreciate the more advanced hardware and controller design.
+10 | I was thinking about getting him a few games to go along with it.
+@@ sharegpt_nbQ5RpR_0
+@@ 40a289b7_2
+0 | I've been thinking of creating a social media content calendar to help me stay organized and consistent across all my platforms.
+0 | I've seen a significant increase in my Twitter followers over the past six weeks, and now I have around 700 followers.
+6 | I think I'll try focusing on educational content, as it aligns with my goal of establishing myself as an expert in my industry.
+@@ f78a22b6_1
+0 | I'm looking to get some new artwork for my living room
+0 | I'm being extra cautious when browsing online because I don't want to get distracted and end up spilling coffee all over the carpet again, like I did on January 25th.
+4 | I'm thinking of getting a floating frame for my new artwork, but I'm not sure if it would go well with my coffee table. The table has a pretty low profile, and I'm worried the frame might make the whole setup look unbalanced.
+6 | I think I'll try to mock up a few different frame styles and see what looks best with my coffee table.
+6 | I've had some issues with wonky artwork in the past, especially when I was rearranging the furniture, like when I swapped the armchair and coffee table recently.
+8 | I'll definitely use a level and measure carefully to hang my new artwork.
+8 | I'm also thinking of rearranging the furniture in my living room again, maybe moving the armchair to a different spot.
+8 | I've always wanted a special spot to curl up with a good book.
+@@ 9f091256_2
+0 | I've been listening to a lot of music lately, especially since I found out that John Mayer was coming to town on May 10th and I bought tickets to that show. I'm really into his guitar-driven sound
+2 | I'm really interested in exploring more blues-rock sound, so I'll start with Ben Harper and Gary Clark Jr.
+4 | I'll definitely check out Ben Harper's "Burn to Shine" and Gary Clark Jr.'s "Blak and Blu" to get a feel for their styles.
+6 | I was thinking about the John Mayer concert I'm attending on May 10th and how it's going to be an amazing experience. I've heard he's an incredible live performer, and I'm excited to see him play some of his hit songs.
+8 | I'm really looking forward to the concert.
+8 | I've been thinking about my recent concert-going streak and I realized that I've been to a few other shows recently. I found out that John Mayer was coming to town on May 10th and I bought tickets to that show, but I also attended a music festival featuring The Killers on April 17th and 18th, which was a blast.
+10 | The Killers' setlist was amazing, they played all their hits like "Mr. Brightside", "Somebody Told Me", and "When You Were Young". The whole crowd was singing along, it was such a great vibe! As for the atmosphere, I think the music festival had a more energetic and lively vibe, whereas I'm expecting the John Mayer concert to be more intimate and focused on his guitar playing.
+10 | since I've been to a few concerts recently, I might want to explore some new music and artists.
+@@ answer_3e9fce53_1
+0 | I'm expecting a new baby in my social circle soon and I'm thinking of getting a gift.
+0 | I just helped my friend prepare a nursery today, and we spent an entire Sunday afternoon shopping for baby supplies and decorations at Buy Buy Baby.
+2 | I'm thinking of getting a personalized baby blanket.
+6 | I was thinking of getting a baby gym or playmat, but I'm not sure which one to choose.
+8 | I'm thinking of getting a baby gym, but I want to make sure I get one that's high-quality and safe.
+@@ cbc1588c_2
+0 | I'm planning to try out some new recipes this weekend
+0 | on weekdays, I usually have another cup of coffee in the afternoon, so I'd like to find snacks that would pair well with that.
+4 | I've been making quinoa and roasted vegetables, but I'd like some new ideas.
+6 | I think I'll try out the grilled chicken and veggie containers and the roasted veggie bowls.
+8 | I think I'll try out the Italian-Style and Chipotle Lime marinades for the grilled chicken. For the roasted veggie bowls, I'll go with a Mediterranean-style with feta cheese, olives, and sun-dried tomatoes.
+10 | I think I'll try out the Lemon and Mint infused water and the Peppermint herbal tea to pair with my meal prep. I've been meaning to reduce my caffeine intake, so the herbal tea will be a great alternative.
+@@ ultrachat_257206
+@@ answer_3e9fce53_2
+0 | I'm thinking of getting a baby gift for a coworker's new baby
+0 | I just helped my cousin pick out some stuff for her baby shower, and we ended up getting diapers, wipes, and a baby monitor at Target.
+2 | I was thinking of getting a gift basket with a few of those essentials you mentioned.
+4 | I think I'll opt for a more universal item instead.
+8 | I think I'll go with a simple yet heartfelt message in the card, something like "Congratulations on the new addition to your family! Wishing you all the best."
+@@ 9f8fa5e4_2
+0 | I've had a great experience so far, I was thrilled to see them germinate within a week after planting and have been using them in my cooking ever since.
+4 | I'm also interested in learning more about companion planting, which I learned about at a gardening workshop last month.
+6 | my vegetable garden
+8 | I've been adding kitchen scraps, leaves, and grass clippings to my bin, but I'm not sure if I'm doing it correctly.
+10 | I think I've been doing okay with my compost bin, but I'm not sure if I've been turning it enough. I'll make sure to turn it more regularly and check the temperature.
+@@ answer_3e9fce53_3
+0 | I'm looking for some gift ideas for my siblings.
+0 | I just ordered a customized phone case for my friend's birthday today, which she really loves.
+2 | My sister is really into fashion, and my brother loves playing video games.
+4 | I think my sister would really like a trendy accessory, like a new handbag.
+6 | I think I'll stick to a budget of around $100-$200. I want to get her something nice, but I don't want to break the bank.
+8 | I think I'll take a closer look at the Zara City Bag.
+@@ dc7c53fa_4
+0 | I'm planning to make a stir-fry for dinner tonight and I want to make sure I have all the ingredients.
+0 | I ordered bell peppers, carrots, broccoli, ground chicken breast, and a few eggs from Instacart
+2 | I'd like to add some aromatics like onions and garlic, but not sure if I have them at home.
+4 | I think I have some garlic at home, but I'm not sure about onions.
+10 | I was thinking of implementing a pantry inventory app to keep track of my expiration dates.
+@@ ultrachat_277063
+4 | I'm definitely going to try using lavender oil in my bath tonight.
+6 | I have peppermint and lemon oils at home, I'll definitely try those out too.
+12 | I've been really stressed lately
+@@ 800cfd94
+0 | I just got some new pillows and I want to add some matching blankets to my living room.
+2 | I'm really enjoying my new coffee table. It's amazing how a new piece of furniture can change the whole feel of a room. I just got rid of my old college desk last weekend, and it's great to have that space cleared up too.
+2 | I just got one and I'm planning to put it down this weekend.
+4 | I actually just got an area rug at a discount store last week, but I haven't had a chance to unroll it yet. I'm planning to put it down this weekend, so I'm hoping it'll tie the room together.
+6 | I'm actually thinking of rearranging my home office again to make it more functional.
+8 | I'm still thinking about the layout, but I don't have any specific challenges in mind yet. I was just thinking of rearranging the furniture to make it more functional. Speaking of furniture, I just got rid of my old college desk last weekend, and it's great to have that space cleared up.
+10 | I'm drawn to modern and minimalist designs, but I also appreciate the coziness of traditional home offices.
+@@ ultrachat_412421
+@@ answer_ff201786_1
+0 | I've been playing my new Fender CD-60S for three weeks now and making good progress, but I want to improve my skills.
+2 | I'm particularly interested in the video lessons on Justin Guitar and TrueFire.
+4 | I'm also thinking of exploring other instruments, like the ukulele and saxophone.
+6 | I'm also considering buying a ukulele soon, I really enjoyed playing it at the music workshop I attended two weeks ago.
+8 | I started playing along to my favorite songs on my old keyboard today, and it was a lot of fun! I've been listening to a lot of music featuring the piano, which inspired me to dust off my old keyboard and start playing again.
+10 | I've been listening to a mix of rock, pop, and classical music that feature the piano prominently. I've always been a fan of Coldplay and The Beatles, and I've been enjoying their piano-driven songs lately. I've also been exploring some new artists like Max Richter and Olafur Arnalds, who create beautiful, atmospheric music that features the piano.
+10 | As for playing along to my favorite songs, it was actually a lot easier than I expected! I was a bit rusty at first, but once I got into the groove, my muscle memory kicked in, and I was able to play along pretty smoothly. It was a lot of fun, and I'm excited to continue practicing and improving my skills.
+10 | I've also been experimenting with composing my own simple melodies, which has been a fun challenge. I'm not sure if I'll ever create anything worth sharing, but it's a great way to express myself creatively and relax.
+@@ ultrachat_453774
+@@ ultrachat_423544
+8 | I need to start listening to more of their music!
+@@ f4f4b504_2
+0 | I've been watching it every morning and I'm really hoping Tiger Woods wins.
+0 | I watched him play today and it was intense.
+4 | I've been watching a lot of sports lately
+6 | I'm looking forward to the NBA playoffs, especially since I've been following the Los Angeles Lakers closely this year.
+8 | I was thinking about how much I've been watching sports lately, and I want to share with you that I watched the Masters golf tournament and rooted for Tiger Woods to win today.
+10 | I've been watching golf on and off for a while now, but I'm not a huge golf enthusiast. I just find the Masters to be a really captivating event, and Tiger Woods' comeback story is incredibly inspiring.
+@@ ultrachat_543490
+2 | I don't have that much time to wait.
+@@ sharegpt_AEwb22H_18
+@@ ultrachat_546241
+2 | I love whole wheat bread because it's healthier than white bread.
+10 | I'm trying to cut back on carbs
+12 | I'm not sure if I want to give up my regular bread for these low-carb options.
+@@ answer_ff201786_2
+0 | I'm thinking of exploring bluegrass music more, and I recently discovered a bluegrass band that features a banjo player and started enjoying their music today.
+2 | I'm also considering buying a ukulele after trying one out at a music workshop
+4 | I'm also thinking of buying a banjo, but I'm not sure if I'm ready for that yet.
+6 | I'm actually considering buying a metronome to improve my guitar playing
+8 | I'm also thinking of exploring more genres of music and discovering new artists.
+@@ ultrachat_449172
+@@ ultrachat_576106
+@@ ultrachat_285907
+@@ answer_ff201787_1
+0 | I've been playing my new Fender CD-60S for three weeks now and making good progress, but I want to improve my skills.
+0 | I started playing along to my favorite songs on my old keyboard today, and it was a lot of fun!
+2 | I'm particularly interested in the video lessons on Justin Guitar and TrueFire.
+4 | I'm also thinking of exploring other instruments, like the ukulele and saxophone.
+6 | I'm also considering buying a ukulele soon, I really enjoyed playing it at the music workshop I attended two weeks ago.
+8 | I started playing along to my favorite songs on my old keyboard today, and it was a lot of fun! I've been listening to a lot of music featuring the piano, which inspired me to dust off my old keyboard and start playing again.
+10 | I've been listening to a mix of rock, pop, and classical music that feature the piano prominently. I've always been a fan of Coldplay and The Beatles, and I've been enjoying their piano-driven songs lately. I've also been exploring some new artists like Max Richter and Olafur Arnalds, who create beautiful, atmospheric music that features the piano.
+10 | As for playing along to my favorite songs, it was actually a lot easier than I expected! I was a bit rusty at first, but once I got into the groove, my muscle memory kicked in, and I was able to play along pretty smoothly. It was a lot of fun, and I'm excited to continue practicing and improving my skills.
+10 | I've also been experimenting with composing my own simple melodies, which has been a fun challenge. I'm not sure if I'll ever create anything worth sharing, but it's a great way to express myself creatively and relax.
+@@ bc93cdaa
+0 | I have a friend's outdoor wedding coming up and I just got a new yellow sundress, but I'm not sure what shoes to wear with it.
+2 | I'm thinking of going with neutral sandals, but I'm not sure if I should go with flat or heeled.
+4 | I think I'll go with a 2-3 inch heel. I'm pretty comfortable in heels and I think it will elongate my legs and make the dress look more elegant.
+6 | I was thinking of checking out Nordstrom and Zappos. I've had good experiences with both of them in the past.
+8 | I'm going to check out the clearance sections on Nordstrom and Zappos right now. I love finding hidden gems at a discount.
+@@ b76a47ad_2
+0 | I've been dealing with a persistent cough
+0 | I've had a few appointments recently, and I want to make sure I don't miss any doses.
+0 | I saw my primary care doctor on the 10th of the month, and she adjusted my medication.
+2 | I'm currently taking an antibiotic and an inhaler for my cough. The antibiotic is twice a day, morning and evening, and the inhaler is twice a day as well, but I need to take it before my morning and evening doses of the antibiotic. The doctor didn't specify taking it with food, but I've been taking it with a glass of water just in case.
+4 | I've been taking the medication as scheduled since the 10th. The doctor said I need to take the antibiotic for 10 days, so I've got a few more days left.
+6 | I have a root canal scheduled on May 10th, and I'm a bit worried about managing my pain and recovery after the procedure.
+8 | I'm a bit concerned about managing my pain after the procedure. I've had some issues with my shoulder and arm lately, and I'm worried that the discomfort from the root canal might exacerbate those issues.
+10 | I'm also worried about how the root canal might affect my cough. I've been dealing with it for a while, and I don't want to make it worse.
+@@ f7a61595_3
+0 | I'm planning to attend a film festival next month
+0 | I recently volunteered at the Outfest Los Angeles LGBTQ+ Film Festival on June 22nd, where I helped with event registration and crowd management.
+2 | I'm actually considering attending a few workshops or panels
+2 | I got to watch a few films for free at Outfest, including a heartwarming romantic comedy called "Love in the Time of Pride", which was really enjoyable.
+4 | I'm thinking of attending a workshop on film criticism and a panel on indie filmmaking. I've always been interested in writing film reviews and learning more about the industry side of things.
+6 | I'm also considering attending a workshop on scriptwriting, as I've always been interested in writing my own screenplays.
+8 | I'm interested in learning more about the business side of filmmaking, especially when it comes to financing and distribution.
+8 | I recently volunteered at the Outfest Los Angeles LGBTQ+ Film Festival, where I helped with event registration and crowd management on June 22nd.
+10 | I've heard about platforms like Kickstarter and Seed&Spark, but I'm not sure how they work or what the benefits are.

@@ -1,0 +1,291 @@
+@@ 710f4e21_2
+0 | I attend Sunday mass at St. Mary's Church, and last week's sermon on forgiveness really resonated with me. It made me think about a situation where I've been struggling to forgive someone.
+2 | I recently attended a Hindu temple with a friend on his birthday, and I was fascinated by the rituals and idols.
+4 | I recently attended a Bar Mitzvah celebration and was impressed by the boy's Hebrew reading skills.
+6 | I've been attending a weekly Bible study group at my church, and we're currently studying the book of Romans. We discussed Romans chapter 8 last week, and it really spoke to me about the struggle with sin and the power of the Holy Spirit.
+10 | I've been thinking about the concept of forgiveness and how it relates to my own life. I recently attended a prayer vigil for peace in Ukraine at the cathedral in February, and it really made me think about the importance of forgiveness on a global scale. It was amazing to see people from different faith backgrounds coming together to pray for an end to the conflict.
+@@ e2cb1647
+0 | I'm thinking of upgrading my gaming setup
+2 | I've been having some issues with my current keyboard during competitive matches, especially when I'm playing Widowmaker in Overwatch.
+4 | I've been watching some pro players' streams and I've noticed they use a lot of different keybinds
+6 | I've also been watching some esports tournaments and I noticed that the Sentinels team has been doing really well in the Valorant Champions Tour.
+8 | I've been thinking about attending a gaming convention in October
+10 | I'm thinking of cosplaying as Widowmaker from Overwatch at the convention
+@@ ultrachat_132592
+8 | I love supporting local businesses with unique offerings.
+@@ sharegpt_WDCapYY_0
+@@ ultrachat_108714
+4 | I'm definitely going to look up more non-profit organizations that use live streaming for their events.
+@@ 6474cfcc
+0 | I'm trying to find a new yoga app that offers more advanced poses and sequences.
+2 | I've been using an app to guide me through my yoga practice for a few months now, and it's been really helpful.
+4 | I'm also looking to incorporate more strength training exercises into my routine.
+6 | I've been trying to establish a consistent exercise routine for a few months now, and I've made some progress. I've been focusing on upper body workouts on Mondays and Wednesdays, and lower body workouts on Tuesdays and Thursdays. I've been using light dumbbells at home, and I've noticed some muscle growth in my arms and shoulders.
+8 | I'd like to incorporate them into my morning yoga routine.
+@@ answer_626e93c4_1
+0 | I'm trying to make my morning routine more efficient.
+0 | I've switched to a darker roast and cut back to just one cup in the morning, which has been really helping me feel more focused.
+2 | I've been using a French press, but I'm thinking of going back to my drip coffee maker.
+4 | I'm actually thinking of investing in a milk frother to improve my latte game.
+6 | I've been struggling to get the foam right with my current setup, and I think a milk frother would really help.
+6 | I've been using stevia, but I'm not a huge fan of the aftertaste.
+8 | I've been trying to make my morning routine more intentional, you know? Instead of just mindlessly scrolling through my phone, I've been trying to use that time to read or catch up on emails or even just sit outside and enjoy the fresh air. It's been really nice, actually. Although, yesterday, I did get sucked into a rabbit hole of YouTube videos and ended up wasting like 20 minutes of my break.
+@@ answer_626e93c4_2
+0 | I'm trying to decide on a new coffee maker
+0 | I'm currently using a drip coffee maker, but I'm open to exploring other options.
+0 | I'm thinking of changing my morning coffee limit to two cups
+2 | I'm considering the drip coffee maker option, but I've been wanting to try a French press method too.
+2 | the darker roast I've been using lately
+4 | I think I'll try the French press method with my darker roast to see how it turns out.
+6 | I'm excited to try out the French press method with my darker roast. Speaking of my morning coffee, I have increased the limit to two cups, and I'm thinking of experimenting with different sweeteners, like stevia or honey.
+8 | I'm thinking of trying out a new herbal tea that's supposed to help with sleep.
+@@ sharegpt_4gwMuCC_11
+@@ a9e242e8
+0 | I'm planning a trip to Japan in October
+0 | I'll be staying in Shinjuku, Tokyo, for a few days and want to make the most of my time.
+0 | I've been counting down the days until my trip for months now!
+2 | I'm planning to spend a few days in Kyoto as well, so I'll look into the Kyoto City Bus and subway options.
+4 | I'm thinking of purchasing a portable Wi-Fi hotspot for my trip
+6 | I've been doing a lot of research on Japan and travel arrangements lately, and I'm getting excited for my trip.
+8 | I've been using a spreadsheet to keep track of my bookings and itinerary, but I think I'll also create a trip folder on Google Drive to store all my documents. I've also been considering using a travel wallet to keep my physical documents and valuables organized.
+10 | I'm thinking of applying for a travel rewards credit card to earn points and miles for my upcoming trips. My coworker recommended the Chase Sapphire Preferred card, which offers 2X points on travel and dining purchases.
+@@ 48a72204_2
+0 | I'm trying to get settled into my new apartment
+0 | I just moved in on March 15th, and it's been a big adjustment, but I'm loving the short commute to my new job that I started on February 20th.
+2 | I think I'll try out that "assign a home" tip and see how it goes.
+2 | I was thinking about my weekend trip to visit my sister in Chicago on January 15th, and I realized I still need to organize all the photos I took during that trip.
+4 | I did visit my sister in Chicago on January 15th, and then started my new job on February 20th, and finally moved into my new apartment on March 15th. It's been a busy few months!
+4 | I think I'll try out Google Photos and see how it goes.
+6 | I think I'll try out the chronological approach and create albums by year and month.
+6 | I'm really excited to get all my photos organized and be able to easily look back on my travels and memories, like my weekend trip to visit my sister in Chicago on January 15th.
+8 | It was a great weekend, and I'm really glad I got to spend time with my sister. Anyway, back to travel planning, I think I'll try out TripIt and see how it goes.
+@@ bed5fbab
+0 | I'm trying to plan out my schedule for the week.
+2 | I'm also trying to schedule a doctor's appointment to get my ankle checked out, it's been a month since I sprained it playing volleyball.
+2 | I've started taking tennis lessons and running regularly since then
+4 | I'm also planning to schedule a yoga session on Tuesday.
+6 | I've been thinking about my tennis progress
+8 | I've been taking tennis lessons for three weeks now, and I'm starting to get the hang of my forehand and serve.
+10 | I'm still struggling a bit with my backhand, to be honest. I feel like I'm not generating enough power and control when I hit a backhand. I've been trying to work on my footwork and grip, but it's still a work in progress.
+@@ ultrachat_435535
+12 | Sometimes it feels like psychoanalytic theory is only for the elite or wealthy.
+@@ f8ab60d7
+0 | I'm thinking of upgrading my home network to Wi-Fi 6.
+2 | I'm also thinking of setting up some automations with my smart thermostat and Google Home.
+4 | I set up my smart thermostat last weekend, and it's been working great. When I set it up, I did notice that the default temperature was a bit high, so I ended up setting it to 72 degrees.
+8 | I'm thinking of setting up a dedicated gaming network in my home
+8 | I've got a new gaming laptop with a 3070 graphics card, and I want to make sure I've got the best possible connection for online gaming.
+10 | I think I'll need to do some more research on gaming networks and routers to make sure I get the right equipment.
+10 | I set up my smart thermostat last Saturday, March 17th, and it's been working great so far. I'm loving the energy savings and the ability to control the temperature remotely.
+@@ 0e931802_2
+0 | I'm considering pursuing a Master's degree in Data Science
+0 | I've been impressed by their programs, especially after attending a career fair at a university known for its academic excellence in Stanford, California.
+2 | I'm more interested in the practical skills, so UT Austin's program seems to align better with my goals.
+4 | my experience as a marketing analyst
+6 | my experience as a mentor in the non-profit organization
+8 | my experience in taking online courses on Python programming and machine learning
+@@ sharegpt_oSemQhs_0
+@@ c2fb8e86_2
+0 | I'm trying to improve my Spanish skills
+0 | I've been watching some already
+0 | I've completed two lessons per week in my online Spanish course, so I'm getting a better grasp of the language.
+8 | I think Velvet does a great job of portraying the contrast between the wealthy and the working class
+10 | I think Velvet does a great job of portraying the complex relationships between identity, social class, and power.
+@@ answer_0cdbca92_1
+0 | I'm thinking about signing up for a triathlon in the fall
+0 | I've been doing pretty well in the volleyball league, we're 3-2 so far!
+2 | I've been doing a mix of cardio and strength training at the gym, and also playing sports like volleyball and soccer. I'm decent at swimming, I can do laps but my pace is pretty slow. I don't have a bike yet, but I'm planning to get one soon. My running experience is limited, but I did a 5K recently in 32:15. My goal is to do a sprint triathlon, and I think I have around 12 weeks to prepare. I'd like to focus on improving my swimming and biking skills.
+4 | I'm a bit concerned about fitting in all the workouts with my existing schedule, especially since I have volleyball games on weeknights and soccer on Sundays.
+6 | I'm also thinking about organizing a recreational basketball league at my office.
+8 | I think I'll scale back my involvement and see if I can find someone to co-organize the league with me. That way, I can still be involved but not have to take on too much responsibility. And I'll make sure to schedule my basketball games around my triathlon training.
+10 | I'm thinking about getting a bike fitting to make sure my bike is properly fitted to my body.
+@@ e6b6353d
+0 | I'm planning a 20-mile bike ride this weekend
+2 | I'm also planning to track my ride with my new Garmin bike computer.
+4 | I replaced the old bike's chain and cassette on February 1st, which has contributed to an improvement in the bike's performance.
+8 | I'm thinking of getting a new bike helmet to replace my old one.
+10 | I'm planning to order a new bike helmet from Specialized soon, as my current one is a bit outdated.
+@@ b5f8f07d_5
+0 | I've been trying to reduce her treats and switch to lower-calorie food, but I'm not sure if it's enough.
+0 | I recently found this adorable little collar with a bell that I had bought for her a while back but never ended up using, and it's so cute on her!
+2 | I'm thinking of making some homemade cat toys to keep her active and engaged.
+4 | I think I'll start with the paper bag mice and yarn wand.
+6 | I'll definitely try out these tips to make the yarn wand more appealing to Luna.
+6 | I've been thinking of making some homemade cat food for her
+8 | I'll definitely consult with my vet before making any changes to Luna's diet.
+8 | I was thinking of taking some new photos of her for her Instagram account
+@@ 05793e59_1
+0 | I recently attended a workshop on digital marketing at a co-working space downtown, where we covered social media advertising and SEO optimization techniques. I'm trying to create an effective ad campaign on Facebook and Instagram, but I'm not sure how to track the website analytics.
+6 | I'm planning to create a social media ad campaign to promote my website, and I'd like to track its performance using Google Analytics.
+8 | I'm planning to promote my website through social media ads, and I'd like to track the performance of the ads using Google Analytics. I recently attended a workshop on digital marketing at a co-working space downtown, where we covered social media advertising and SEO optimization techniques.
+@@ sharegpt_XaM55h6_28
+@@ ultrachat_435372
+4 | I think I'll go with Charity Navigator and take a look at their top-rated charities.
+6 | I already know which charity I want to donate to.
+@@ 18b0d357_3
+0 | I'm looking to get a bike rack for my car, so I can take my road bike on longer trips. I've been researching Thule and Saris racks
+0 | I've been doing a lot of early morning rides lately, and my new NiteRider lights, which I bought on April 5th, have been a lifesaver.
+2 | I think I'll need a hitch-mounted rack, since my car has a hitch receiver.
+4 | I'm leaning towards Thule's Evo Hitch Bike Rack
+6 | I've been using my new NiteRider lights, which I got on April 5th, and they've been a game-changer for my safety.
+8 | I'm glad I invested in those NiteRider lights - they've been a huge help on my early morning rides.
+@@ sharegpt_VPT6xsr_0
+2 | I want to write a 10 chapter nonfiction book for professional women of color who want to create the life they want
+4 | I want to Target professional women of color earning 6 figures or more and have under 10 employees. I want to use the book as a way to get people to see me as an authority in the holistic wellness and life coach space
+@@ answer_0cdbca92_2
+0 | I'm thinking of signing up for a triathlon in the fall
+0 | I'm feeling pretty confident about my athletic abilities lately, our volleyball team, the Net Ninjas, is doing well with a 5-2 record.
+2 | I've been playing volleyball and soccer
+4 | I'm also thinking of starting a recreational basketball league at my office
+6 | I think I'll start by sending out a survey to gauge interest and see how many people are willing to participate.
+8 | I think I'll start by offering group clinics and online resources to begin with, and see how it goes from there.
+10 | I'm thinking of hosting a mini tournament to wrap up the season, and I'd like to invite some of my friends from the volleyball league to join in on the fun.
+@@ ultrachat_308370
+@@ fb5dd87f_1
+0 | I'm planning a trip to a nearby bird sanctuary
+0 | I've been bird watching for about 6 months now, and I've been trying to get out at least once a week.
+2 | I think the sanctuary is about an hour and a half from my place, but I'm not sure about the specific name. I'll have to check my podcast notes. I was listening to "The Feathered Flock" and they mentioned a great spot nearby, but I didn't catch the name.
+4 | I'm in the Midwest.
+4 | I've been trying to get out to different spots, and I've been keeping track of my sightings in my birding journal.
+6 | I'm in Illinois. I've been spotting a variety of species lately, but I'm still hoping to see an Osprey someday.
+8 | The Illinois Audubon Society's Warbler Ridge Sanctuary sounds interesting, and I've heard good things about Shawnee National Forest. I might have to plan a trip down there soon.
+10 | I've been trying to get out at least once a week, and I've been keeping track of my sightings in my birding journal. It's been really rewarding to see the different species I've spotted so far. Speaking of which, I've seen 32 species so far this year, and I'm hoping to reach 50 by the end of summer.
+@@ answer_e05e4612
+0 | I'm trying to find more music similar to Tameca Jones.
+2 | I've been listening to a mix of Lo-Fi hip hop beats and Tameca Jones' album on repeat lately, and I realized I want to create a new playlist for relaxing music.
+2 | I have 20 playlists on Spotify already, and I'm looking to organize them better
+4 | I think I'll organize my playlists by mood, like you suggested. I have a lot of playlists for different moods or activities, like "Morning Boost" for upbeat tracks and "Focus Flow" for instrumental music to help me concentrate.
+6 | I think I'll start doing that to make it easier to identify the mood or theme.
+6 | I've been relying on Spotify's Discover Weekly and Release Radar, but I'm open to exploring other options.
+8 | I've been meaning to explore more music blogs and websites, and I'll definitely give those a try. I've also been thinking about attending more concerts and music events in my area
+8 | I'm actually going to see Tameca Jones live next month, and I'm super excited!
+10 | I recently started collecting vinyl and I'm really enjoying it. I just got my first record, a reissue of Fleetwood Mac's "Rumours", and I love listening to it on my new turntable.
+@@ ae15e8b6_2
+0 | I'm planning to get a gift for my mom's birthday, and I was thinking of getting her a nice piece of jewelry to go with the handmade wooden jewelry box I found on Etsy.
+0 | I've been using reusable cloth gift bags lately, and I love them. Speaking of gifts, I just gave a onesie and a set of baby books to my friend's baby shower about two weeks ago, and it was a hit!
+2 | I'm actually considering getting a necklace from the new boutique store that just opened in the mall. I bought a beautiful silver necklace from there for my sister's birthday a few weeks ago, and I loved the quality.
+4 | I'm also thinking of getting a gift wrapping service to go with the jewelry, something that's eco-friendly and nice.
+6 | I've been opting for eco-friendly gift wrapping lately
+6 | I've been using a spreadsheet to keep track of my spending
+8 | I think I'll explore some of those budgeting apps and gift-tracking apps to see which one works best for me. I've been trying to reduce my plastic usage
+8 | I've been buying gifts in bulk for upcoming events, like a set of candles for hostess gifts and a few bottles of wine for future dinner parties.
+@@ sharegpt_SoyhGNj_0
+@@ ultrachat_418604
+4 | I think I'll start by focusing on developing unique content and offering exclusive deals to my customers.
+6 | I'm a bit worried about measuring the performance of my campaign.
+@@ ultrachat_279668
+@@ 52381716_1
+0 | I had a bit of an accident this morning - I spilled coffee all over my shirt while rushing to a meeting, and I'm not sure how to get the stain out.
+4 | I'm also looking for some new coffee blends to try out. I've been using this "Morning Sunrise" blend from the coffee shop downtown, but I'd love to explore other options.
+6 | I've been meaning to try some new coffee blends, and citrus flavors sound really appealing.
+6 | I've been using oat milk, but I'm open to trying other options.
+8 | I've been loyal to oat milk, but it's good to mix things up. By the way, I've been trying to cut down on my caffeine intake, so I'm also looking for some herbal teas to try.
+10 | I've been enjoying chamomile tea before bed, and it's been really helping me wind down. I've also been trying to cut down on my caffeine intake, so it's nice to have some herbal options.
+10 | I've been using a simple tea ball, but I'm curious about other options.
+@@ sharegpt_ErOTMZ3_59
+@@ 793ff37a
+6 | I'm interested in learning more about language exchange and cultural exchange programs.
+8 | I'm interested in increasing my productivity and organization.
+@@ 124f5dc3_2
+0 | I'm looking for some gift ideas for a friend who's into fashion. I recently got a silver necklace with a tiny pendant for another friend, and it was a hit.
+2 | I'm particularly interested in the minimalist chic earrings.
+4 | I've been trying to be more thoughtful and intentional with my gift purchasing habits, and it's been a fun and rewarding experience. Speaking of which, I recently got a silver necklace with a tiny pendant for my best friend's 30th birthday on the 15th of March, and it was a hit.
+6 | I'm also interested in getting a gift for my neighbor who helped me with dog-sitting while I was away on a trip last month.
+8 | I actually got a $10 gift card to a coffee shop for my neighbor who helped me with dog-sitting while I was away on a trip last month. It was a small token of appreciation, but I'm sure they'll enjoy it.
+10 | I'm still interested in getting those earrings.
+@@ 7c9b09ac
+0 | I'm trying to plan a night photography shoot in the city.
+4 | I've been trying to improve my skills in this area, especially with the new lens I got.
+6 | I've been trying to improve my skills in capturing images of flowers and plants, especially with the new lens I got. I've been experimenting with different angles and compositions, but I'm having trouble getting the focus right.
+8 | I've been trying to improve my skills in capturing images of flowers and plants, especially with the new lens I got. I've been experimenting with different angles and compositions, but I'm having trouble getting the focus right.
+10 | I recently had a photo session with my friend's dog, Max, and I'm looking to improve my skills in this area.
+@@ a76e7e3c_5
+0 | I've already gotten a good head start, and I took advantage of the pre-Black Friday sale at Nordstrom Rack earlier in November, scoring some great deals on high-end boots.
+2 | I'm pretty happy with my budget so far, considering I've already snagged some great deals. My main concern is making sure I don't forget about any of the items I still need to get, and also keeping track of my spending so I don't go overboard.
+4 | I've actually been using Rakuten for my online purchases, so I'm already earning cash back on some of my holiday shopping. I like the idea of using a spreadsheet to track my spending, though.
+6 | I think the first template will work well for me. I like the idea of tracking my spending by category.
+8 | I think I'll keep the cash back rewards separate, so I can see how much I've earned back and adjust my budget accordingly.
+10 | I'm thinking about making some more purchases soon, like a new coffee table and a set of outdoor furniture.
+@@ 699a65b4
+0 | I'm looking for some new yoga classes to try.
+2 | I've actually been attending a restorative yoga class at a studio near my house, which I really love. The instructor, Rachel, is great and it's been helping me feel more centered and focused.
+4 | I think it's the calming atmosphere she creates in the class, and her gentle adjustments that make me feel really comfortable. Also, I've noticed a significant improvement in my flexibility since I started attending her class, especially in my hamstrings and hip flexors.
+6 | I've been attending her class for about 3 months now, and it's been a great addition to my yoga practice. I also try to do a 10-minute morning flow at home every day, focusing on sun salutations and gentle stretches.
+8 | I find that my daily morning flow helps me feel more centered and focused for the rest of the day. I also notice that my energy levels are higher, and I feel more motivated to tackle my daily tasks.
+10 | I haven't really been focusing on meditation or breathwork specifically, but I have been trying to incorporate more mindfulness into my daily activities. I've been trying to be more present in my daily tasks and focus on the sensations in my body, rather than getting caught up in thoughts.
+@@ sharegpt_LYdAIQw_11
+@@ 2ba1710e_1
+0 | I'm trying to organize my photography gear
+0 | I just got my Canon EOS 80D camera body back from the Canon authorized service center after sending it in for maintenance.
+2 | I was thinking of getting a lens cleaning kit, but I'm not sure which one to choose.
+2 | I recently got my new 50mm f/1.8 prime lens, and I love the bokeh effect it gives to my photos.
+4 | I'm considering the Zeiss Lens Cleaning Kit since I've heard good things about the brand.
+6 | I think I'll go with the Zeiss Lens Cleaning Kit. I'm willing to invest in a good quality cleaning kit since I've recently invested in a new lens and camera body. Speaking of which, I sent my camera body to the Canon authorized service center for maintenance, and it was a great experience.
+8 | I'm actually thinking of selling some of my old photography gear, including my old Nikon D3200 camera body and a few lenses.
+10 | I think I'll start by listing my old Nikon D3200 camera body and lenses on Craigslist and Facebook Marketplace. I'll make sure to include clear photos and descriptions of the condition, and set a competitive price based on my research.
+@@ answer_cdba3d9f_2
+0 | I've recently gotten into stand-up comedy and I'm trying to improve my craft. Last month, I finally worked up the courage to attend an open mic night at a local comedy club, and it was amazing to see people trying out their material in front of a live audience.
+2 | I've been trying to write jokes, but I'm not sure how to make them flow properly.
+4 | I've been trying to write jokes, but I'm not really sure how to make them relatable. I've been carrying a small notebook with me everywhere and jotting down ideas as they come to me. Some of them are terrible, but a few have potential. I've been testing them out on my friends and family, and it's been great to see what works and what doesn't.
+6 | I've been trying to write jokes about my everyday experiences, but I'm not sure how to make them funny.
+8 | I've been trying to write jokes about my everyday experiences, but I'm struggling to make them funny. Last month, I finally worked up the courage to attend an open mic night at a local comedy club, and it was amazing to see people trying out their material in front of a live audience. I've been trying to apply what I learned from that experience to my own writing, but I'm still having trouble finding the humor in mundane situations.
+@@ answer_cdba3d9f_1
+0 | I've been really into stand-up lately - I think it started about 3 months ago when I watched that Netflix special by John Mulaney, and I've been watching stand-ups regularly ever since.
+2 | I'd love to see some live comedy and maybe even try my hand at it.
+6 | I think I'll try attending a few open mics first to get a feel for the scene and see how I like it.
+8 | I think I'll try to come up with some new material for the first few open mics, and then start refining my best jokes as I get more comfortable.
+10 | I think I'll definitely start recording my performances and reviewing them to see what I can improve on.
+@@ ultrachat_189206
+4 | I think I'll start by attending some local events and seeing where that takes me.
+6 | I'm also interested in connecting with other pastors who share my passion for social justice.
+8 | I'm really excited to start getting more involved with social justice issues in my community but I'm a bit nervous about reaching out to other pastors.
+@@ 0cf86cbe_1
+0 | I'm trying to find some new TV shows to watch.
+0 | I just finished watching the entire series around Christmas time with my sister, and it's still fresh in my mind.
+2 | I've heard great things about Narcos and Better Call Saul.
+2 | I've never seen it before, but the plot sounds intriguing.
+6 | I think I'll try to pace myself through the episodes. I don't want to get too overwhelmed with the tension and complexity of the show.
+8 | I've heard great things about Big Little Lies and Killing Eve.
+8 | I've been really into The Expanse on Amazon Prime, and I'm looking for something similar.
+10 | I haven't had a chance to explore all of Amazon Prime's offerings yet, but I've heard great things about The Man in the High Castle. I'll have to add it to my watchlist.
+@@ sharegpt_rZiWIJu_0
+@@ ultrachat_517780
+4 | I'm not much of a skier, but hot springs sound amazing!
+8 | I'll make sure to check ahead and book my spot at the hot springs.
+@@ ba6b67af_3
+0 | I'm trying to eat more protein-rich meals, especially after my gym sessions. I head home, shower, and make myself a protein-rich dinner, usually consisting of grilled chicken or fish with quinoa and steamed vegetables.
+4 | I'm also thinking of trying out some new protein-rich snacks to have after my workout.
+6 | I'm particularly interested in the energy balls.
+8 | I was thinking of also making some protein smoothie packs to have after my workout.
+10 | I'm thinking of trying out the strawberries & cream protein powder flavor with some frozen mixed berries.
+@@ sharegpt_4ZjuTCw_0
+@@ 6f9e197b_2
+0 | I've got a lot of them and I want to keep them in good condition.
+2 | in addition to cleaning, I've also been using a product to condition my leather shoes, which has helped to restore their original look and feel.
+4 | I have a lot of shoes, and I'm not sure what criteria to use to make that decision.
+6 | I've been thinking about getting rid of my old Ugg boots, they're no longer waterproof and they're just taking up space in my closet.
+8 | I think I'll donate them to Goodwill. It's easy and convenient, and I like the idea of supporting a good cause. Plus, I can use the tax deduction.
+10 | I'm thinking of organizing my shoe rack
+@@ answer_0714183a
+0 | I just moved in a few weeks ago and still exploring the area.
+2 | It's in the city, near my new apartment which is about 20 minutes away from my old place. I'm open to trying unique or independent coffee shops, and would prefer ones with free Wi-Fi and outdoor seating.
+4 | I actually drove to my parents' house last weekend and it took around 2 hours. The drive back was quite tiring, especially since I had a long day at work on Monday.
+6 | I'm actually in the city, and my new apartment is about 20 minutes away from my old place. I've been trying to explore the area, and I found a few decent restaurants and coffee shops nearby when I went to finalize the paperwork and pick up the keys a week before the move.
+8 | it took me and my friends around 5 hours to move everything into the new apartment, but it was worth it to be closer to work and save on commute time.
+10 | I've been trying to incorporate more walking into my daily routine, and I've started taking the stairs instead of the elevator at work.
+@@ f684ac4c_2
+0 | Settlers of Catan, which I recently played with my friends Mike and Rachel at a game night at Mike's apartment.
+2 | I actually just played it with my cousins on New Year's Eve and really enjoyed it.
+2 | I've heard it's a bit more relaxed and easy to learn
+4 | I'm actually thinking of playing Carcassonne with my girlfriend, who's new to board games.
+6 | I think Carcassonne would be a great choice for my girlfriend. We actually played a game together a few weeks ago and she really enjoyed it. I taught her how to play and she picked it up quickly. We're planning to play again soon.
+6 | when I played Settlers of Catan with my friends Mike and Rachel at a game night at Mike's apartment, they already knew how to play, so it was easy to get started.
+8 | I'm thinking of hosting a game night with my friends Mike and Rachel, and I want to play a game that's a bit more complex than Settlers of Catan.
+8 | We're all familiar with board games, so we can handle something a bit more challenging.
+10 | I think I'll go with Scythe. I've heard great things about it, and the theme and mechanics seem really interesting. Plus, I think Mike and Rachel will enjoy the complexity and depth it offers.
+@@ 68efdf15_2
+0 | I watched the UEFA Champions League final between Manchester City and Chelsea before that, and it was a thrilling match.
+6 | I've been following the UEFA Champions League for a while now
+6 | I watched the UEFA Champions League final between Manchester City and Chelsea before that, and it was a thrilling match.
+8 | I've been following the French Open tennis tournament lately, and I was impressed by Novak Djokovic's comeback in the final set against Stefanos Tsitsipas.
+10 | I've also been following the Formula 1 season, and I was impressed by Lewis Hamilton's win at the Monaco Grand Prix.

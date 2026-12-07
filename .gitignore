@@ -4,7 +4,14 @@ __pycache__/
 *.pyc
 .venv
 
-# Third-party eval source data, fetched on demand -- see
-# evals/generate/adapt_longmemeval.py's docstring for the download command.
-# Not committed: large (~15MB), and licence status is unverified.
+# Third-party eval source data, fetched on demand -- see the USAGE section of
+# evals/generate/adapt_longmemeval.py and adapt_stale.py. Not committed: ~600MB.
 evals/data/source/
+
+# Session text rebuilt from the source files by the adapters (~120MB). The case
+# files next to them are committed and reference these sessions by id.
+evals/data/public/sessions_*.jsonl
+# Generated review file, contains session text.
+evals/data/public/spot_check.txt
+# Note-extraction work batches (session text), rebuilt by notes_export.py.
+evals/data/public/notes_work/

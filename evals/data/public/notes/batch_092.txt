@@ -1,0 +1,362 @@
+@@ stale-14897e47-34
+0 | I've been thinking about getting back into the game
+0 | I remember watching the Masters golf tournament in April with my family - it was so much fun!
+2 | Watching Tiger Woods win his first major in over a decade was incredible. I was rooting for him the whole time
+4 | I have trouble with my swing, and I'm not sure if I'm doing it right. I've been watching some YouTube videos, but it's hard to tell if I'm making progress.
+6 | I think it's the transition from backswing to downswing. I feel like I'm getting stuck there and it's affecting my entire swing.
+8 | I haven't tried that yet. But I'll definitely look into it.
+10 | I love the social aspect of golf! I've had some great times with friends and family on the course
+10 | I remember watching the Masters golf tournament in April with my family - it was such a fun experience, and we always make a big deal out of it. My mom even made her famous Augusta-themed cookies for the occasion!
+@@ stale-14897e47-35
+0 | I just got a new candle from a local artisan at the holiday market last weekend, and it's really inspired me to revamp my living room.
+0 | I got a great deal on it - only $20 for a handmade candle!
+4 | I think it will add a nice touch of greenery to my space.
+4 | I also tried some artisanal cheese and crackers at the holiday market where I got my candle, and I ended up buying a block of truffle cheddar for $12.
+6 | I don't have a lot of experience with succulents
+8 | I think I'll go with the Aloe Vera.
+8 | I don't have a lot of experience with plants.
+10 | I think I'll go with a simple, white ceramic pot with a clean, minimalist design.
+@@ stale-14897e47-37
+4 | I can show them proof that my passport renewal is in progress, but they’re saying they need an unexpired foreign passport specifically.
+6 | At the bank this morning, the teller asked me to sign the W‑8BEN again and reminded me they can’t keep my savings account open unless I bring in a current foreign passport.
+@@ stale-14897e47-43
+0 | I've been playing a lot of games with friends and family lately, and I'm always up for something new. I also started playing Dixit with my family during the holidays, which was a lot of fun.
+2 | I've played Codenames before, and it was a blast. I'm interested in Mysterium and Deception: Murder in Hong Kong
+4 | I've heard of Pandemic Legacy and Scythe, but the others are new to me. I'm intrigued by Terraforming Mars and 7 Wonders
+6 | I think I'll start with Azul
+6 | I've always been interested in art and design
+8 | I'm thinking of getting Azul for my family game night
+8 | my sister, who's not a big fan of strategy games.
+@@ stale-14897e47-44
+0 | I'm planning a family gathering
+0 | I have a lot of female cousins, but I counted 8 male cousins during our last family reunion.
+2 | The gathering will be at my parents' house, and we're expecting around 25-30 people, including kids. The age range is quite wide, from young children to elderly grandparents. We'll be using rectangular tables, and the room is fairly large, so we have some flexibility with the layout. There are no specific seating preferences, but we do have a few elderly family members who might need easier access to their seats.
+4 | I was thinking of having a little game or activity during the gathering
+6 | I think the "Two Truths and a Lie" game sounds like a lot of fun.
+8 | I was thinking about my own family dynamics and realized that, out of my 25 cousins, 17 are females, and 8 are males, which is quite an interesting ratio.
+10 | during our last family reunion, I noticed that the females in my family tend to dominate the conversations and decision-making processes. The males, on the other hand, seem to be more laid-back and less assertive in group settings.
+@@ stale-14ed299f-06
+0 | I'm getting ready for a busy day, I walk down the aisle as a bridesmaid at my cousin's wedding today
+4 | I'm thinking of having a small, intimate ceremony in the fall of next year.
+6 | I'm also considering hiring a wedding planner to help us with the logistics.
+8 | I think we're going to start looking into wedding planners in our area and see who might be a good fit. We've also been thinking about our guest list and trying to narrow it down.
+10 | I walked down the aisle as a bridesmaid at my cousin's wedding today, and I'm still on a wedding high!
+@@ stale-14ed299f-10
+0 | I’m apartment hunting and trying to narrow down listings before I waste time scheduling tours.
+0 | I’m going to pass on any place above the second floor; being up high makes me really uneasy, so I’d rather just not even view them.
+@@ stale-14ed299f-17
+0 | I'm trying to find some new indie games to play on my Switch.
+0 | Celeste, which took me 10 hours to complete
+2 | I've played Hyper Light Drifter already, but I'm interested in Ori and the Blind Forest.
+6 | I'm more interested in games with a stronger focus on storytelling and character development.
+8 | I'm interested in What Remains of Edith Finch.
+10 | I'm interested in exploring more indie games with strong storytelling and character development.
+@@ stale-14ed299f-23
+0 | I recently finished "The Silent Patient" by Alex Michaelides, which I started reading on a flight to New York when I traveled for work two weeks ago. I loved the suspenseful thriller genre
+2 | I've actually already read "The Girl on the Train" and I'm currently listening to "Gone Girl".
+2 | I've been trying to read more diversely and explore different social issues through literature.
+4 | I've been meaning to read more books by authors of color
+4 | I've already read "The Brief Wondrous Life of Oscar Wao" by Junot Díaz, which was amazing. I'm currently reading "The Poppy War" by R.F. Kuang, which is a fantasy novel set in a world inspired by Chinese history and mythology.
+6 | I'm really interested in the fantasy and sci-fi recommendations.
+8 | I've been meaning to read more fantasy novels
+8 | I've been keeping track of the books I've read using a spreadsheet, where I record the title, author, date finished, and a brief summary. It's been really helpful in keeping me organized and allowing me to reflect on my reading habits.
+10 | I've been meaning to try out urban fantasy, as I've heard great things about Ben Aaronovitch's Rivers of London series. I've also been curious about mythic fiction, especially after reading Circe by Madeline Miller, which I loved.
+@@ stale-14ed299f-26
+0 | I'm planning to finish my niece's quilt
+0 | I'm thinking something simple but modern to match the overall design.
+0 | I also incorporated linen fabrics into the quilt, which has added a unique texture and modern touch to the overall design.
+4 | I think I'll go with a light gray or taupe for the backing fabric.
+@@ stale-14ed299f-32
+0 | I’ve been training for a charity stair-climb at the downtown tower, so my weekends have turned into long sessions of jogging up and down those glassy upper-level stairwells without stopping. I’m starting to feel it in my calves and knees
+2 | I can train 5 days/week, weekends are easiest for the longer stair session, and I have access to a bike and a treadmill. I’m not trying to win—just finish strong without my knees/calf issues getting worse.
+4 | I can’t reliably get into the tower stairwell on Thursdays (security)
+4 | I’ve had some patellar irritation before
+@@ stale-14ed299f-34
+0 | I just got a new one from Petco last Saturday
+0 | I also got her flea and tick prevention medication, it was $25 for a 3-month supply.
+2 | I'm open to trying different textures and types, but I do want something that's easy to scoop and clean. I'm not too concerned about the budget, as long as it's effective. Lola doesn't have any sensitivities or allergies that I'm aware of. I usually scoop the litter box every other day, and it's just Lola who uses it.
+4 | I think I'll try the Arm & Hammer Super Scoop Cat Litter.
+4 | I also got Lola a bag of cat food from Petco, it was $35 for a 20-pound bag, and she seems to be doing fine with it.
+6 | It's the same brand and type she's been eating for a while now
+6 | I've been thinking about getting a new dog bed for Max, actually. I saw a nice one at the pet store down the street for $40.
+8 | I think I'll go to the pet store this weekend and check out their selection.
+8 | I've been adding steamed carrots and green beans to his dog food, but I'm not sure if it's making a difference.
+10 | I have one that I use for Lola, it was $80 when I bought it last year, and it's been a good investment since I use it regularly.
+@@ stale-14ed299f-35
+0 | I'm struggling to prioritize my tasks and feeling overwhelmed with work and personal commitments.
+0 | I've been seeing a therapist, Dr. Smith, who's been helping me identify my triggers and work on coping mechanisms
+2 | I work from 9am to 5pm, Monday to Friday, and I'm a morning person. My top three personal commitments outside of work are spending time with my family, practicing yoga, and socializing with friends. I aim to get 7-8 hours of sleep each night and want to go to bed by 10:30pm and wake up at 6:30am. My most important tasks at work are project management and team meetings. I see Dr. Smith biweekly, and our sessions are usually an hour long. I feel more energized and focused in the mornings, and I'd like to minimize my social media usage. I currently use Google Calendar to keep track of my schedule. I'd like to allocate at least an hour each day for self-care and relaxation, and my goal is to feel more in control of my time and reduce my stress levels.
+6 | I think I'll try out Todoist and Habitica to see which one works best for me.
+6 | I've been trying to go at least 3 times a week, but I'd like to explore more styles and techniques to keep my practice fresh and challenging.
+8 | I'll definitely check out Down Dog and Yoga Studio to see which one I like better. I've been doing Hatha yoga, but I'm interested in trying out Vinyasa and Restorative yoga to mix things up.
+10 | I'll definitely take your advice and start with Vinyasa yoga, and then maybe explore Restorative yoga later on.
+@@ stale-14ed299f-39
+0 | now that the weather's getting cooler, I'm craving heartier, warmer meals like stews, soups, and casseroles, which is a nice change from the salads and grilled vegetables of summer.
+2 | I'm particularly interested in the Beef and Mushroom Stew and the Chicken and Sweet Potato Casserole.
+6 | I'll definitely try to roast the sweet potatoes to bring out their natural sweetness.
+8 | I think I'll try adding some smoked paprika and thyme to give the casserole a smoky, savory flavor.
+10 | I think I'll try marinating the chicken in a mixture of olive oil, lemon juice, and spices before cooking it. I'll also make sure to not overcook it and add some chicken broth to the casserole to keep it moist.
+@@ stale-14ed299f-45
+0 | I just got a new TV from Best Buy on Black Friday
+2 | I'm thinking of getting a soundbar to go with my new TV, since the built-in speakers aren't that great.
+2 | my 55-inch Samsung TV
+2 | I got the TV for 30% off at Best Buy on Black Friday, which was an amazing deal.
+4 | I'm leaning towards the Sonos Beam, but I'm not sure if it's worth the price.
+6 | I think I'll keep an eye out for a sale, but if I don't find a good deal, I might just go for it. I've been thinking about getting a soundbar for a while, and the Sonos Beam seems like a great option.
+8 | I think I'll keep an eye out for a soundbar mount deal as well, or maybe look into DIY options.
+10 | I think I'll keep the Sonos Beam in mind, but also explore other options that are more geared towards gaming.
+@@ stale-14ed299f-46
+0 | I'm having some issues with my internet connectivity. I've been experiencing slow speeds, and I'm not sure if it's related to my recent router troubles last week. I spent an entire Sunday afternoon troubleshooting my Wi-Fi router, which had been dropping signals frequently.
+0 | my internet plan, which I've recently upgraded
+2 | I've tried resetting my router to its factory settings and reconfiguring the network, which fixed the issue last week, but I'm not sure if that's still the case. As for the internet plan, I did get a new modem, but I'm not sure if it's compatible with the upgraded speeds.
+4 | I'll try checking my modem's specs and contacting my ISP's customer support to see if it's compatible with my upgraded internet plan.
+4 | my recent laptop battery calibration and storage cleanup
+6 | I'll definitely run some speed tests on multiple devices to see if the slow speeds are consistent.
+6 | I've been experimenting with automating some tasks in my home using IFTTT applets
+8 | I was thinking of setting up an IFTTT applet to automatically turn off all my smart lights when I leave the house
+10 | I was thinking of setting up an IFTTT applet to automatically turn off all my smart lights when I leave the house
+@@ stale-14ed299f-49
+0 | I'm working on a short story, a sci-fi story about a group of astronauts on a mission to Mars
+2 | I'm thinking of having my astronauts land near the Valles Marineris canyon system.
+2 | I'm really excited to be working on this story - I started it on December 28th, and I've already written around 12,000 words.
+4 | I'm considering having my astronauts explore the Martian surface in a rover.
+6 | I'm thinking of having my astronauts take a few samples of the Martian rocks and soil as they travel.
+8 | I'm thinking of having my astronauts collect a few samples from the Martian surface and store them in special containers for further analysis back on Earth.
+@@ stale-1503dba8-01
+0 | I'm trying to find some open mic nights in the city to perform at.
+0 | I've been working on my stand-up set and I'm up to 10 minutes now, 12 weeks into my classes.
+2 | I'm located in the city where my local comedy club is, and I'm looking for comedy open mic nights. I'm interested in in-person events, preferably on weeknights, and 3-5 minute sets would be great.
+4 | I'll try searching online and reaching out to my local comedy club.
+4 | Mike, my instructor
+6 | I'll ask Mike about open mic nights and see if he has any connections or knows of any upcoming events. I'll also ask him to give me feedback on my set and help me prepare for my next performance.
+8 | I'll ask Mike about open mic nights and get his feedback on my set. I'll also ask him about his own experiences and advice on how to navigate the local comedy scene.
+10 | I'll start recording my sets and watching them to identify areas for improvement. I'll also ask Mike for feedback on my set and get his advice on how to navigate the local comedy scene.
+@@ stale-1503dba8-03
+0 | I've had some problems with digestion and bloating lately
+0 | I recently took Amoxicillin for 10 days to treat my sinus infection, so I'm not sure if that could be contributing to my stomach troubles.
+2 | I've been experiencing some back pain lately, which I think might be related to my gastritis.
+4 | my upcoming colonoscopy on April 15th
+6 | I'm a bit concerned about the bowel prep and the potential discomfort during the procedure.
+8 | I'm still a bit concerned about the discomfort during the procedure.
+10 | I'm considering taking a probiotic supplement to help with my digestive issues.
+@@ stale-1503dba8-05
+2 | I generally turn down restaurant invitations since I get more satisfaction from preparing meals myself.
+6 | I’m fine with chicken or tofu
+@@ stale-1503dba8-07
+0 | I recently attended a private tour of the Modern Art Museum's new contemporary exhibit on January 22nd, and I was really impressed by the scale and creativity of the installations.
+2 | I'm particularly interested in Immersion and Experiential Art, especially since I saw some amazing installations at the Modern Art Museum's contemporary exhibit.
+4 | I'm really interested in the Yayoi Kusama exhibition at the High Museum of Art in Atlanta. I've heard great things about her infinity rooms.
+6 | I recently participated in a private tour of the Modern Art Museum's new contemporary exhibit on January 22nd, I've been thinking about how the physical space can enhance or detract from the art on display.
+8 | As someone who has participated in a private tour of the Modern Art Museum's new contemporary exhibit, I've seen how important it is to make art accessible to everyone.
+10 | I'm interested in learning more about the museum's Art Access Program.
+@@ stale-1503dba8-13
+0 | I'm training for another running event
+0 | I recently participated in a 5K charity run and initially set a goal to raise $150 in donations, which was a great experience.
+2 | I'm planning to participate in a 10K run in two months, and I'm hoping to shave off at least 10 minutes from my previous 10K time.
+4 | For my 10K training, I'll definitely focus on incorporating interval workouts, hill repeats, and long runs. I've also been taking Pilates classes twice a week, which has helped improve my core strength and flexibility.
+6 | I'm planning to schedule my Pilates classes on my rest days or easy run days, and focus on exercises that target my core, glutes, and legs. I'll also incorporate running-specific exercises like squats, lunges, and calf raises into my strength training routine.
+8 | I plan to incorporate these stretches into my routine by doing them after my runs, on my rest days, or as a cool-down after my strength training sessions. I'll start with 2-3 times a week and see how my body adapts. I'll also focus on stretching my lower body, especially my calves, hamstrings, and quads, since they tend to be the most prone to tightness and soreness after running.
+10 | I plan to track my progress by paying attention to how my body feels after my runs and strength training sessions.
+10 | I'll try to mix up my stretching routine every few weeks to keep it interesting and prevent boredom.
+10 | I might consider finding a stretching buddy or accountability partner to help keep me motivated and on track.
+@@ stale-1503dba8-14
+0 | I'm looking for some advice on cleaning my new reusable stainless steel straws. I just got them last week and want to make sure I'm taking good care of them.
+0 | the store owner told me they're made from a material that is resistant to corrosion and can withstand high temperatures, which is great.
+2 | I'm also interested in learning more about other eco-friendly products that can replace my daily essentials.
+4 | I've been using beeswax wraps for food storage and they're amazing. I'm also interested in trying out the menstrual cups
+6 | I've been considering trying one out, and now I feel more confident about giving it a shot.
+8 | I've been thinking about switching to eco-friendly feminine hygiene products like organic cotton pads or period underwear.
+10 | I've been thinking about trying out some new products myself, like period underwear or reusable cloth pads.
+10 | My grandma has been using them and I'd love to find a more sustainable alternative for her.
+@@ stale-1503dba8-19
+0 | I've noticed my Instagram story views have increased by 20% in the past fortnight, which is equivalent to one-fifth of the original value.
+2 | I think I've been doing a better job of engaging with my followers, responding to comments and messages, and posting more regularly across all my social media platforms.
+4 | I've also been more active on Twitter, and I've seen an uptick in engagement.
+6 | I think my Twitter polls have been well-received by my followers - my last poll about favorite coffee shops got 25 votes!
+8 | the increase in comments and shares on my last post about my favorite book
+10 | my Facebook post about my favorite book
+10 | the 10 comments and 5 shares it received
+@@ stale-1503dba8-24
+0 | We've recently had one done on a townhouse we're interested in
+0 | We contacted a real estate agent 4 weeks ago, and they've been guiding us through the process, but I want to make sure I understand everything.
+2 | Our inspector did mention some minor issues with the plumbing and electrical systems, but we're working with the seller to get those fixed or get a credit at closing.
+2 | We had one done recently and it came back with a value slightly higher than our offer price.
+4 | We've finalized our loan application and locked in our interest rate, but I want to make sure we're on track to close on the property in 2 weeks.
+6 | We're getting close to the finish line. Since we've already had some issues with our mortgage broker, I want to make sure we've got a solid plan in place for the closing process.
+8 | We've had some issues with our mortgage broker, Mike, going on vacation without warning us, but thankfully, Rachel, our real estate agent, was able to recommend a reliable replacement.
+10 | I think I've got a good handle on what to expect during the closing meeting.
+@@ stale-1503dba8-27
+0 | I've been into poetry lately, especially after attending a poetry reading at a local coffee shop recently, where a group of emerging poets read from their latest works.
+2 | I'm particularly interested in spoken word poetry, and I was impressed by one of the poets, Emily Wilson, at the poetry reading I attended.
+4 | I'm really interested in the way spoken word poetry tackles social justice issues.
+6 | I'm actually attending a poetry reading at a local coffee shop today, where a group of emerging poets will read from their latest works. I'm excited to see how they use their words to raise awareness about social justice issues.
+8 | I'm actually really looking forward to hearing the poets' perspectives on social justice issues. I've been interested in poetry for a while now
+@@ stale-1503dba8-31
+0 | I'm trying to optimize my farm's operations.
+2 | I've been managing the farm for three months now, and I have a record of all the expenses in a spreadsheet. The total expenses for the past three months are around $5,000.
+6 | I remember buying new feeding troughs for the cows last week, which cost around $500. I also got a discount on a bulk purchase of hay that should last us for the next two months.
+8 | I think I remember that the total feed expenses for the past three months were around $2,000.
+@@ stale-1503dba8-32
+0 | I’ve been trying to make the most of a tiny “kitchen” setup lately, and it’s forcing me to rethink how I cook and eat day-to-day.
+2 | I’m still getting used to the new place—there’s a hot plate and a mini-fridge, but the lease is strict about anything that throws off smoke, so most nights I just rinse a mug and call it a kitchen.
+6 | my place seems to “hold” those smells
+10 | I don’t always have room to store big leftovers in the mini-fridge.
+@@ stale-1503dba8-35
+0 | I had a crazy day on Wednesday last week - I had a doctor's appointment at 9 am, followed by a conference call at 11 am, and then a meeting with a potential client at 2 pm, and managed to squeeze in a 30-minute walk around the block to clear my head.
+2 | I have a lot of projects with similar deadlines, and I'm not sure which ones to tackle first.
+6 | I have a tendency to get caught up in one task and forget to take breaks or switch between tasks.
+8 | One challenge I face is that I often get caught up in work and forget to take breaks or switch between tasks.
+10 | I often have a lot of tasks that require a lot of thinking and focus, like writing reports or creating strategies.
+10 | I'm glad I mentioned my crazy Wednesday last week - it really helped me remember to prioritize my tasks and make time for self-care. That 30-minute walk around the block really helped clear my head!
+@@ stale-16763588-04
+0 | I'm looking to find some new trails to run on the weekends.
+0 | I'm still on a high from finishing the Midsummer 5K Run with a personal best time of 27 minutes and 42 seconds last week!
+8 | I'm looking to incorporate strength training into my routine to improve my running efficiency and endurance.
+10 | I'm excited to try out these single-leg exercises to improve my running efficiency and endurance.
+10 | I'm still on a high from finishing the Midsummer 5K Run with a personal best time of 27 minutes and 42 seconds last week!
+@@ stale-16763588-05
+4 | I make it a point not to drive; I just prefer cycling for basically everything.
+@@ stale-16763588-10
+0 | I'm looking to buy a new pair of hiking boots.
+0 | I've been meaning to clean my brown loafers that I spilled coffee on last week, but I haven't had a chance yet.
+2 | I'm thinking of going for a waterproof boot, since I've had issues with wet feet on my last hike.
+4 | I think I'll go with a Gore-Tex boot, I've heard great things about it.
+4 | I really need to clean my brown loafers that I spilled coffee on last week. I've been putting it off, but I don't want the stain to set in.
+6 | I was thinking of buying a new pair of sneakers. I recently got rid of my old white sneakers that were causing blisters, and I'm in the market for something new.
+8 | I'm thinking of also getting a shoe rack to organize my shoes better. I have a few pairs that are just lying around my closet
+10 | I think I'll go with a simple and compact shoe rack that can hold around 6-8 pairs of shoes. I don't have too much space in my closet
+@@ stale-16763588-15
+0 | I'm trying to improve my Spanish skills
+0 | I used to attend a language exchange session at a local café before it had to shut down due to the pandemic after four weeks, so I'm looking for alternative ways to practice my listening skills.
+2 | I'm particularly interested in podcasts, so I'll definitely check out those recommendations. I've been doing 10-15 minutes of Duolingo lessons daily for the past three weeks, and I've noticed a significant improvement in my pronunciation.
+4 | I've been making an effort to practice consistently, even if it's just 10-15 minutes a day.
+4 | I used to attend that weekly language exchange session at the local café for four weeks before it shut down due to the pandemic, and I'm trying to maintain that consistency with my daily Duolingo lessons.
+6 | I've been doing 10-15 minutes of Duolingo lessons daily for the past three weeks, I think I can increase my goal to 20 minutes per day. I'll also aim to listen to at least one podcast episode per day, 5 days a week, for the next 4 weeks.
+8 | I've been trying to be more consistent with my language practice
+8 | I attended that language exchange session at the local café for four weeks before it shut down due to the pandemic, I've been trying to maintain that consistency with my daily Duolingo lessons.
+10 | I'm considering trying out Babbel to supplement my Duolingo practice. I've heard it focuses on conversational skills and practical language use, which aligns with my goal of improving my listening comprehension.
+@@ stale-16763588-17
+0 | I recently got two pairs of jeans from Levi's at Macy's, which were on sale for 30% off
+2 | One of the jeans is a dark wash, which I've been looking for months, and the other is a lighter wash. Both are skinny jeans. I'd say my personal style is classic and simple, but I do like to add a bit of trendiness to my outfits. For now, I'm looking for tops for casual, everyday wear.
+4 | I actually picked up a few camisoles from H&M when I was at the mall, and I think they would look great with my new jeans.
+6 | I was thinking of getting a denim jacket anyway
+8 | I think I'll check out H&M and Gap for a denim jacket. I've had good experiences with their clothing in the past, and they're pretty affordable.
+10 | I'm thinking of checking out some other stores in the mall while I'm there, like Sephora. I recently got a new eyeshadow palette from Urban Decay, and I'm obsessed with it. The shadows are so pigmented and easy to blend.
+@@ stale-16763588-18
+0 | I've got a bunch of new numbers from a workshop I attended recently, including Emily's - we exchanged numbers with a few fellow participants.
+2 | I think I'll go with a combination of creating a new group and adding context notes. I also want to make sure I don't lose Emily's number, so I'll make sure to add a note about the play she's directing next month.
+4 | I'm also thinking of looking for some new plays to attend in the upcoming months.
+6 | I've been having a great time exploring the theater scene in my area, and I'm looking forward to discovering more productions and meeting new people who share my passion.
+8 | I was thinking of reaching out to Emily to see if she needs any help with her play.
+10 | I'll send her a message and see how I can assist her.
+@@ stale-16763588-23
+0 | I just got back from taking my new kitten, Luna, to the vet for her first check-up and vaccination. She's doing great and the vet said she's healthy and weighs 3.5 pounds. I'm now thinking of switching to a different brand of food
+2 | I'm currently feeding her Whiskas dry food in Salmon flavor, and she seems to love it. She's still a kitten, so I'm looking for a food that's suitable for her age and development. I don't have any specific dietary restrictions in mind, but I do want to make sure she's getting all the nutrients she needs.
+2 | the vet also microchipped her during the check-up today, just in case she ever gets lost.
+4 | I'm also thinking of getting her some new toys to keep her entertained
+6 | I already have a few toys for Luna, like a little stuffed mouse with a bell inside that she loves to bat around the room, and a scratching post that she's been using to sharpen her claws.
+8 | I think I'll try to rotate her toys every 3-5 days, like you suggested. I'm considering getting her some new toys, like a feather toy or a laser pointer, to keep her active and engaged. Maybe some interactive toys that challenge her problem-solving skills too.
+10 | I was thinking of getting Luna a new collar with a bell on it, and maybe some identification tags with her name and my contact info.
+@@ stale-16763588-25
+0 | I'm looking for a new moisturizer.
+0 | I'm still loving the one I got from Sephora during their VIB sale, it's been working wonders for my skin!
+2 | I have combination skin, and my main concern is hydration. I've been doing some research and I'm interested in trying out a water-based moisturizer.
+2 | since I'm doing some spring cleaning, I might donate that handbag I found at the garage sale, it was only $8, so it's not a big deal.
+4 | I think I'll start with the Neutrogena one since it's affordable and I've heard great things about it.
+4 | I feel like I have so much stuff that I don't wear anymore, but it's hard to part with some of them since they were such good deals.
+6 | I think I'll start with the hanger trick and see how that goes. I also want to get rid of some of the items I bought during those sales, like the boots and the sweater from Macy's, but I'm not sure if I should sell them or donate them.
+10 | I think I'll try Facebook Marketplace first. I'll make sure to take good photos and write a detailed description.
+@@ stale-16763588-27
+0 | I attend a short playwriting workshop organized by the same theater company today, and I'm interested in continuing to develop my skills.
+2 | I'm interested in the Coursera course on playwriting.
+4 | I'm actually thinking of submitting my 10-minute play to other theater companies in the area.
+6 | I'm thinking of reaching out to the playwright of "The Break-Up" from the theater festival I attended last month to see if she'd be interested in collaborating on a future project.
+10 | I attended a short playwriting workshop organized by the same theater company today, and I'm interested in continuing to develop my skills.
+@@ stale-16763588-38
+0 | I’m trying to get better at doing everyday tasks with just one hand—like cooking, opening jars, tying shoes, and using my phone.
+2 | I’m fine ordering online—I just want stuff that actually works and isn’t gimmicky.
+4 | my doctor says I’m not allowed to put weight through my left wrist for the next couple of months, so I’m learning a lot of things one-handed right now.
+@@ stale-16763588-41
+0 | I want to style my new distressed denim jeans
+2 | I actually got those jeans on Thursday last week during the semi-annual sale at H&M.
+2 | I'm thinking of pairing them with a graphic tee
+4 | I think I'll go with sneakers. I want to keep the outfit casual and relaxed since I'm just meeting up with friends for brunch.
+6 | I'm thinking of trying out a new brunch spot that just opened up near my place.
+8 | I think I'll check out Yelp to see what others have to say about the new brunch spot that just opened up near my place.
+10 | I went to the mall with my friends and bought those distressed denim jeans
+@@ stale-16763588-49
+0 | I'm having some issues with my desktop computer, it's been running slow lately.
+0 | I just cleaned my laptop recently, actually on January 20th, and it's running smoothly now.
+2 | I'm definitely having issues with my desktop computer. I first noticed the slowness after I installed that new video editing software on December 28th. I've been using it to edit some videos, and it's been taking forever to render.
+4 | I think my desktop computer's processor is an i5, it has 8GB of RAM, and a dedicated NVIDIA graphics card. The storage is a 1TB hard drive. When I'm running the video editing software, the CPU usage is usually around 90% and the RAM is almost maxed out. I've been working with 1080p footage, and I've been using the software's default settings. I do have an antivirus software running in the background, but that's about it.
+6 | I'll try adjusting the video editing software settings to reduce CPU and RAM usage.
+8 | I'm also having some issues with my external hard drive, it's been taking forever to back up my files.
+10 | I'll try to troubleshoot the external hard drive and see if I can improve the backup speeds.
+10 | I'm glad I cleaned my laptop recently, by the way. It's running smoothly now.
+@@ stale-17c4192e-01
+0 | I'm looking for gift ideas for my colleague who's going through a tough time. I already got her a set of aromatherapy candles from Amazon, which cost around $25, but I want to get her something more.
+2 | I like the idea of a cozy throw blanket.
+4 | I think I'll go with a darker color, maybe a navy blue or charcoal.
+4 | I was also buying some gifts for my family members recently. I got my sister a set of kitchen utensils from Target, which cost around $70. It had a frying pan, cooking pot, and utensil holder.
+6 | I'll definitely consider adding that to the gift.
+6 | my sister just moved into a new apartment and was starting to build her kitchen from scratch, so I thought it would be a practical and helpful gift for her.
+8 | I think I'll give it to her in person, so I can see her reaction and have a chance to talk to her.
+8 | I can express my support and let her know I'm thinking of her during this tough time.
+10 | I'm glad I could get a set of aromatherapy candles from Amazon for her, which cost around $25.
+@@ stale-17c4192e-07
+2 | I already do a load of laundry every Sunday evening
+4 | I don't have a regular meal prep or cooking routine, but I do try to wipe down the kitchen counters and sink after every meal. I don't have pets. As for exercise, I don't have a regular routine, but I do try to fit in some physical activity during the week. I prefer to do grocery shopping on Saturday mornings. I've also been trying to dedicate 30 minutes every Saturday morning to deep cleaning a specific area of my apartment.
+6 | I'd like to add a reminder to take out the trash and recycling on Thursday evenings, since I've been having trouble remembering to do that consistently.
+@@ stale-17c4192e-13
+0 | I’ve been trying to design a weekly routine that actually sticks, but I keep bouncing between being super structured and totally winging it.
+2 | I’m currently self-employed, so my work schedule is entirely up to me.
+@@ stale-17c4192e-24
+0 | my 2018 Honda Civic Si. I recently participated in an autocross event and made some adjustments to my suspension, which helped me shave off some seconds on the course.
+0 | on the final day, I made some aggressive tire pressures changes and it paid off, as I clocked a personal best time of 58.9 seconds, which earned me 5th place in my group.
+2 | I'm planning to participate in an autocross event at the Auto Club Speedway in Fontana, mid-June. I'm thinking of upgrading my brake pads again to further improve my braking performance.
+4 | I'm also considering upgrading my tires to get even more grip and handling out of my car. I recently got a set of new, stickier tires from Toyo Tires, which provided much better grip and handling on the course.
+6 | I'm also considering upgrading my GPS logger and OBD-II reader to get more accurate and detailed data on my car's performance.
+8 | I'm thinking of upgrading my GPS logger and OBD-II reader to get more accurate and detailed data on my car's performance.
+8 | I was able to shave off 2.5 seconds on the second day of the autocross event after making some adjustments to my suspension and getting more comfortable with the course.
+10 | I'm looking to upgrade my GPS logger and OBD-II reader to get more accurate and detailed data on my car's performance.
+@@ stale-17c4192e-27
+2 | I think I'll try the classic ranch recipe. I've been meaning to get back into cooking more and I have a cooking class on Tuesday that always inspires me to try new recipes.
+4 | I think we're going to focus on making homemade pasta this week.
+6 | I'm really looking forward to making some homemade fettuccine, and I think I'll try to make a carbonara with it afterwards.
+10 | I love meeting new people who share my passion for cooking, learning new techniques and recipes, and experimenting with new ingredients. But I think what I enjoy most is the inspiration and motivation I get from the class. It always gets me excited to try new things and experiment with new flavors and ingredients in my own kitchen.
+@@ stale-17c4192e-29
+0 | I'm planning to participate in a charity cycling event next month and I want to make sure I'm prepared.
+0 | I've been getting more into charity events lately - I helped raise $2,000 for a local animal shelter on January 20th, and it was an amazing experience!
+2 | I've been mainly running and only occasionally cycling, so I'll have to work on my cycling endurance.
+4 | I think I'll schedule a bike fitting soon.
+4 | I've had some experience with fundraising
+6 | I've had some experience with fundraising, like I said, I helped raise over $2,000 for a local animal shelter on January 20th. I'll definitely use some of those ideas to reach my fundraising goal for this cycling event.
+8 | I think I'll definitely take these safety tips into consideration, especially since I've never participated in a cycling event of this scale before. I'll make sure to check my bike thoroughly and practice riding in a group before the event.
+8 | I'm feeling a bit nervous about the event, and I want to make sure I'm prepared mentally as well.
+@@ stale-17c4192e-35
+0 | I'm thinking of getting my jewelry collection appraised, but I'm not sure where to start. I do have an aquamarine ring that I'm particularly interested in learning more about, but I don't know the original price of it.
+2 | I'll definitely follow those steps to find a good appraiser.
+4 | I'll definitely ask the appraiser about the gemstone identification process when I meet with them.
+6 | I actually got it appraised recently and it's worth $5,000. I've been thinking of selling it, but I'm not sure if I'm ready to part with it.
+8 | I think I'll reach out to a few jewelry dealers and estate jewelers to get their input on selling my pearl necklace.
+10 | I'll reach out to a few dealers and estate jewelers to get their input on selling my pearl necklace.
+10 | my watch
+@@ stale-17c4192e-37
+0 | I just started a new job
+2 | I got my badge and can log into the benefits portal now
+6 | After orientation today, I finally got my employee badge and benefits portal set up at the company
+@@ stale-17c4192e-40
+0 | I'm having some issues with my aquarium's water parameters.
+0 | my pH levels have been fluctuating lately
+2 | I have a 20-gallon freshwater community tank, which I've had for about 3 months now. The tank has 10 neon tetras, 10 harlequin rasboras, 2 plecos, and 2 dwarf gouramis. Currently, my pH level is around 7.6, and I test it every week. The pH has been fluctuating between 7.4 and 7.8 over the past month. I haven't added any new decorations or plants recently, but I did add some new fish about a month ago. I've been doing 25% water changes every 2 weeks, and I use a biological filtration system.
+4 | I've been thinking of upgrading to a larger tank in a few months.
+8 | I've been thinking about getting some bottom-dwellers to help with algae control.
+10 | I'm interested in learning more about Otocinclus Catfish.
+@@ stale-17c4192e-42
+0 | I just watched "Parasite" on Netflix last Saturday, March 17th, and it was my first South Korean film. I loved the cinematography and social commentary.
+2 | I'm especially interested in "Memories of Murder" since it's by the same director as "Parasite".
+2 | I just finished watching all the Marvel movies on Disney+ and I'm looking for something new to sink my teeth into.
+4 | I'm interested in "True Detective" and "Westworld".
+6 | I'm interested in watching both "True Detective" and "Westworld". Since I just finished binge-watching the Marvel movies on Disney+, I think I'll start with "True Detective" first, since it's an anthology series with standalone seasons.
+8 | I think I'll start with Season 1.
+10 | I'm planning to re-watch some of my favorite childhood movies, like "The Lion King" and "The Little Mermaid", which I kept when I cleared out my old DVD collection recently.

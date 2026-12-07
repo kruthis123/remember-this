@@ -1,0 +1,230 @@
+@@ answer_80323f3f_1
+0 | I'm thinking of trying out meal kit delivery services
+0 | I recently tried HelloFresh and got a 40% discount on my first order, which was a great deal!
+2 | I think I'll take a closer look at Sun Basket and Home Chef.
+4 | I've been trying to cut down on eating out and have been using coupons for online food delivery services like Grubhub and UberEats.
+6 | I've been using these services a lot lately, especially UberEats.
+8 | I think I'll prioritize services that cater to specific dietary needs, as I've been trying to cut down on carbs and sugar.
+10 | I think I'll take a closer look at Sun Basket's low-carb meal plan and see if it fits my needs.
+@@ ac3c1bb0_2
+0 | I'm looking for some new workout gear, specifically basketball shoes.
+0 | I've been playing indoor basketball on Tuesdays and Thursdays for about six weeks now with my coworkers, and I'm looking to upgrade my shoes.
+2 | I'm thinking of getting the Nike Air Zoom Freak 3.
+4 | I'll definitely consider trying on the shoe before buying it.
+4 | I'm still a beginner so I think the Freak 3 would be okay for casual games.
+4 | I've been taking tennis lessons for about a month now and I'm really enjoying it.
+6 | I'm really enjoying the social aspect of tennis. I've met some cool people at the tennis club, and it's great to chat with them during lessons or after games. I'm also liking the mental challenge of trying to improve my technique and strategy. Right now, I'm struggling a bit with my backhand, but my instructor is helping me work on it.
+8 | My instructor is really great. She's very patient and provides clear explanations and demonstrations of the techniques. She's also very encouraging and helps me focus on my strengths while improving my weaknesses. One thing I'd like to work on with her is my serve. I'm still struggling to get a consistent toss and follow-through, but we're working on it.
+10 | She's been having me practice my toss with a basket of balls, just focusing on getting a consistent toss without hitting the ball. Then, we move on to practicing the swing and follow-through without the ball, just to get the motion down. Once I'm comfortable with that, we practice putting it all together with the ball. She's also been giving me some tips on how to generate more power and spin on my serve.
+10 | I'm still struggling to get it consistent. I'm hoping with more practice, it'll start to click.
+@@ sharegpt_uiECyCD_93
+@@ sharegpt_f8qia8m_0
+@@ 643d285a_3
+0 | I've been reading a lot about different religions and their take on the afterlife
+0 | I had a heated discussion with my friend Alex about a month ago about the existence of God, and it really got me thinking about my own beliefs.
+2 | I'm interested in exploring the concept of hell and the afterlife in different religions.
+4 | I'm particularly interested in the concept of hell because I've been reading a lot about different religions and their take on the afterlife, and it's been fascinating to see the similarities and differences. I had a heated discussion with my friend Alex about a month ago about the existence of God, and it really got me thinking about my own beliefs.
+6 | As for my thoughts on hell, I'm still grappling with the idea. Growing up, I was taught that hell was a place of eternal suffering, but now I'm not so sure.
+8 | I've been reading about how some religious traditions view hell as a state of being disconnected from God or the divine, rather than a physical place. This perspective makes sense to me
+8 | Growing up, I was taught that hell was a literal place, but now I'm not so sure. The idea that hell could be a metaphor for spiritual suffering or separation from a higher power resonates with me. It makes me think about my own spiritual journey and how I can cultivate a deeper connection with the divine.
+@@ answer_80323f3f_2
+0 | I'm planning to order food from UberEats again this week
+0 | last week I got 20% off my UberEats order, which was awesome!
+4 | I was actually thinking of ordering from that new Italian place downtown again.
+6 | I was thinking of trying their veggie lasagna
+@@ ultrachat_241587
+@@ sharegpt_ggNonjT_0
+@@ 89568a93_1
+0 | I've been playing recreational tennis at the local community center and noticed a big difference after trying out a new racket.
+0 | I've also been working on my cardio and reached a new personal best on the treadmill, running 3 miles in 25 minutes and 12 seconds two weeks ago.
+6 | I'm thinking about taking up swimming as another recreational sport. I used to swim competitively in high school, and I've been missing the feeling of being in the water.
+8 | I'm thinking about taking up swimming as another recreational sport. I used to swim competitively in high school, and I've been missing the feeling of being in the water.
+8 | my recent fitness progress has been going well - I reached a new personal best on the treadmill, running 3 miles in 25 minutes and 12 seconds two weeks ago.
+10 | I'm excited to explore local swimming pools that offer recreational swim sessions.
+@@ e40d733b_2
+0 | I'm feeling a bit sluggish today and I think it's because I didn't get my usual morning exercise in.
+0 | last weekend was amazing - I slept in till 9:30 am on Saturday, which felt amazing after a long week.
+2 | I think I'll start with some bodyweight squats and push-ups.
+4 | I've actually been having oatmeal with banana and honey on weekends, which has become a favorite of mine.
+6 | I'm thinking of planning my outfits for the week on Sunday, like I've been doing lately.
+8 | I've been thinking about my wardrobe lately, and I'm considering getting a few new pieces to refresh my style.
+10 | I'm actually thinking of taking stock of my current wardrobe and identifying gaps, duplicates, and items that no longer fit or make me feel good.
+@@ 380a9d4d_1
+0 | I'm feeling pretty energized today, probably because I went to bed 30 minutes earlier than usual last night.
+2 | I've been listening to a lot of indie-folk music lately, especially from an artist named Lucy Rose. I've had her albums on repeat while doing my skincare routine or reading before bed.
+4 | I've been trying to practice yoga every other evening and it seems to help me relax and sleep better.
+6 | I've been trying to establish a consistent skincare routine in the evenings, and I've noticed an improvement in my skin.
+8 | I'm also trying to stay consistent with my journaling habit, writing down three things I'm grateful for and three things I want to accomplish the next day.
+10 | I've been trying to learn a new language, and I finally downloaded an app last week. I've been practicing for 15-20 minutes every evening, focusing on basic phrases and vocabulary.
+@@ 603a8580_1
+0 | I'm planning a trip to Japan and I'm trying to find some good restaurants in Shibuya. I'll be staying in the area for 7 nights
+0 | I booked an Airbnb there.
+6 | I was thinking of exploring the Shibuya area more
+8 | I'll definitely check out Yoyogi Park and Shibuya Park.
+8 | I'll be staying in Shibuya for 7 nights starting mid-March.
+10 | I'll definitely keep an eye on the cherry blossom forecasts and plan my visit to Yoyogi Park accordingly. I'm really looking forward to experiencing the festive atmosphere and enjoying the beauty of the blossoms.
+@@ ultrachat_223307
+6 | I'm not sure I'm brave enough to try Handkäse mit Musik.
+@@ sharegpt_bf1KlAQ_17
+@@ ultrachat_62919
+@@ answer_7cb94507
+0 | I'm trying to get a better handle on my finances
+0 | I've been thinking about creating a budget, but I'm not sure where to start.
+2 | I think I'd like to start tracking my expenses.
+2 | I've been using my credit card a lot lately, and I'm pretty sure I spent a lot on luxury items last month. I remember buying a designer handbag for a pretty penny - $800, to be exact.
+4 | I think I'll try Mint.
+4 | I've been frequenting high-end department stores like Saks and Neiman Marcus a lot lately.
+6 | I've started browsing online at stores like H&M and Uniqlo, and was surprised at how many stylish pieces I could find. I'm also considering canceling my subscription to a monthly beauty box, which was costing me $50 a month. While it was fun to receive a new package every month, I realized that I wasn't using most of the products and was just accumulating a bunch of samples. Instead, I've started buying beauty products at a discount store, where I can find similar products at a fraction of the cost.
+8 | I'm feeling more in control of my finances and I'm excited to continue making progress. I've been thinking about my dining habits and realized that I've been eating out a lot lately. I'd like to start cooking more at home and trying out new recipes.
+10 | I've been feeling a bit stuck in a cooking rut lately
+10 | I don't have any dietary restrictions, but I do prefer to eat relatively healthy and balanced meals. I've been thinking about trying out some new cuisines, like Korean or Indian food
+10 | I've been considering meal prepping on the weekends to make my weekdays easier.
+@@ a233bc96_2
+0 | I'm planning a sunrise photo shoot to a nearby lake with a landscape photographer this weekend, weather permitting.
+4 | I'm planning to use my new 50mm prime lens for the shoot.
+6 | I was thinking of using it to capture some more intimate shots of the lake's details, like the water patterns or the surrounding foliage.
+8 | I'm also planning to experiment with different shutter speeds to capture the movement of the water.
+10 | I'll bring the polarizing filter along, but I might not use it if it affects the motion blur I'm trying to capture.
+@@ sharegpt_xIDRgaY_0
+@@ 4e2acecc
+4 | I'm looking for a cobbler who can repair my Vans
+6 | I'm also thinking of getting a new pair of Dr. Martens
+10 | my old pair, which is a pair of 1460 Dr. Martens boots. I like the height, material, and color of my old pair, but I'm open to trying out different features like waterproofing or insulation.
+@@ sharegpt_cRrfdsc_0
+2 | I am a photographer, newsletter writer, singer, traveler, music creator, fan of liberal ideologies. I want to create a community of like minded people where we can have a comforting space to talk about our struggles, wins, tips, tricks, new avenues etc.
+4 | I can spend 2-4 hours in a week
+@@ 44bbd8cd_2
+0 | I've been thinking of getting one to store my valuables more securely, especially since I've been worried about my apartment building's security lately.
+0 | I've been really enjoying the silver necklace with a pendant that says "sister" in cursive my sister gave me 3 weeks ago - it's been my daily go-to accessory!
+2 | I like the sound of the Secura Jewelry Armoire, but I'm not sure if it's the right size for my space.
+4 | I think I'll measure my space again and check the product reviews.
+4 | I was thinking of organizing my jewelry collection and I realized that I haven't worn my gold band with a small diamond in a while. I think I lost it at the gym about a month ago
+6 | I'll definitely try to go back to the gym and ask about my ring.
+6 | I have a few pieces that are really valuable to me, like my engagement ring and my mom's pearl necklace that she lent me.
+8 | I'm thinking of organizing my jewelry collection, and I realized that I have a few pieces that I haven't worn in a while.
+10 | I'm planning to organize my jewelry box and I realized I have a few pieces that I haven't worn in a while, like my vintage pearl earrings that I found last weekend.
+10 | I've been wearing my silver necklace with a pendant that says "sister" in cursive, which my sister gave me 3 weeks ago, almost daily since then.
+@@ 3410b52a_1
+0 | I'm trying to improve my language skills, so I can better navigate my new life here in the US. I start taking English language classes today
+2 | I've been trying to improve my listening skills, so I think watching English TV shows and movies with subtitles will be really helpful.
+4 | I think I'll start with Friends
+6 | I'll try to find Friends with subtitles.
+6 | I've been trying to learn more about the US culture and customs
+8 | I've been trying to learn more about American holidays and traditions
+10 | I think I'll attend a local Memorial Day ceremony to show my respect and appreciation for the sacrifices made by American service members. I've also been thinking about volunteering at a local veterans' organization to give back to the community.
+@@ sharegpt_XlNs8Lz_111
+@@ sharegpt_jBafAKm_0
+@@ 18b0d357_1
+0 | I just got my new road bike, a Cannondale Synapse, on April 15th, and I want to start taking it on longer road trips.
+2 | I'm thinking of getting a hitch-mounted rack, probably Thule or Saris.
+6 | I've been really enjoying my daily commutes to work on my new Cannondale Synapse, which I got on April 15th. I've already clocked over 500 miles on it!
+8 | The Synapse has been a game-changer for my daily commutes. I love how comfortable it is, even on longer rides. The endurance-focused design really makes a difference, especially on rough roads. I've also been impressed with the bike's responsiveness and handling - it's so much fun to ride! One feature I've grown to appreciate is the adjustable handlebar system, which allows me to customize the fit to my riding style. It's made a big difference in reducing fatigue on longer rides.
+10 | I've definitely noticed some changes in my fitness level since I started commuting to work on the Synapse. I've been able to increase my ride frequency and distance, and I've noticed improvements in my cardiovascular endurance and overall stamina. It's been great to feel myself getting stronger and more confident on the bike.
+10 | I've actually been trying to mix it up a bit and explore some new areas around town. There's a great bike trail near my house that I've been meaning to check out, and I'm planning to do a longer ride out to the countryside soon. The Synapse has given me the confidence to take on more challenging rides and explore new territories.
+10 | I've been thinking about getting a bike computer or GPS device to help me track my routes and rides.
+@@ answer_723bf11f
+0 | I need help finding a good dog walker in my area.
+2 | Max's flea and tick prevention medication application every two weeks
+4 | I'm also thinking of getting Max a new toy, something that can keep him engaged during the day while I'm away.
+6 | I think Max would love the Kong Toy. I already know he loves peanut butter
+8 | I'm thinking of getting Max a new collar with a nice name tag.
+8 | a Golden Retriever like Max
+10 | I think I'll go with a nylon collar from Yellow Dog Design.
+10 | A nylon collar will be durable and easy to clean, which is perfect for Max's active lifestyle. And, I can get a nice engraved name tag to go with it.
+@@ ultrachat_229781
+@@ sharegpt_ODvipYd_0
+0 | an interview for a data science and modeling position
+@@ sharegpt_ucYF3Uv_15
+@@ ultrachat_308225
+@@ sharegpt_7jNclxT_13
+@@ sharegpt_v11Tpg9_195
+@@ d8454317_1
+0 | I'm planning to go grocery shopping this weekend
+0 | I had a nice experience last Saturday when I helped an elderly lady carry her bags to her car - she was really grateful and we ended up chatting about the weather and our shared love of gardening.
+4 | I especially like the pasta with tomato sauce recipe, I've been meaning to try making my own sauce from scratch.
+4 | I had a pretty rude encounter with a stranger at Trader Joe's last week, but helping that lady with her bags reminded me that there are still kind people out there.
+6 | when I was helping that elderly lady with her bags, she mentioned that her grandkids love playing in her backyard and helping her with her gardening. It made me think about how important it is to spend quality time with family and appreciate the simple things in life.
+8 | I think the baked chicken wings with honey mustard sauce would be a hit at my next family gathering.
+@@ answer_bbdc7b0a
+0 | I'm considering upgrading my old laptop
+2 | I'm also thinking of mounting my new TV on the wall, but I'm worried about the cables being visible.
+4 | I actually just set up my new Samsung 55-inch 4K smart TV on Saturday, and I spent a lot of time hiding the cables behind the TV. I used a combination of cable ties and cable clips to keep everything organized and out of sight. It looks really clean and neat now.
+6 | I'm a big fan of sci-fi and fantasy shows.
+8 | I think I'll check out Disney+ and Amazon Prime Video for their sci-fi and fantasy content. I've heard great things about The Mandalorian and The Expanse.
+@@ sharegpt_Aynil7y_0
+@@ ultrachat_289526
+12 | I still don't trust Assistant Directors.
+@@ 4c30e6b4
+0 | I'm trying to get more organized with my social media posts.
+2 | My Instagram account is about my fitness journey and healthy living. My content goals are to increase followers and engagement, as well as to connect with like-minded people. I want to post at least 5 times a week, and I'm open to posting different types of content like photos, videos, and IGTV. I've been using the hashtag #fitnessmotivation and it's been working well for me - I've gained 25 new followers since I started using it 6 weeks ago. I'd like to focus on themes like workout routines, healthy recipes, and mental wellness.
+4 | I've been thinking about doing a Q&A session or a workout challenge
+6 | I think I'll start with a Q&A session and a workout tutorial.
+8 | I think I'll start by answering questions about my fitness journey and workout routines. I've had a few followers ask about how I got started with using the hashtag #fitnessmotivation, so I might answer that question too.
+10 | I think I'll also mention that I started using the hashtag #fitnessmotivation about 6 weeks ago, and since then, I've gained 25 new followers who are all into fitness and healthy living. It's been amazing to connect with like-minded people and see how it's helped my engagement and reach on Instagram.
+@@ ultrachat_138072
+4 | I think I want to start with the Eiffel Tower in Paris.
+@@ ultrachat_516921
+@@ 5f73f2f3
+0 | I just finished "The Nightingale" and loved it.
+2 | I've been on a roll with reading lately, having finished six books in the past three months. I think I'll start with "All the Light We Cannot See" and see how it goes.
+2 | my daily commute
+4 | I've actually already purchased "The Song of Achilles" in physical form from a used bookstore last weekend, so I might wait to listen to that one.
+4 | I think I'll try "The Historian" first, since I'm in the mood for something epic.
+4 | I recently attended a literary festival and got to meet one of my favorite authors, Celeste Ng. It was such a great experience!
+6 | I'll definitely keep an eye out for upcoming author events in my area.
+10 | I'm thinking of starting a book club with some friends.
+@@ aeb58d86_4
+0 | I attended a seminar on climate change at my local university last week and it really opened my eyes to the impact of our daily habits on the environment.
+2 | I'd like to learn more about reducing waste and living more sustainably.
+4 | I think I'll start by making some changes to my diet and trying to reduce my use of single-use plastics.
+6 | I'm actually planning a trip to Europe soon
+8 | I'm planning to visit several cities in Europe, including Berlin, Amsterdam, and Paris.
+10 | the seminar on climate change I attended last week at my local university.
+@@ 50136b31
+2 | I think I watched Avengers: Endgame last weekend with my family, and before that, I saw Joker with friends at the cinema about three weeks ago.
+4 | I also watched Stranger Things season 3 on Netflix, and I remember watching Toy Story 4 at the cinema with my niece and nephew last month.
+6 | I also watched Spider-Man: Far From Home at home, and Captain Marvel with my sister a few months ago.
+8 | I finished watching that recently too.
+10 | I also watched The Princess Bride at an outdoor movie screening in the park with colleagues from work.
+@@ answer_33c251f0_2
+0 | I'm planning a trip to Japan and I'm trying to finalize my travel arrangements. I've booked a trip with Sakura Travel Agency, but I'm still waiting to hear back about my flight tickets.
+0 | the corrected price for the entire trip was $2,800.
+2 | I didn't pay by credit card, I paid by bank transfer
+4 | I'm also concerned about my hotel booking in Tokyo. I booked it through Expedia and I need to pay the outstanding balance by March 1st to avoid cancellation.
+8 | I think I'll use my credit card to pay the outstanding balance.
+10 | I remember that the corrected price for the entire trip was $2,800. I'm not sure how much of that is attributed to the hotel booking, but I should probably review my booking details to get a clear breakdown of the costs.
+@@ ultrachat_294748
+@@ 71cf5aeb_1
+0 | I've been really into mixing drinks lately and I think I've finally nailed the perfect Old Fashioned.
+0 | I made a batch of homemade chocolate chip cookies last weekend and they turned out amazing - I'm loving my new stand mixer.
+2 | I think I'll try out the Summer Sangria recipe, it sounds perfect for the warm weather.
+4 | I think I'll go with the Pinot Grigio, I've had it before and it's a nice crisp wine.
+6 | I think I've got everything I need for the Summer Sangria. I'm excited to try it out this weekend.
+6 | I was thinking of serving some snacks alongside the Sangria, maybe some cheese and crackers or something.
+8 | I think I'll go with the fruit skewers and the prosciutto-wrapped melon.
+8 | I was thinking of making a fruit salad to go along with the snacks.
+10 | I think I'll go with a mix of strawberries, blueberries, grapes, and pineapple for my fruit salad.
+10 | I was thinking of making some homemade chocolate chip cookies to serve alongside the snacks and fruit salad.
+@@ sharegpt_vGZ5lH1_21
+@@ ultrachat_171424
+10 | I still worry about how easy it is to manipulate or misuse genetic data.
+12 | I still have some concerns about the accuracy of genetic testing.
+@@ sharegpt_ysMparQ_41
+@@ cd568521_3
+0 | I'm thinking of getting my oil changed soon.
+2 | I think I remember my last oil change was in December, so it's probably due soon.
+2 | I've been taking good care of my car lately, like when I renewed my registration online about a month ago - that cost me $120 for the year, which wasn't bad.
+4 | I'm thinking of selling my old bike that's been stored in my trunk for years.
+6 | I've had my car for a while now, and I've been doing okay with maintenance. I even increased my deductible to $500 recently to lower my insurance premium.
+8 | I'll make sure to give it a good once-over before listing it.
+8 | I recently renewed my car's registration
+10 | I think I'll mention that I've kept the bike clean and stored it in my trunk to show that I've taken care of it.
+@@ sharegpt_nCTZBKf_0
+@@ answer_33c251f0_1
+0 | I'm planning a trip to Japan and I'm trying to finalize some details. I need to pay the outstanding balance for my hotel booking by March 1st
+2 | I'm also trying to finalize the payment for my flight tickets with Sakura Travel Agency. They initially quoted me $2,500 for the entire trip, but I'm still waiting for them to confirm my tickets.
+4 | I got a quote from AXA Insurance for around $50 for the entire trip, but I'm not sure if it's a good deal.
+6 | I'm still not sure if I should go with AXA or explore other options. My friend Sarah told me that she got a better deal with Allianz, so I might look into that as well.
+8 | I'm still waiting to hear back from Sakura Travel Agency about my flight tickets, and I'm getting a bit worried.
+10 | I'll definitely start looking into alternative flight options
+10 | I'm still hoping that Sakura Travel Agency will come through, though. I did get a good deal with them initially, after all - they quoted me $2,500 for the entire trip, which seemed reasonable.
