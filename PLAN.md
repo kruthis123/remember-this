@@ -19,7 +19,8 @@ they are teaching documents assuming no prior familiarity with the libraries inv
 | 7 | Observability — Langfuse tracing across every step | done (see note below) | `docs/build/step-07-observability.md` |
 | 8 | Eval dataset generation and harness | done | `docs/build/step-08-eval-harness.md`, `step-08-metrics.md`, `step-08-hand-labelling.md`, `step-08-threshold-sweep.md` |
 | 9 | Telegram bot — webhook, handlers, inline keyboards, idempotency | done — real end-to-end Telegram check passed against the live AWS deployment | `docs/build/step-09-telegram-bot.md` |
-| 10 | Deploy — Dockerfile, AWS Lambda (swapped from Cloud Run, see ADR-006 amendment), GitHub Actions on tag | manual deploy done and verified end-to-end; GitHub Actions workflow still to do | `docs/build/step-10-deploy.md` |
+| 10 | Deploy — AWS Lambda zip package (swapped from Cloud Run and from a container image, see ADR-006 amendment), GitHub Actions on tag | done | `docs/build/step-10-deploy.md` |
+| 11 | Public eval datasets — LongMemEval + STALE adapted into case files | in progress (cases generated; judges, harness ingest and baseline next) | `docs/build/step-11-public-eval-datasets.md` |
 
 Steps 1–8 produce a working, measured agent with no Telegram involved at all — deliberate, per ADR-001's
 eval-before-bot commitment. Telegram is wired in at step 9, after the eval loop already exists.

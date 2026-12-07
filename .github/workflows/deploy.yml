@@ -11,8 +11,7 @@ on:
 
 env:
   AWS_REGION: ap-southeast-1
-  ECR_REPOSITORY: remember-this
-  LAMBDA_FUNCTION_NAME: remember-this-bot
+  LAMBDA_FUNCTION_NAME: remember-this-webhook
 
 permissions:
   contents: read
@@ -24,42 +23,33 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      - uses: astral-sh/setup-uv@v6
+
       - uses: aws-actions/configure-aws-credentials@v5
         with:
           role-to-assume: arn:aws:iam::084828585722:role/github-actions-deploy-remember-this
           aws-region: ${{ env.AWS_REGION }}
 
-      - uses: aws-actions/amazon-ecr-login@v2
-        id: ecr-login
-
-      # The runner is amd64; building an arm64 image (to match the Lambda
-      # function's architecture) requires QEMU emulation for the RUN steps,
-      # which buildx does not set up by default.
-      - uses: docker/setup-qemu-action@v3
-        with:
-          platforms: arm64
-
-      - uses: docker/setup-buildx-action@v3
-
-      - name: Build and push image
-        env:
-          REGISTRY: ${{ steps.ecr-login.outputs.registry }}
+      - name: Build deployment package
         run: |
-          # --platform must match the Lambda function's own architecture
-          # (arm64) -- the GitHub-hosted runner defaults to amd64, and a
-          # mismatched image fails at invoke time with a cryptic
-          # Runtime.InvalidEntrypoint rather than a clear architecture error.
-          docker buildx build --platform linux/arm64 --provenance=false --sbom=false \
-            -t "$REGISTRY/$ECR_REPOSITORY:$GITHUB_SHA" \
-            -t "$REGISTRY/$ECR_REPOSITORY:latest" \
-            --push .
+          mkdir package
+          uv export --frozen --no-dev --no-editable -o requirements.txt
+          # The function runs on arm64 with the Python 3.12 runtime, so install
+          # arm64 wheels even though this runner is x86_64. manylinux_2_28 is
+          # needed: asyncpg publishes no arm64 wheel for the manylinux2014 tag.
+          uv pip install -r requirements.txt --target package \
+            --python-platform aarch64-manylinux_2_28 --python 3.12 \
+            --only-binary :all: --no-installer-metadata --no-compile-bytecode
+          cp -r remember_this package/
+          find package -name "__pycache__" -type d -prune -exec rm -rf {} +
+          (cd package && zip -qr -X ../function.zip .)
+          ls -lh function.zip
 
       - name: Update Lambda function
-        env:
-          REGISTRY: ${{ steps.ecr-login.outputs.registry }}
         run: |
+          # Direct upload is limited to 50MB zipped; the package is ~32MB.
           aws lambda update-function-code \
             --function-name "$LAMBDA_FUNCTION_NAME" \
-            --image-uri "$REGISTRY/$ECR_REPOSITORY:$GITHUB_SHA"
+            --zip-file fileb://function.zip
           aws lambda wait function-updated \
             --function-name "$LAMBDA_FUNCTION_NAME"

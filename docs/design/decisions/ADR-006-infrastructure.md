@@ -99,9 +99,13 @@ connection pool is bound to the loop that created it and a fresh loop per invoca
 unusable after the first call. `handlers.py`, `command.py`, `telegram_client.py`, and `keyboards.py` were
 unaffected — they only ever depended on a plain `dict` update, never on FastAPI.
 
-Packaging also changed from "any image Cloud Run will run" to a Lambda-specific container built from
-`public.ecr.aws/lambda/python:3.12`, since this project's dependencies (`asyncpg`'s compiled extension,
-`pydantic-ai`, `langfuse`) are too large and too platform-specific for Lambda's 250MB zip-upload path.
+Packaging went through two forms. The first deploy used a container image in private Amazon ECR, on the
+assumption that the dependencies (`asyncpg`'s compiled extension, `pydantic-ai`, `langfuse`) were too large
+for Lambda's zip limits. Measuring showed otherwise: an arm64 package is ~140MB unzipped and ~32MB zipped,
+inside the 250MB and 50MB-direct-upload limits. ECR storage is billed with no ongoing free tier, and each
+tagged deploy added a ~240MB image, so the service moved to a zip package built with `uv pip install
+--python-platform aarch64-manylinux_2_28` and uploaded directly. Lambda cannot use ECR Public images, so a
+public registry was not an option. No ECR repository remains.
 
 This is recorded as an amendment rather than a full ADR rewrite because the reasoning that chose a
 scale-to-zero webhook host in the first place is untouched; only which specific provider satisfies that
@@ -111,8 +115,7 @@ constraint (GCP billing) neither anticipated when this ADR was first written.
 ### Consequences of the amendment
 
 Easy: AWS Lambda's always-free tier (1M requests + 400,000 GB-seconds/month) comfortably covers this
-bot's traffic with no billing account required to get started. ECR's free tier covers the one image this
-project needs.
+bot's traffic, and a zip package has no storage cost.
 
 Hard: the FastAPI-to-Lambda-handler rewrite is new surface that did not exist when this ADR was written,
 and it is AWS-specific in a way the original Cloud Run plan was not — moving hosts again would mean
