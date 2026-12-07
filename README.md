@@ -4,6 +4,18 @@ A small memory assistant that stores facts expressed in plain English and answer
 for example, "the Wi-Fi password at the cabin is ...", followed weeks later by "what is the Wi-Fi password
 at the cabin?". Runs as a Telegram bot.
 
+## Try it
+
+Open **[@remember_this_ksk_bot](https://t.me/remember_this_ksk_bot)** on Telegram and send `/start`.
+
+- Send a fact ("my locker code is 4821"), then ask about it later ("what's my locker code?").
+- `/help` explains what is stored and where. `/forget` deletes everything stored about you, after a
+  confirmation tap.
+- The first reply after a quiet period can take 10+ seconds while the serverless function and database wake up.
+- The bot is open to anyone and limited to 30 messages per hour per user. Your messages and the bot's answers
+  are sent to Langfuse (a tracing service) and kept for about a month for debugging. `/forget` does not remove
+  those traces, so don't send anything you wouldn't want stored there.
+
 The main purpose of the project is to learn **LLM observability and evaluation**: tracing an LLM-driven
 system, building a dataset to measure it against, using LLM judges where deterministic checks are not enough,
 validating those judges against human labels, and using the results to guide changes.
@@ -35,6 +47,77 @@ Latest run against the 61-case hand-built eval set, at the thresholds chosen fro
 | Attribution (cited memory supports the answer) | 100% (47/47) |
 | Routing (correct tool chosen) | 100% (61/61) |
 
+
+## Run it locally
+
+**You need:** [uv](https://docs.astral.sh/uv/) (it installs Python 3.12), a Postgres database with the
+`pgvector` extension, an OpenAI-compatible LLM and embeddings endpoint, and a free
+[Langfuse](https://langfuse.com/) project.
+
+**1. Install dependencies**
+
+```bash
+git clone https://github.com/kruthis123/remember-this.git
+cd remember-this
+uv sync
+```
+
+**2. Start a database.** Either a free [Neon](https://neon.tech) project, or locally with Docker:
+
+```bash
+docker run -d --name remember-pg -e POSTGRES_PASSWORD=postgres -p 5432:5432 pgvector/pgvector:pg17
+# DATABASE_URL=postgresql://postgres:postgres@localhost:5432/postgres
+```
+
+**3. Configure.** Copy `.env.example` to `.env` and fill it in:
+
+```bash
+cp .env.example .env
+```
+
+| Variable | What to put |
+|---|---|
+| `DATABASE_URL` | Postgres connection string (Neon needs `?sslmode=require`). |
+| `LLM_BASE_URL`, `LLM_API_KEY` | Any OpenAI-compatible endpoint (OpenAI, Ollama, a hosted gateway). |
+| `LLM_MODEL`, `EMBEDDING_MODEL` | Model names on that endpoint. The schema stores **1024-dimension** embeddings (`bge-m3`), so another embedding model needs `vector(1024)` changed in `remember_this/db/schema.sql`. |
+| `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY`, `LANGFUSE_BASE_URL` | From your Langfuse project. Tracing is not optional. |
+| `USER_ID_SALT` | Any random string (`python -c "import secrets; print(secrets.token_urlsafe(32))"`). |
+| `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET` | Placeholders are fine unless you connect a real bot (see below). |
+
+`JUDGE_MODEL` and `GENERATOR_MODEL` must differ from `LLM_MODEL`; they are only used by the evals.
+
+**4. Create the tables**
+
+```bash
+uv run python -m remember_this.db.scripts.init_db
+```
+
+**5. Talk to the agent**
+
+```bash
+# Stores a fact, then asks about it, through the real agent, database and tracing
+uv run python -m scripts.test_run_turn_tracing
+
+# The full bot flow (commands, /forget, rate limit, error replies) with Telegram mocked out
+uv run python -m scripts.test_webhook_handlers
+```
+
+Both scripts print the replies, and each turn shows up as a trace in Langfuse.
+
+**6. Run the evals** (calls the LLM for every case, so it takes a while and uses quota)
+
+```bash
+uv run python -m evals.harness.run
+```
+
+**Connecting a real Telegram bot.** There is no local server: the webhook is an AWS Lambda handler
+(`remember_this/bot/webhook.py`) that Telegram calls over HTTPS. Create a bot with
+[@BotFather](https://t.me/BotFather), set the real token and a random `TELEGRAM_WEBHOOK_SECRET`, deploy the
+function as described in `docs/build/step-10-deploy.md`, then register its URL:
+
+```bash
+uv run python -m scripts.register_webhook https://<function-id>.lambda-url.<region>.on.aws/
+```
 
 ## AI Use Declaration
 
